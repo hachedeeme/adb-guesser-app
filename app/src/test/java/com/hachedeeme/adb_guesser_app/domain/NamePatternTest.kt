@@ -56,4 +56,52 @@ class NamePatternTest {
         val pattern = NamePattern.from("Ashura Doji")
         assertEquals(pattern.reveal("ash"), pattern.reveal("Ásh"))
     }
+
+    @Test
+    fun hintOpensTheNextClosedLetterInOrder() {
+        val pattern = NamePattern.from("Ashura Doji")
+        val afterAsh = pattern.reveal("ash")
+        val next = pattern.hint(afterAsh)
+        assertEquals(afterAsh + (0 to 3), next)
+
+        val intoSecondWord = pattern.hint(pattern.reveal("ashura"))
+        assertEquals(pattern.reveal("ashura") + (1 to 0), intoSecondWord)
+    }
+
+    @Test
+    fun hintSkipsLettersThatAreAlreadyOpen() {
+        val pattern = NamePattern.from("Ab")
+        assertEquals(setOf(0 to 0), pattern.hint())
+        assertEquals(setOf(0 to 0, 0 to 1), pattern.hint(setOf(0 to 0)))
+    }
+
+    @Test
+    fun hintOpensTwoLettersFromAWordOfEightOrMore() {
+        val bavarois = NamePattern.from("Charlotte Bavarois")
+        assertEquals(setOf(1 to 0, 1 to 1), bavarois.hint(wordIndexes = listOf(1)))
+
+        val brownie = NamePattern.from("Charlotte Brownie")
+        assertEquals(setOf(1 to 0), brownie.hint(wordIndexes = listOf(1)))
+    }
+
+    @Test
+    fun hintStaysInsideTheWordThatIdentifiesTheCharacter() {
+        val pattern = NamePattern.from("Charlotte Amande")
+        assertEquals(setOf(1 to 0), pattern.hint(wordIndexes = listOf(1)))
+    }
+
+    @Test
+    fun hintOpensWhateverIsLeftWhenFewerLettersRemain() {
+        val pattern = NamePattern.from("abcdefgh")
+        val opened = (0..6).map { 0 to it }.toSet()
+        assertEquals(opened + (0 to 7), pattern.hint(opened))
+    }
+
+    @Test
+    fun hintOnAFullPatternChangesNothing() {
+        val pattern = NamePattern.from("Bob")
+        val opened = setOf(0 to 0, 0 to 1, 0 to 2)
+        assertEquals(0, pattern.closedCount(opened))
+        assertEquals(opened, pattern.hint(opened))
+    }
 }

@@ -1,5 +1,6 @@
 package com.hachedeeme.adb_guesser_app.domain
 
+import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse
 import org.junit.Assert.assertTrue
 import org.junit.Test
@@ -49,6 +50,29 @@ class AnswerMatcherTest {
     @Test
     fun guessForAnotherCardIsIncorrect() {
         assertFalse(matcher.isCorrect("dragon", luffy))
+    }
+
+    @Test
+    fun distinctiveWordsSkipASharedFamilyName() {
+        val amande = card("amande", "Charlotte Amande")
+        val pudding = card("pudding", "Charlotte Pudding")
+        val family = AnswerMatcher(listOf(amande, pudding))
+        assertEquals(listOf(1), family.distinctiveWordIndexes(listOf("charlotte", "amande")))
+    }
+
+    @Test
+    fun everyUniqueWordStays() {
+        val doji = card("doji", "Ashura Doji")
+        val alone = AnswerMatcher(listOf(doji))
+        assertEquals(listOf(0, 1), alone.distinctiveWordIndexes(listOf("ashura", "doji")))
+    }
+
+    @Test
+    fun noUniqueWordUsesTheWholeName() {
+        val lola = card("lola", "Charlotte Lola")
+        val zombie = card("zombie", "Lola")
+        val family = AnswerMatcher(listOf(lola, zombie, card("charlotte", "Charlotte")))
+        assertEquals(listOf(0, 1), family.distinctiveWordIndexes(listOf("charlotte", "lola")))
     }
 
     private fun card(id: String, answer: String) = Card(id, answer, emptyList())

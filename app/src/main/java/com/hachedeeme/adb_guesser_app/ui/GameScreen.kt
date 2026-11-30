@@ -19,6 +19,7 @@ import androidx.compose.foundation.layout.FlowRow
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.imePadding
+import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.navigationBarsPadding
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.statusBarsPadding
@@ -166,11 +167,13 @@ private fun Game(pack: Pack, modifier: Modifier = Modifier) {
     var score by rememberSaveable { mutableIntStateOf(0) }
     var misses by rememberSaveable { mutableIntStateOf(0) }
     var streak by rememberSaveable { mutableIntStateOf(0) }
+    var hints by rememberSaveable { mutableIntStateOf(InitialHints) }
     var zoomedPath by rememberSaveable { mutableStateOf<String?>(null) }
     var opened by rememberSaveable(stateSaver = OpenedSlotsSaver) { mutableStateOf(emptySet()) }
 
     val current = deck[index % deck.size]
     val pattern = remember(current.answer) { NamePattern.from(current.answer) }
+    val focus = remember(current.id) { matcher.distinctiveWordIndexes(pattern.words) }
 
     fun resetRound() {
         guess = ""
@@ -190,11 +193,20 @@ private fun Game(pack: Pack, modifier: Modifier = Modifier) {
             status = Status.CORRECT
             score++
             streak++
+            if (score % HitsPerHint == 0) hints++
             fieldError = FieldError.NONE
         } else {
             opened = pattern.reveal(guess, opened)
             fieldError = FieldError.WRONG
         }
+    }
+
+    fun useHint() {
+        if (status != Status.PLAYING || hints <= 0) return
+        val next = pattern.hint(opened, focus)
+        if (next == opened) return
+        opened = next
+        hints--
     }
 
     fun giveUp() {
@@ -247,7 +259,18 @@ private fun Game(pack: Pack, modifier: Modifier = Modifier) {
             Spacer(Modifier.height(10.dp))
             GoldButton(symbol = "✓", label = "Comprobar", onClick = { check() })
             Spacer(Modifier.height(8.dp))
-            GiveUpButton(onClick = { giveUp() })
+            Row(
+                modifier = Modifier.fillMaxWidth(),
+                horizontalArrangement = Arrangement.spacedBy(8.dp),
+            ) {
+                HintButton(
+                    remaining = hints,
+                    enabled = hints > 0 && pattern.closedCount(opened, focus) > 0,
+                    onClick = { useHint() },
+                    modifier = Modifier.weight(1f),
+                )
+                GiveUpButton(onClick = { giveUp() }, modifier = Modifier.weight(1f))
+            }
         } else {
             Text(
                 text = if (status == Status.CORRECT) "¡Correcto!" else "Era:",
@@ -508,11 +531,38 @@ private fun GoldButton(symbol: String, label: String, onClick: () -> Unit) {
 }
 
 @Composable
-private fun GiveUpButton(onClick: () -> Unit) {
+private fun HintButton(
+    remaining: Int,
+    enabled: Boolean,
+    onClick: () -> Unit,
+    modifier: Modifier = Modifier,
+) {
     Button(
         onClick = onClick,
-        modifier = Modifier.fillMaxWidth().height(52.dp),
+        enabled = enabled,
+        modifier = modifier.height(52.dp),
         shape = PillShape,
+        contentPadding = PaddingValues(horizontal = 12.dp, vertical = 8.dp),
+        colors = ButtonDefaults.buttonColors(
+            containerColor = Parchment,
+            contentColor = ParchmentInk,
+            disabledContainerColor = Parchment.copy(alpha = 0.35f),
+            disabledContentColor = ParchmentInk.copy(alpha = 0.45f),
+        ),
+    ) {
+        Text("💡", fontSize = 16.sp)
+        Spacer(Modifier.width(6.dp))
+        Text("Pista · $remaining", fontWeight = FontWeight.Bold, fontSize = 15.sp, maxLines = 1)
+    }
+}
+
+@Composable
+private fun GiveUpButton(onClick: () -> Unit, modifier: Modifier = Modifier) {
+    Button(
+        onClick = onClick,
+        modifier = modifier.height(52.dp),
+        shape = PillShape,
+        contentPadding = PaddingValues(horizontal = 12.dp, vertical = 8.dp),
         colors = ButtonDefaults.buttonColors(
             containerColor = GiveUpBlue,
             contentColor = OnSea,
@@ -520,7 +570,7 @@ private fun GiveUpButton(onClick: () -> Unit) {
     ) {
         Text("⚑", fontSize = 16.sp)
         Spacer(Modifier.width(8.dp))
-        Text("Rendirme", fontWeight = FontWeight.Bold, fontSize = 16.sp)
+        Text("Rendirme", fontWeight = FontWeight.Bold, fontSize = 15.sp, maxLines = 1)
     }
 }
 
@@ -676,6 +726,8 @@ private val OpenedSlotsSaver = Saver<Set<Pair<Int, Int>>, String>(
     },
 )
 
+private const val InitialHints = 3
+private const val HitsPerHint = 3
 private const val MinZoom = 1f
 private const val MaxZoom = 5f
 private const val DoubleTapZoom = 2.5f
