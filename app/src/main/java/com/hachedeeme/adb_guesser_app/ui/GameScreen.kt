@@ -15,6 +15,7 @@ import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.aspectRatio
 import androidx.compose.foundation.layout.fillMaxHeight
 import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.foundation.layout.FlowRow
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.imePadding
@@ -39,6 +40,7 @@ import androidx.compose.runtime.mutableIntStateOf
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.produceState
 import androidx.compose.runtime.remember
+import androidx.compose.runtime.saveable.Saver
 import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
@@ -70,6 +72,7 @@ import androidx.compose.ui.window.Dialog
 import androidx.compose.ui.window.DialogProperties
 import com.hachedeeme.adb_guesser_app.data.PackRepository
 import com.hachedeeme.adb_guesser_app.domain.AnswerMatcher
+import com.hachedeeme.adb_guesser_app.domain.NamePattern
 import com.hachedeeme.adb_guesser_app.domain.Pack
 import com.hachedeeme.adb_guesser_app.ui.theme.Cream
 import com.hachedeeme.adb_guesser_app.ui.theme.CreamHint
@@ -164,14 +167,17 @@ private fun Game(pack: Pack, modifier: Modifier = Modifier) {
     var misses by rememberSaveable { mutableIntStateOf(0) }
     var streak by rememberSaveable { mutableIntStateOf(0) }
     var zoomedPath by rememberSaveable { mutableStateOf<String?>(null) }
+    var opened by rememberSaveable(stateSaver = OpenedSlotsSaver) { mutableStateOf(emptySet()) }
 
     val current = deck[index % deck.size]
+    val pattern = remember(current.answer) { NamePattern.from(current.answer) }
 
     fun resetRound() {
         guess = ""
         status = Status.PLAYING
         fieldError = FieldError.NONE
         zoomedPath = null
+        opened = emptySet()
     }
 
     fun check() {
@@ -186,6 +192,7 @@ private fun Game(pack: Pack, modifier: Modifier = Modifier) {
             streak++
             fieldError = FieldError.NONE
         } else {
+            opened = pattern.reveal(guess, opened)
             fieldError = FieldError.WRONG
         }
     }
@@ -226,6 +233,7 @@ private fun Game(pack: Pack, modifier: Modifier = Modifier) {
         )
 
         if (status == Status.PLAYING) {
+            NameMask(pattern, opened)
             GuessField(
                 value = guess,
                 prompt = pack.prompt,
@@ -396,6 +404,30 @@ private fun FramedImage(path: String, modifier: Modifier = Modifier, onClick: ()
             contentAlignment = Alignment.Center,
         ) {
             AssetImage(path, Modifier.fillMaxSize())
+        }
+    }
+}
+
+@Composable
+private fun NameMask(pattern: NamePattern, opened: Set<Pair<Int, Int>>) {
+    FlowRow(
+        modifier = Modifier.fillMaxWidth().padding(bottom = 8.dp),
+        horizontalArrangement = Arrangement.spacedBy(16.dp, Alignment.CenterHorizontally),
+        verticalArrangement = Arrangement.spacedBy(6.dp),
+    ) {
+        pattern.words.forEachIndexed { wordIndex, word ->
+            Row(horizontalArrangement = Arrangement.spacedBy(4.dp)) {
+                word.forEachIndexed { letterIndex, letter ->
+                    val shown = wordIndex to letterIndex in opened
+                    Text(
+                        text = if (shown) letter.uppercase() else "_",
+                        color = if (shown) Gold else OnSea.copy(alpha = 0.45f),
+                        fontFamily = FontFamily.Monospace,
+                        fontWeight = FontWeight.Bold,
+                        fontSize = 18.sp,
+                    )
+                }
+            }
         }
     }
 }
@@ -629,6 +661,20 @@ private fun ZoomableImage(bitmap: ImageBitmap, onDismiss: () -> Unit) {
             },
     )
 }
+
+private val OpenedSlotsSaver = Saver<Set<Pair<Int, Int>>, String>(
+    save = { opened -> opened.joinToString(",") { "${it.first}:${it.second}" } },
+    restore = { raw ->
+        if (raw.isEmpty()) {
+            emptySet()
+        } else {
+            raw.split(',').map { slot ->
+                val (word, letter) = slot.split(':')
+                word.toInt() to letter.toInt()
+            }.toSet()
+        }
+    },
+)
 
 private const val MinZoom = 1f
 private const val MaxZoom = 5f
