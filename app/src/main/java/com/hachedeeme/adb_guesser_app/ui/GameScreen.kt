@@ -9,12 +9,12 @@ import androidx.compose.foundation.gestures.detectTapGestures
 import androidx.compose.foundation.gestures.detectTransformGestures
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.BoxWithConstraints
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
-import androidx.compose.foundation.layout.aspectRatio
-import androidx.compose.foundation.layout.fillMaxHeight
 import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.FlowRow
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
@@ -36,6 +36,7 @@ import androidx.compose.material3.Text
 import androidx.compose.material3.TextButton
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
+import androidx.compose.runtime.key
 import androidx.compose.runtime.mutableFloatStateOf
 import androidx.compose.runtime.mutableIntStateOf
 import androidx.compose.runtime.mutableStateOf
@@ -66,6 +67,7 @@ import androidx.compose.ui.text.input.ImeAction
 import androidx.compose.ui.text.input.KeyboardCapitalization
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.text.style.TextDecoration
+import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.IntSize
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
@@ -73,11 +75,13 @@ import androidx.compose.ui.window.Dialog
 import androidx.compose.ui.window.DialogProperties
 import com.hachedeeme.adb_guesser_app.data.PackRepository
 import com.hachedeeme.adb_guesser_app.domain.AnswerMatcher
+import com.hachedeeme.adb_guesser_app.domain.Catalog
+import com.hachedeeme.adb_guesser_app.domain.Franchise
+import com.hachedeeme.adb_guesser_app.domain.Mode
 import com.hachedeeme.adb_guesser_app.domain.NamePattern
 import com.hachedeeme.adb_guesser_app.domain.Pack
 import com.hachedeeme.adb_guesser_app.ui.theme.Cream
 import com.hachedeeme.adb_guesser_app.ui.theme.CreamHint
-import com.hachedeeme.adb_guesser_app.ui.theme.FrameInner
 import com.hachedeeme.adb_guesser_app.ui.theme.GiveUpBlue
 import com.hachedeeme.adb_guesser_app.ui.theme.Gold
 import com.hachedeeme.adb_guesser_app.ui.theme.GoldInk
@@ -102,17 +106,21 @@ private enum class Status { PLAYING, CORRECT, REVEALED }
 
 private enum class FieldError { NONE, EMPTY, WRONG }
 
+private enum class PickerStep { FRANCHISE, MODE, PLAYING }
+
 private val SeaBrush = Brush.verticalGradient(listOf(SeaTop, SeaMid, SeaBottom))
 private val PillShape = RoundedCornerShape(28.dp)
 private val FrameShape = RoundedCornerShape(18.dp)
 private val FrameInnerShape = RoundedCornerShape(12.dp)
+private val FramePad = 6.dp
+private val FrameGap = 10.dp
 
 @Composable
 fun GameScreen(modifier: Modifier = Modifier) {
     val context = LocalContext.current
-    val state by produceState<Result<Pack>?>(initialValue = null) {
+    val state by produceState<Result<Catalog>?>(initialValue = null) {
         value = withContext(Dispatchers.IO) {
-            runCatching { PackRepository.load(context) }
+            runCatching { PackRepository.loadCatalog(context) }
         }
     }
 
@@ -128,15 +136,15 @@ fun GameScreen(modifier: Modifier = Modifier) {
             when (val result = state) {
                 null -> CenteredMessage("Cargando...")
                 else -> result.fold(
-                    onSuccess = { pack ->
-                        if (pack.cards.isEmpty()) {
-                            CenteredMessage("El pack no tiene cartas.")
+                    onSuccess = { catalog ->
+                        if (catalog.franchises.isEmpty()) {
+                            CenteredMessage("No hay franquicias.")
                         } else {
-                            Game(pack)
+                            Picker(catalog)
                         }
                     },
                     onFailure = { error ->
-                        CenteredMessage(error.message ?: "No se pudo cargar el pack")
+                        CenteredMessage(error.message ?: "No se pudo cargar el catálogo")
                     },
                 )
             }
@@ -145,7 +153,151 @@ fun GameScreen(modifier: Modifier = Modifier) {
 }
 
 @Composable
-private fun Game(pack: Pack, modifier: Modifier = Modifier) {
+private fun Picker(catalog: Catalog) {
+    var step by rememberSaveable(stateSaver = StepSaver) {
+        mutableStateOf(PickerStep.FRANCHISE)
+    }
+    var franchiseId by rememberSaveable { mutableStateOf("") }
+    var modeId by rememberSaveable { mutableStateOf("") }
+    var playId by rememberSaveable { mutableIntStateOf(0) }
+
+    val franchise = catalog.franchises.find { it.id == franchiseId }
+    val mode = franchise?.modes?.find { it.id == modeId }
+
+    when {
+        step == PickerStep.PLAYING && franchise != null && mode != null -> PackGame(
+            franchise = franchise,
+            mode = mode,
+            playId = playId,
+            onChange = { step = PickerStep.MODE },
+        )
+        step == PickerStep.MODE && franchise != null -> ChoiceScreen(
+            title = franchise.title,
+            choices = franchise.modes.map { item ->
+                item.title to {
+                    modeId = item.id
+                    playId++
+                    step = PickerStep.PLAYING
+                }
+            },
+            onBack = { step = PickerStep.FRANCHISE },
+        )
+        else -> ChoiceScreen(
+            title = "Elegí una franquicia",
+            choices = catalog.franchises.map { item ->
+                item.title to {
+                    franchiseId = item.id
+                    modeId = ""
+                    step = PickerStep.MODE
+                }
+            },
+        )
+    }
+}
+
+@Composable
+private fun ChoiceScreen(
+    title: String,
+    choices: List<Pair<String, () -> Unit>>,
+    onBack: (() -> Unit)? = null,
+) {
+    Column(
+        modifier = Modifier
+            .fillMaxSize()
+            .padding(horizontal = 24.dp),
+        verticalArrangement = Arrangement.Center,
+        horizontalAlignment = Alignment.CenterHorizontally,
+    ) {
+        Text(
+            text = title,
+            color = OnSea,
+            fontFamily = FontFamily.Serif,
+            fontWeight = FontWeight.Bold,
+            fontSize = 32.sp,
+            textAlign = TextAlign.Center,
+        )
+        Spacer(Modifier.height(28.dp))
+        choices.forEach { (label, onClick) ->
+            GoldButton(symbol = "", label = label, onClick = onClick)
+            Spacer(Modifier.height(12.dp))
+        }
+        if (onBack != null) {
+            TextButton(onClick = onBack) {
+                Text(
+                    "Volver",
+                    color = Gold,
+                    fontWeight = FontWeight.SemiBold,
+                    fontSize = 16.sp,
+                )
+            }
+        }
+    }
+}
+
+@Composable
+private fun PackGame(
+    franchise: Franchise,
+    mode: Mode,
+    playId: Int,
+    onChange: () -> Unit,
+) {
+    val context = LocalContext.current
+    val state by produceState<Result<Pack>?>(initialValue = null, franchise.id, mode.id) {
+        value = withContext(Dispatchers.IO) {
+            runCatching { PackRepository.loadPack(context, franchise, mode) }
+        }
+    }
+
+    when (val result = state) {
+        null -> Box(Modifier.fillMaxSize()) {
+            ChangePackButton(onChange, Modifier.align(Alignment.TopStart))
+            CenteredMessage("Cargando...")
+        }
+        else -> result.fold(
+            onSuccess = { pack ->
+                if (pack.cards.isEmpty()) {
+                    Box(Modifier.fillMaxSize()) {
+                        ChangePackButton(onChange, Modifier.align(Alignment.TopStart))
+                        CenteredMessage("El pack no tiene cartas.")
+                    }
+                } else {
+                    key(playId) {
+                        Game(
+                            pack = pack,
+                            imageRoot = franchise.dir,
+                            onChange = onChange,
+                        )
+                    }
+                }
+            },
+            onFailure = { error ->
+                Box(Modifier.fillMaxSize()) {
+                    ChangePackButton(onChange, Modifier.align(Alignment.TopStart))
+                    CenteredMessage(error.message ?: "No se pudo cargar el pack")
+                }
+            },
+        )
+    }
+}
+
+@Composable
+private fun ChangePackButton(onClick: () -> Unit, modifier: Modifier = Modifier) {
+    TextButton(
+        onClick = onClick,
+        modifier = modifier,
+        contentPadding = PaddingValues(horizontal = 4.dp, vertical = 0.dp),
+    ) {
+        Text("Cambiar", color = Gold, fontWeight = FontWeight.SemiBold)
+    }
+}
+
+@Composable
+private fun Game(
+    pack: Pack,
+    imageRoot: String,
+    onChange: () -> Unit,
+    modifier: Modifier = Modifier,
+) {
     val uriHandler = LocalUriHandler.current
 
     fun openSource(link: String) {
@@ -227,6 +379,7 @@ private fun Game(pack: Pack, modifier: Modifier = Modifier) {
             .padding(horizontal = 16.dp, vertical = 12.dp),
         horizontalAlignment = Alignment.CenterHorizontally,
     ) {
+        ChangePackButton(onChange, Modifier.align(Alignment.Start))
         GameHeader(
             question = index + 1,
             total = deck.size,
@@ -237,6 +390,7 @@ private fun Game(pack: Pack, modifier: Modifier = Modifier) {
 
         CardImages(
             paths = current.images,
+            imageRoot = imageRoot,
             onZoom = { zoomedPath = it },
             modifier = Modifier
                 .weight(1f)
@@ -376,58 +530,71 @@ private fun ScoreChip(score: Int, misses: Int) {
 @Composable
 private fun CardImages(
     paths: List<String>,
+    imageRoot: String,
     onZoom: (String) -> Unit,
     modifier: Modifier = Modifier,
 ) {
-    if (paths.size <= 1) {
-        Box(modifier, contentAlignment = Alignment.Center) {
-            val path = paths.firstOrNull() ?: return@Box
-            val assetPath = PackRepository.imageAssetPath(path)
-            FramedImage(
-                path = assetPath,
-                onClick = { onZoom(assetPath) },
-                modifier = Modifier
-                    .fillMaxHeight()
-                    .aspectRatio(0.82f, matchHeightConstraintsFirst = true),
-            )
+    val loaded = paths.map { path ->
+        val assetPath = PackRepository.imageAssetPath(imageRoot, path)
+        key(assetPath) { assetPath to rememberAssetBitmap(assetPath) }
+    }
+    val ready = loaded.mapNotNull { (assetPath, bitmap) ->
+        bitmap?.let { assetPath to it }
+    }
+    BoxWithConstraints(modifier, contentAlignment = Alignment.Center) {
+        if (ready.size != loaded.size || ready.isEmpty()) return@BoxWithConstraints
+        val aspects = ready.map { (_, bitmap) ->
+            bitmap.width.toFloat() / bitmap.height.toFloat()
         }
-    } else {
-        Row(
-            modifier = modifier,
-            horizontalArrangement = Arrangement.spacedBy(10.dp),
-        ) {
-            paths.forEach { path ->
-                val assetPath = PackRepository.imageAssetPath(path)
+        val contentHeight = fittedContentHeight(maxWidth, maxHeight, aspects)
+        if (contentHeight <= 0.dp) return@BoxWithConstraints
+        Row(horizontalArrangement = Arrangement.spacedBy(FrameGap)) {
+            ready.forEachIndexed { index, (assetPath, bitmap) ->
                 FramedImage(
-                    path = assetPath,
+                    bitmap = bitmap,
                     onClick = { onZoom(assetPath) },
-                    modifier = Modifier.weight(1f).fillMaxHeight(),
+                    modifier = Modifier.size(
+                        width = contentHeight * aspects[index] + FramePad * 2,
+                        height = contentHeight + FramePad * 2,
+                    ),
                 )
             }
         }
     }
 }
 
+private fun fittedContentHeight(maxWidth: Dp, maxHeight: Dp, aspects: List<Float>): Dp {
+    if (aspects.isEmpty() || aspects.any { !it.isFinite() || it <= 0f }) return 0.dp
+    if (!maxWidth.value.isFinite() || !maxHeight.value.isFinite()) return 0.dp
+    val count = aspects.size
+    val fromHeight = maxHeight - FramePad * 2
+    val chrome = FramePad * 2 * count + FrameGap * (count - 1)
+    val fromWidth = (maxWidth - chrome) / aspects.sum()
+    return minOf(fromHeight, fromWidth).coerceAtLeast(0.dp)
+}
+
 @Composable
-private fun FramedImage(path: String, modifier: Modifier = Modifier, onClick: () -> Unit) {
+private fun FramedImage(
+    bitmap: ImageBitmap,
+    onClick: () -> Unit,
+    modifier: Modifier = Modifier,
+) {
     Box(
         modifier
             .shadow(6.dp, FrameShape)
             .clip(FrameShape)
             .background(Parchment)
             .clickable(onClick = onClick)
-            .padding(6.dp),
-        contentAlignment = Alignment.Center,
+            .padding(FramePad),
     ) {
-        Box(
-            Modifier
+        Image(
+            bitmap = bitmap,
+            contentDescription = "Imagen",
+            modifier = Modifier
                 .fillMaxSize()
-                .clip(FrameInnerShape)
-                .background(FrameInner),
-            contentAlignment = Alignment.Center,
-        ) {
-            AssetImage(path, Modifier.fillMaxSize())
-        }
+                .clip(FrameInnerShape),
+            contentScale = ContentScale.FillBounds,
+        )
     }
 }
 
@@ -524,8 +691,10 @@ private fun GoldButton(symbol: String, label: String, onClick: () -> Unit) {
         ),
         elevation = ButtonDefaults.buttonElevation(defaultElevation = 4.dp),
     ) {
-        Text(symbol, fontWeight = FontWeight.Bold, fontSize = 18.sp)
-        Spacer(Modifier.width(8.dp))
+        if (symbol.isNotEmpty()) {
+            Text(symbol, fontWeight = FontWeight.Bold, fontSize = 18.sp)
+            Spacer(Modifier.width(8.dp))
+        }
         Text(label, fontWeight = FontWeight.Bold, fontSize = 18.sp)
     }
 }
@@ -711,6 +880,11 @@ private fun ZoomableImage(bitmap: ImageBitmap, onDismiss: () -> Unit) {
             },
     )
 }
+
+private val StepSaver = Saver<PickerStep, String>(
+    save = { it.name },
+    restore = { PickerStep.valueOf(it) },
+)
 
 private val OpenedSlotsSaver = Saver<Set<Pair<Int, Int>>, String>(
     save = { opened -> opened.joinToString(",") { "${it.first}:${it.second}" } },

@@ -4,7 +4,7 @@ App de Android para adivinar personajes a partir de las imágenes de un pack. El
 
 ## Qué hace
 
-1. Carga `assets/packs/one-piece/pack.json` y mezcla las cartas.
+1. Pide una franquicia y después Manga o Anime. Carga el pack elegido y mezcla las cartas.
 2. Muestra las imágenes de la carta actual. Un toque abre el zoom: pellizco para acercar, doble toque para el zoom fijo, un toque sin zoom cierra.
 3. Compara lo escrito con la respuesta. Si está bien, suma un acierto. "Rendirme" muestra el nombre sin sumar.
 4. El nombre revelado abre `source` en el navegador cuando la carta lo trae, `source` debe ser un link a la wiki del personaje en cuestion.
@@ -28,17 +28,18 @@ Desde `adb-guesser-app/`, con un dispositivo o emulador conectado:
 
 ## El pack
 
-`PackRepository` lee un solo directorio, `packs/one-piece`. `pack.json` va en el repo. Las imágenes no: `app/src/main/assets/packs/*/images/` está en `.gitignore`.
+`assets/catalog.json` lista las franquicias y, dentro de cada una, Manga y Anime. `PackRepository` carga el JSON del modo elegido. Esos JSON van en el repo. Las imágenes no: `app/src/main/assets/packs/*/images/` está en `.gitignore`.
 
 Para armar el directorio a partir de una corrida del scraper:
 
 ```bash
 mkdir -p app/src/main/assets/packs/one-piece
-cp ../opw-scraper/data/pack.json app/src/main/assets/packs/one-piece/
+cp ../opw-scraper/data/pack-manga.json app/src/main/assets/packs/one-piece/pack-manga.json
+cp ../opw-scraper/data/pack-anime.json app/src/main/assets/packs/one-piece/pack-anime.json
 cp -a ../opw-scraper/data/images app/src/main/assets/packs/one-piece/
 ```
 
-Las rutas de `images` en el JSON son relativas a ese directorio (`images/<id>_<clave>.webp`).
+Las rutas de `images` en cada JSON son relativas a ese directorio (`images/manga/<archivo>.webp` o `images/anime/<archivo>.webp`).
 
 ```json
 {
@@ -50,8 +51,8 @@ Las rutas de `images` en el JSON son relativas a ese directorio (`images/<id>_<c
       "id": "3f9a1c2e",
       "answer": "Monkey D. Luffy",
       "images": [
-        "images/3f9a1c2e_pre_timeskip.webp",
-        "images/3f9a1c2e_post_timeskip.webp"
+        "images/manga/3f9a1c2e_manga_pre_timeskip.webp",
+        "images/manga/3f9a1c2e_manga_post_timeskip.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Monkey_D._Luffy"
     }
