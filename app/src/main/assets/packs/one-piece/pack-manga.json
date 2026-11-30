@@ -1,13 +1,13 @@
 {
-  "id": "one-piece",
-  "title": "One Piece",
+  "id": "one-piece-manga",
+  "title": "One Piece (manga)",
   "prompt": "¿Quién es?",
   "cards": [
     {
       "id": "eefc1912",
       "answer": "A O",
       "images": [
-        "images/eefc1912_manga.webp"
+        "images/manga/eefc1912_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/A_O"
     },
@@ -15,7 +15,7 @@
       "id": "69674127",
       "answer": "Abdullah",
       "images": [
-        "images/69674127_manga.webp"
+        "images/manga/69674127_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Abdullah"
     },
@@ -23,7 +23,7 @@
       "id": "ada92891",
       "answer": "Absalom",
       "images": [
-        "images/ada92891_manga.webp"
+        "images/manga/ada92891_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Absalom"
     },
@@ -31,7 +31,7 @@
       "id": "eb1e9a23",
       "answer": "Acilia",
       "images": [
-        "images/eb1e9a23_manga.webp"
+        "images/manga/eb1e9a23_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Acilia"
     },
@@ -39,7 +39,7 @@
       "id": "7575d19a",
       "answer": "Ahiru",
       "images": [
-        "images/7575d19a_manga.webp"
+        "images/manga/7575d19a_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Ahiru"
     },
@@ -47,8 +47,8 @@
       "id": "0b3aa1d3",
       "answer": "Aisa",
       "images": [
-        "images/0b3aa1d3_pre_timeskip.webp",
-        "images/0b3aa1d3_post_timeskip.webp"
+        "images/manga/0b3aa1d3_manga_pre_timeskip.webp",
+        "images/manga/0b3aa1d3_manga_post_timeskip.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Aisa"
     },
@@ -56,7 +56,7 @@
       "id": "7bacc97d",
       "answer": "Aladine",
       "images": [
-        "images/7bacc97d_manga.webp"
+        "images/manga/7bacc97d_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Aladine"
     },
@@ -64,7 +64,7 @@
       "id": "8417381d",
       "answer": "Albion",
       "images": [
-        "images/8417381d_manga.webp"
+        "images/manga/8417381d_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Albion"
     },
@@ -72,8 +72,8 @@
       "id": "f3c341b6",
       "answer": "Alice",
       "images": [
-        "images/f3c341b6_pre_timeskip.webp",
-        "images/f3c341b6_post_timeskip.webp"
+        "images/manga/f3c341b6_manga_pre_timeskip.webp",
+        "images/manga/f3c341b6_manga_post_timeskip.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Alice"
     },
@@ -81,7 +81,7 @@
       "id": "c66ccdc1",
       "answer": "Alpacaman",
       "images": [
-        "images/c66ccdc1_manga.webp"
+        "images/manga/c66ccdc1_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Alpacaman"
     },
@@ -89,7 +89,7 @@
       "id": "2b594696",
       "answer": "Alpha",
       "images": [
-        "images/2b594696_manga.webp"
+        "images/manga/2b594696_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Alpha"
     },
@@ -97,7 +97,7 @@
       "id": "e27cd987",
       "answer": "Alvida",
       "images": [
-        "images/e27cd987_manga.webp"
+        "images/manga/e27cd987_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Alvida"
     },
@@ -105,8 +105,8 @@
       "id": "4bed2d55",
       "answer": "Amazon",
       "images": [
-        "images/4bed2d55_pre_timeskip.webp",
-        "images/4bed2d55_post_timeskip.webp"
+        "images/manga/4bed2d55_manga_pre_timeskip.webp",
+        "images/manga/4bed2d55_manga_post_timeskip.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Amazon"
     },
@@ -114,7 +114,7 @@
       "id": "efda56a2",
       "answer": "Baskerville",
       "images": [
-        "images/efda56a2_manga.webp"
+        "images/manga/efda56a2_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Baskerville"
     },
@@ -122,7 +122,7 @@
       "id": "14e18d82",
       "answer": "Andre",
       "images": [
-        "images/14e18d82_manga.webp"
+        "images/manga/14e18d82_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Andre"
     },
@@ -130,7 +130,7 @@
       "id": "56ac1f98",
       "answer": "Ange",
       "images": [
-        "images/56ac1f98_manga.webp"
+        "images/manga/56ac1f98_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Ange"
     },
@@ -138,7 +138,7 @@
       "id": "5232bd3f",
       "answer": "Aphelandra",
       "images": [
-        "images/5232bd3f_manga.webp"
+        "images/manga/5232bd3f_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Aphelandra"
     },
@@ -146,7 +146,7 @@
       "id": "8dd8926a",
       "answer": "Aramaki",
       "images": [
-        "images/8dd8926a_manga.webp"
+        "images/manga/8dd8926a_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Aramaki"
     },
@@ -154,7 +154,7 @@
       "id": "c1f8a23a",
       "answer": "Arlong",
       "images": [
-        "images/c1f8a23a_manga.webp"
+        "images/manga/c1f8a23a_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Arlong"
     },
@@ -162,7 +162,7 @@
       "id": "edf8f560",
       "answer": "Ashura Doji",
       "images": [
-        "images/edf8f560_manga.webp"
+        "images/manga/edf8f560_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Ashura_Doji"
     },
@@ -170,7 +170,7 @@
       "id": "da55e711",
       "answer": "Asla",
       "images": [
-        "images/da55e711_manga.webp"
+        "images/manga/da55e711_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Asla"
     },
@@ -178,7 +178,7 @@
       "id": "58278760",
       "answer": "Vegapunk/Atlas",
       "images": [
-        "images/58278760_manga.webp"
+        "images/manga/58278760_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Vegapunk/Atlas"
     },
@@ -186,7 +186,7 @@
       "id": "fe51c65b",
       "answer": "Atmos",
       "images": [
-        "images/fe51c65b_manga.webp"
+        "images/manga/fe51c65b_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Atmos"
     },
@@ -194,8 +194,8 @@
       "id": "5fbf092e",
       "answer": "Attach",
       "images": [
-        "images/5fbf092e_pre_timeskip.webp",
-        "images/5fbf092e_post_timeskip.webp"
+        "images/manga/5fbf092e_manga_pre_timeskip.webp",
+        "images/manga/5fbf092e_manga_post_timeskip.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Attach"
     },
@@ -203,8 +203,8 @@
       "id": "0a6a2acc",
       "answer": "Avalo Pizarro",
       "images": [
-        "images/0a6a2acc_pre_timeskip.webp",
-        "images/0a6a2acc_post_timeskip.webp"
+        "images/manga/0a6a2acc_manga_pre_timeskip.webp",
+        "images/manga/0a6a2acc_manga_post_timeskip.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Avalo_Pizarro"
     },
@@ -212,7 +212,7 @@
       "id": "7bbbb2f1",
       "answer": "Babanuki",
       "images": [
-        "images/7bbbb2f1_manga.webp"
+        "images/manga/7bbbb2f1_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Babanuki"
     },
@@ -220,7 +220,7 @@
       "id": "76b3e15e",
       "answer": "Babe",
       "images": [
-        "images/76b3e15e_manga.webp"
+        "images/manga/76b3e15e_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Babe"
     },
@@ -228,7 +228,7 @@
       "id": "053745ff",
       "answer": "Baby 5",
       "images": [
-        "images/053745ff_manga.webp"
+        "images/manga/053745ff_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Baby_5"
     },
@@ -236,7 +236,7 @@
       "id": "84ec40bf",
       "answer": "Bacura",
       "images": [
-        "images/84ec40bf_manga.webp"
+        "images/manga/84ec40bf_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Bacura"
     },
@@ -244,7 +244,7 @@
       "id": "2533501c",
       "answer": "Bao Huang",
       "images": [
-        "images/2533501c_manga.webp"
+        "images/manga/2533501c_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Bao_Huang"
     },
@@ -252,7 +252,7 @@
       "id": "c7803271",
       "answer": "Barbel",
       "images": [
-        "images/c7803271_manga.webp"
+        "images/manga/c7803271_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Barbel"
     },
@@ -260,7 +260,7 @@
       "id": "2d87356b",
       "answer": "Bariete",
       "images": [
-        "images/2d87356b_manga.webp"
+        "images/manga/2d87356b_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Bariete"
     },
@@ -268,7 +268,7 @@
       "id": "b807956d",
       "answer": "Bartholomew Kuma",
       "images": [
-        "images/b807956d_manga.webp"
+        "images/manga/b807956d_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Bartholomew_Kuma"
     },
@@ -276,7 +276,7 @@
       "id": "69fca4c1",
       "answer": "Bartolomeo",
       "images": [
-        "images/69fca4c1_manga.webp"
+        "images/manga/69fca4c1_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Bartolomeo"
     },
@@ -284,8 +284,8 @@
       "id": "0b1ad5fd",
       "answer": "Basil Hawkins",
       "images": [
-        "images/0b1ad5fd_pre_timeskip.webp",
-        "images/0b1ad5fd_post_timeskip.webp"
+        "images/manga/0b1ad5fd_manga_pre_timeskip.webp",
+        "images/manga/0b1ad5fd_manga_post_timeskip.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Basil_Hawkins"
     },
@@ -293,7 +293,7 @@
       "id": "d8ad9ef9",
       "answer": "Bastille",
       "images": [
-        "images/d8ad9ef9_manga.webp"
+        "images/manga/d8ad9ef9_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Bastille"
     },
@@ -301,7 +301,7 @@
       "id": "fb056345",
       "answer": "Batman",
       "images": [
-        "images/fb056345_manga.webp"
+        "images/manga/fb056345_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Batman"
     },
@@ -309,7 +309,7 @@
       "id": "708a9b1a",
       "answer": "Beer VI",
       "images": [
-        "images/708a9b1a_manga.webp"
+        "images/manga/708a9b1a_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Beer_VI"
     },
@@ -317,7 +317,7 @@
       "id": "4c9a3011",
       "answer": "Belo Betty",
       "images": [
-        "images/4c9a3011_manga.webp"
+        "images/manga/4c9a3011_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Belo_Betty"
     },
@@ -325,7 +325,7 @@
       "id": "ca713d14",
       "answer": "Belladonna",
       "images": [
-        "images/ca713d14_manga.webp"
+        "images/manga/ca713d14_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Belladonna"
     },
@@ -333,8 +333,8 @@
       "id": "770f9165",
       "answer": "Bellamy",
       "images": [
-        "images/770f9165_pre_timeskip.webp",
-        "images/770f9165_post_timeskip.webp"
+        "images/manga/770f9165_manga_pre_timeskip.webp",
+        "images/manga/770f9165_manga_post_timeskip.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Bellamy"
     },
@@ -342,7 +342,7 @@
       "id": "f4183b73",
       "answer": "Bell-mère",
       "images": [
-        "images/f4183b73_manga.webp"
+        "images/manga/f4183b73_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Bell-m%C3%A8re"
     },
@@ -350,7 +350,7 @@
       "id": "34e8f82b",
       "answer": "Benn Beckman",
       "images": [
-        "images/34e8f82b_manga.webp"
+        "images/manga/34e8f82b_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Benn_Beckman"
     },
@@ -358,7 +358,7 @@
       "id": "d623f697",
       "answer": "Bentham",
       "images": [
-        "images/d623f697_manga.webp"
+        "images/manga/d623f697_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Bentham"
     },
@@ -366,7 +366,7 @@
       "id": "8d33afff",
       "answer": "Bepo",
       "images": [
-        "images/8d33afff_manga.webp"
+        "images/manga/8d33afff_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Bepo"
     },
@@ -374,7 +374,7 @@
       "id": "d61a558c",
       "answer": "Bian",
       "images": [
-        "images/d61a558c_manga.webp"
+        "images/manga/d61a558c_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Bian"
     },
@@ -382,7 +382,7 @@
       "id": "9eb18179",
       "answer": "Biblo",
       "images": [
-        "images/9eb18179_manga.webp"
+        "images/manga/9eb18179_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Biblo"
     },
@@ -390,7 +390,7 @@
       "id": "fcb683e5",
       "answer": "Big Pan",
       "images": [
-        "images/fcb683e5_manga.webp"
+        "images/manga/fcb683e5_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Big_Pan"
     },
@@ -398,7 +398,7 @@
       "id": "23c9bf6f",
       "answer": "Black Maria",
       "images": [
-        "images/23c9bf6f_manga.webp"
+        "images/manga/23c9bf6f_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Black_Maria"
     },
@@ -406,7 +406,7 @@
       "id": "289790be",
       "answer": "Blackback",
       "images": [
-        "images/289790be_manga.webp"
+        "images/manga/289790be_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Blackback"
     },
@@ -414,7 +414,7 @@
       "id": "d2780c3f",
       "answer": "Blamenco",
       "images": [
-        "images/d2780c3f_manga.webp"
+        "images/manga/d2780c3f_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Blamenco"
     },
@@ -422,7 +422,7 @@
       "id": "f61b9f08",
       "answer": "Blenheim",
       "images": [
-        "images/f61b9f08_manga.webp"
+        "images/manga/f61b9f08_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Blenheim"
     },
@@ -430,7 +430,7 @@
       "id": "3f4422c9",
       "answer": "Blue Gilly",
       "images": [
-        "images/3f4422c9_manga.webp"
+        "images/manga/3f4422c9_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Blue_Gilly"
     },
@@ -438,7 +438,7 @@
       "id": "77e9d89b",
       "answer": "Bluegrass",
       "images": [
-        "images/77e9d89b_manga.webp"
+        "images/manga/77e9d89b_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Bluegrass"
     },
@@ -446,7 +446,7 @@
       "id": "4eb8a874",
       "answer": "Bluejam",
       "images": [
-        "images/4eb8a874_manga.webp"
+        "images/manga/4eb8a874_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Bluejam"
     },
@@ -454,8 +454,8 @@
       "id": "24487862",
       "answer": "Blueno",
       "images": [
-        "images/24487862_pre_timeskip.webp",
-        "images/24487862_post_timeskip.webp"
+        "images/manga/24487862_manga_pre_timeskip.webp",
+        "images/manga/24487862_manga_post_timeskip.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Blueno"
     },
@@ -463,7 +463,7 @@
       "id": "4a830478",
       "answer": "Boa Hancock",
       "images": [
-        "images/4a830478_manga.webp"
+        "images/manga/4a830478_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Boa_Hancock"
     },
@@ -471,7 +471,7 @@
       "id": "a8aa2bd6",
       "answer": "Boa Marigold",
       "images": [
-        "images/a8aa2bd6_manga.webp"
+        "images/manga/a8aa2bd6_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Boa_Marigold"
     },
@@ -479,7 +479,7 @@
       "id": "824fba75",
       "answer": "Boa Sandersonia",
       "images": [
-        "images/824fba75_manga.webp"
+        "images/manga/824fba75_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Boa_Sandersonia"
     },
@@ -487,7 +487,7 @@
       "id": "3c0cf282",
       "answer": "Bobbin",
       "images": [
-        "images/3c0cf282_manga.webp"
+        "images/manga/3c0cf282_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Bobbin"
     },
@@ -495,7 +495,7 @@
       "id": "448d0c14",
       "answer": "Bobby Funk",
       "images": [
-        "images/448d0c14_manga.webp"
+        "images/manga/448d0c14_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Bobby_Funk"
     },
@@ -503,7 +503,7 @@
       "id": "7a9571fc",
       "answer": "Bogard",
       "images": [
-        "images/7a9571fc_manga.webp"
+        "images/manga/7a9571fc_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Bogard"
     },
@@ -511,7 +511,7 @@
       "id": "ed47c7ec",
       "answer": "Bomba",
       "images": [
-        "images/ed47c7ec_manga.webp"
+        "images/manga/ed47c7ec_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Bomba"
     },
@@ -519,7 +519,7 @@
       "id": "6a5c3080",
       "answer": "Bonk Punch",
       "images": [
-        "images/6a5c3080_manga.webp"
+        "images/manga/6a5c3080_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Bonk_Punch"
     },
@@ -527,7 +527,7 @@
       "id": "3bba42ba",
       "answer": "Boo",
       "images": [
-        "images/3bba42ba_manga.webp"
+        "images/manga/3bba42ba_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Boo"
     },
@@ -535,8 +535,8 @@
       "id": "4edae7e8",
       "answer": "Boodle",
       "images": [
-        "images/4edae7e8_pre_timeskip.webp",
-        "images/4edae7e8_post_timeskip.webp"
+        "images/manga/4edae7e8_manga_pre_timeskip.webp",
+        "images/manga/4edae7e8_manga_post_timeskip.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Boodle"
     },
@@ -544,7 +544,7 @@
       "id": "d032dfa0",
       "answer": "Borsalino",
       "images": [
-        "images/d032dfa0_manga.webp"
+        "images/manga/d032dfa0_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Borsalino"
     },
@@ -552,7 +552,7 @@
       "id": "1aad7fe1",
       "answer": "Braham",
       "images": [
-        "images/1aad7fe1_manga.webp"
+        "images/manga/1aad7fe1_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Braham"
     },
@@ -560,8 +560,8 @@
       "id": "222eff9e",
       "answer": "Brannew",
       "images": [
-        "images/222eff9e_pre_timeskip.webp",
-        "images/222eff9e_post_timeskip.webp"
+        "images/manga/222eff9e_manga_pre_timeskip.webp",
+        "images/manga/222eff9e_manga_post_timeskip.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Brannew"
     },
@@ -569,7 +569,7 @@
       "id": "8d5c9ab3",
       "answer": "Briscola",
       "images": [
-        "images/8d5c9ab3_manga.webp"
+        "images/manga/8d5c9ab3_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Briscola"
     },
@@ -577,7 +577,7 @@
       "id": "3660f961",
       "answer": "Brogy",
       "images": [
-        "images/3660f961_manga.webp"
+        "images/manga/3660f961_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Brogy"
     },
@@ -585,8 +585,8 @@
       "id": "a8f9c332",
       "answer": "Brook",
       "images": [
-        "images/a8f9c332_pre_timeskip.webp",
-        "images/a8f9c332_post_timeskip.webp"
+        "images/manga/a8f9c332_manga_pre_timeskip.webp",
+        "images/manga/a8f9c332_manga_post_timeskip.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Brook"
     },
@@ -594,7 +594,7 @@
       "id": "5a773127",
       "answer": "Buchi",
       "images": [
-        "images/5a773127_manga.webp"
+        "images/manga/5a773127_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Buchi"
     },
@@ -602,7 +602,7 @@
       "id": "63ed99e2",
       "answer": "Buckingham Stussy",
       "images": [
-        "images/63ed99e2_manga.webp"
+        "images/manga/63ed99e2_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Buckingham_Stussy"
     },
@@ -610,7 +610,7 @@
       "id": "4a610632",
       "answer": "Buffalo",
       "images": [
-        "images/4a610632_manga.webp"
+        "images/manga/4a610632_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Buffalo"
     },
@@ -618,8 +618,8 @@
       "id": "dbd3b3d3",
       "answer": "Buggy",
       "images": [
-        "images/dbd3b3d3_pre_timeskip.webp",
-        "images/dbd3b3d3_post_timeskip.webp"
+        "images/manga/dbd3b3d3_manga_pre_timeskip.webp",
+        "images/manga/dbd3b3d3_manga_post_timeskip.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Buggy"
     },
@@ -627,7 +627,7 @@
       "id": "ca66c189",
       "answer": "Building Snake",
       "images": [
-        "images/ca66c189_manga.webp"
+        "images/manga/ca66c189_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Building_Snake"
     },
@@ -635,7 +635,7 @@
       "id": "53be38d2",
       "answer": "Cabaji",
       "images": [
-        "images/53be38d2_manga.webp"
+        "images/manga/53be38d2_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Cabaji"
     },
@@ -643,7 +643,7 @@
       "id": "5a8b8642",
       "answer": "Caesar Clown",
       "images": [
-        "images/5a8b8642_manga.webp"
+        "images/manga/5a8b8642_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Caesar_Clown"
     },
@@ -651,8 +651,8 @@
       "id": "29aee03a",
       "answer": "Camie",
       "images": [
-        "images/29aee03a_pre_timeskip.webp",
-        "images/29aee03a_post_timeskip.webp"
+        "images/manga/29aee03a_manga_pre_timeskip.webp",
+        "images/manga/29aee03a_manga_post_timeskip.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Camie"
     },
@@ -660,7 +660,7 @@
       "id": "7cd059bc",
       "answer": "Candelle",
       "images": [
-        "images/7cd059bc_manga.webp"
+        "images/manga/7cd059bc_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Candelle"
     },
@@ -668,7 +668,7 @@
       "id": "7692db3f",
       "answer": "Candy",
       "images": [
-        "images/7692db3f_manga.webp"
+        "images/manga/7692db3f_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Candy"
     },
@@ -676,8 +676,8 @@
       "id": "50819b3f",
       "answer": "Capone Bege",
       "images": [
-        "images/50819b3f_pre_timeskip.webp",
-        "images/50819b3f_post_timeskip.webp"
+        "images/manga/50819b3f_manga_pre_timeskip.webp",
+        "images/manga/50819b3f_manga_post_timeskip.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Capone_Bege"
     },
@@ -685,7 +685,7 @@
       "id": "fa3fa119",
       "answer": "Capone Pez",
       "images": [
-        "images/fa3fa119_manga.webp"
+        "images/manga/fa3fa119_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Capone_Pez"
     },
@@ -693,7 +693,7 @@
       "id": "d2b9019f",
       "answer": "Caribou",
       "images": [
-        "images/d2b9019f_manga.webp"
+        "images/manga/d2b9019f_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Caribou"
     },
@@ -701,7 +701,7 @@
       "id": "9b32e944",
       "answer": "Carmel",
       "images": [
-        "images/9b32e944_manga.webp"
+        "images/manga/9b32e944_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Carmel"
     },
@@ -709,8 +709,8 @@
       "id": "db0a187f",
       "answer": "Carne",
       "images": [
-        "images/db0a187f_pre_timeskip.webp",
-        "images/db0a187f_post_timeskip.webp"
+        "images/manga/db0a187f_manga_pre_timeskip.webp",
+        "images/manga/db0a187f_manga_post_timeskip.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Carne"
     },
@@ -718,7 +718,7 @@
       "id": "8ab36ffd",
       "answer": "Carrot",
       "images": [
-        "images/8ab36ffd_manga.webp"
+        "images/manga/8ab36ffd_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Carrot"
     },
@@ -726,8 +726,8 @@
       "id": "c5e950f2",
       "answer": "Catarina Devon",
       "images": [
-        "images/c5e950f2_pre_timeskip.webp",
-        "images/c5e950f2_post_timeskip.webp"
+        "images/manga/c5e950f2_manga_pre_timeskip.webp",
+        "images/manga/c5e950f2_manga_post_timeskip.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Catarina_Devon"
     },
@@ -735,7 +735,7 @@
       "id": "4d89d457",
       "answer": "Cavendish",
       "images": [
-        "images/4d89d457_manga.webp"
+        "images/manga/4d89d457_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Cavendish"
     },
@@ -743,7 +743,7 @@
       "id": "3fab3624",
       "answer": "Cerberus",
       "images": [
-        "images/3fab3624_manga.webp"
+        "images/manga/3fab3624_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Cerberus"
     },
@@ -751,8 +751,8 @@
       "id": "e34f7d25",
       "answer": "Chabo",
       "images": [
-        "images/e34f7d25_pre_timeskip.webp",
-        "images/e34f7d25_post_timeskip.webp"
+        "images/manga/e34f7d25_manga_pre_timeskip.webp",
+        "images/manga/e34f7d25_manga_post_timeskip.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Chabo"
     },
@@ -760,8 +760,8 @@
       "id": "62cbfb21",
       "answer": "Chadros Higelyges",
       "images": [
-        "images/62cbfb21_pre_timeskip.webp",
-        "images/62cbfb21_post_timeskip.webp"
+        "images/manga/62cbfb21_manga_pre_timeskip.webp",
+        "images/manga/62cbfb21_manga_post_timeskip.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Chadros_Higelyges"
     },
@@ -769,7 +769,7 @@
       "id": "010298c1",
       "answer": "Chaka",
       "images": [
-        "images/010298c1_manga.webp"
+        "images/manga/010298c1_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Chaka"
     },
@@ -777,7 +777,7 @@
       "id": "205dd627",
       "answer": "Charlotte Amande",
       "images": [
-        "images/205dd627_manga.webp"
+        "images/manga/205dd627_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Charlotte_Amande"
     },
@@ -785,7 +785,7 @@
       "id": "032e26fa",
       "answer": "Charlotte Bavarois",
       "images": [
-        "images/032e26fa_manga.webp"
+        "images/manga/032e26fa_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Charlotte_Bavarois"
     },
@@ -793,7 +793,7 @@
       "id": "217eb16c",
       "answer": "Charlotte Brownie",
       "images": [
-        "images/217eb16c_manga.webp"
+        "images/manga/217eb16c_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Charlotte_Brownie"
     },
@@ -801,7 +801,7 @@
       "id": "21248778",
       "answer": "Charlotte Brûlée",
       "images": [
-        "images/21248778_manga.webp"
+        "images/manga/21248778_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Charlotte_Br%C3%BBl%C3%A9e"
     },
@@ -809,7 +809,7 @@
       "id": "2cf5fe0b",
       "answer": "Charlotte Chiffon",
       "images": [
-        "images/2cf5fe0b_manga.webp"
+        "images/manga/2cf5fe0b_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Charlotte_Chiffon"
     },
@@ -817,7 +817,7 @@
       "id": "ebfc1287",
       "answer": "Charlotte Cinnamon",
       "images": [
-        "images/ebfc1287_manga.webp"
+        "images/manga/ebfc1287_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Charlotte_Cinnamon"
     },
@@ -825,7 +825,7 @@
       "id": "fafeaf5e",
       "answer": "Charlotte Citron",
       "images": [
-        "images/fafeaf5e_manga.webp"
+        "images/manga/fafeaf5e_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Charlotte_Citron"
     },
@@ -833,7 +833,7 @@
       "id": "a83d5ab3",
       "answer": "Charlotte Compote",
       "images": [
-        "images/a83d5ab3_manga.webp"
+        "images/manga/a83d5ab3_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Charlotte_Compote"
     },
@@ -841,7 +841,7 @@
       "id": "55ef3807",
       "answer": "Charlotte Counter",
       "images": [
-        "images/55ef3807_manga.webp"
+        "images/manga/55ef3807_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Charlotte_Counter"
     },
@@ -849,7 +849,7 @@
       "id": "174ffc31",
       "answer": "Charlotte Cracker",
       "images": [
-        "images/174ffc31_manga.webp"
+        "images/manga/174ffc31_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Charlotte_Cracker"
     },
@@ -857,7 +857,7 @@
       "id": "7a97f63b",
       "answer": "Charlotte Daifuku",
       "images": [
-        "images/7a97f63b_manga.webp"
+        "images/manga/7a97f63b_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Charlotte_Daifuku"
     },
@@ -865,7 +865,7 @@
       "id": "897b10f0",
       "answer": "Charlotte Flampe",
       "images": [
-        "images/897b10f0_manga.webp"
+        "images/manga/897b10f0_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Charlotte_Flampe"
     },
@@ -873,7 +873,7 @@
       "id": "a8cfee72",
       "answer": "Charlotte Galette",
       "images": [
-        "images/a8cfee72_manga.webp"
+        "images/manga/a8cfee72_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Charlotte_Galette"
     },
@@ -881,7 +881,7 @@
       "id": "fc04fcdf",
       "answer": "Charlotte Joconde",
       "images": [
-        "images/fc04fcdf_manga.webp"
+        "images/manga/fc04fcdf_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Charlotte_Joconde"
     },
@@ -889,7 +889,7 @@
       "id": "f2def026",
       "answer": "Charlotte Joscarpone",
       "images": [
-        "images/f2def026_manga.webp"
+        "images/manga/f2def026_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Charlotte_Joscarpone"
     },
@@ -897,7 +897,7 @@
       "id": "8f873bdf",
       "answer": "Charlotte Katakuri",
       "images": [
-        "images/8f873bdf_manga.webp"
+        "images/manga/8f873bdf_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Charlotte_Katakuri"
     },
@@ -905,7 +905,7 @@
       "id": "64e85de0",
       "answer": "Charlotte Linlin",
       "images": [
-        "images/64e85de0_manga.webp"
+        "images/manga/64e85de0_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Charlotte_Linlin"
     },
@@ -913,8 +913,8 @@
       "id": "f7fe4a41",
       "answer": "Charlotte Lola",
       "images": [
-        "images/f7fe4a41_pre_timeskip.webp",
-        "images/f7fe4a41_post_timeskip.webp"
+        "images/manga/f7fe4a41_manga_pre_timeskip.webp",
+        "images/manga/f7fe4a41_manga_post_timeskip.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Charlotte_Lola"
     },
@@ -922,7 +922,7 @@
       "id": "ba683a2b",
       "answer": "Charlotte Mascarpone",
       "images": [
-        "images/ba683a2b_manga.webp"
+        "images/manga/ba683a2b_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Charlotte_Mascarpone"
     },
@@ -930,7 +930,7 @@
       "id": "59dc22b3",
       "answer": "Charlotte Mont-d'Or",
       "images": [
-        "images/59dc22b3_manga.webp"
+        "images/manga/59dc22b3_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Charlotte_Mont-d%27Or"
     },
@@ -938,7 +938,7 @@
       "id": "f554b5c5",
       "answer": "Charlotte Moscato",
       "images": [
-        "images/f554b5c5_manga.webp"
+        "images/manga/f554b5c5_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Charlotte_Moscato"
     },
@@ -946,7 +946,7 @@
       "id": "dd1ac339",
       "answer": "Charlotte Opera",
       "images": [
-        "images/dd1ac339_manga.webp"
+        "images/manga/dd1ac339_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Charlotte_Opera"
     },
@@ -954,7 +954,7 @@
       "id": "b41f1797",
       "answer": "Charlotte Oven",
       "images": [
-        "images/b41f1797_manga.webp"
+        "images/manga/b41f1797_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Charlotte_Oven"
     },
@@ -962,7 +962,7 @@
       "id": "b8e90191",
       "answer": "Charlotte Perospero",
       "images": [
-        "images/b8e90191_manga.webp"
+        "images/manga/b8e90191_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Charlotte_Perospero"
     },
@@ -970,7 +970,7 @@
       "id": "881ecfaf",
       "answer": "Charlotte Praline",
       "images": [
-        "images/881ecfaf_manga.webp"
+        "images/manga/881ecfaf_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Charlotte_Praline"
     },
@@ -978,7 +978,7 @@
       "id": "cd79843f",
       "answer": "Charlotte Pudding",
       "images": [
-        "images/cd79843f_manga.webp"
+        "images/manga/cd79843f_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Charlotte_Pudding"
     },
@@ -986,7 +986,7 @@
       "id": "cca1f031",
       "answer": "Charlotte Raisin",
       "images": [
-        "images/cca1f031_manga.webp"
+        "images/manga/cca1f031_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Charlotte_Raisin"
     },
@@ -994,7 +994,7 @@
       "id": "84dfd418",
       "answer": "Charlotte Smoothie",
       "images": [
-        "images/84dfd418_manga.webp"
+        "images/manga/84dfd418_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Charlotte_Smoothie"
     },
@@ -1002,7 +1002,7 @@
       "id": "cb322a03",
       "answer": "Charlotte Snack",
       "images": [
-        "images/cb322a03_manga.webp"
+        "images/manga/cb322a03_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Charlotte_Snack"
     },
@@ -1010,7 +1010,7 @@
       "id": "a40f622e",
       "answer": "Chess",
       "images": [
-        "images/a40f622e_manga.webp"
+        "images/manga/a40f622e_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Chess"
     },
@@ -1018,7 +1018,7 @@
       "id": "3997c784",
       "answer": "Chew",
       "images": [
-        "images/3997c784_manga.webp"
+        "images/manga/3997c784_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Chew"
     },
@@ -1026,8 +1026,8 @@
       "id": "67bdadaf",
       "answer": "Chimney",
       "images": [
-        "images/67bdadaf_pre_timeskip.webp",
-        "images/67bdadaf_post_timeskip.webp"
+        "images/manga/67bdadaf_manga_pre_timeskip.webp",
+        "images/manga/67bdadaf_manga_post_timeskip.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Chimney"
     },
@@ -1035,7 +1035,7 @@
       "id": "1e8662a6",
       "answer": "Chinjao",
       "images": [
-        "images/1e8662a6_manga.webp"
+        "images/manga/1e8662a6_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Chinjao"
     },
@@ -1043,7 +1043,7 @@
       "id": "01785a66",
       "answer": "Cho",
       "images": [
-        "images/01785a66_manga.webp"
+        "images/manga/01785a66_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Cho"
     },
@@ -1051,7 +1051,7 @@
       "id": "f33e2176",
       "answer": "Chocolat",
       "images": [
-        "images/f33e2176_manga.webp"
+        "images/manga/f33e2176_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Chocolat"
     },
@@ -1059,8 +1059,8 @@
       "id": "c3dd911d",
       "answer": "Chouchou",
       "images": [
-        "images/c3dd911d_pre_timeskip.webp",
-        "images/c3dd911d_post_timeskip.webp"
+        "images/manga/c3dd911d_manga_pre_timeskip.webp",
+        "images/manga/c3dd911d_manga_post_timeskip.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Chouchou"
     },
@@ -1068,7 +1068,7 @@
       "id": "d34ac54f",
       "answer": "Clapp",
       "images": [
-        "images/d34ac54f_manga.webp"
+        "images/manga/d34ac54f_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Clapp"
     },
@@ -1076,7 +1076,7 @@
       "id": "0003c54a",
       "answer": "Clou D. Clover",
       "images": [
-        "images/0003c54a_manga.webp"
+        "images/manga/0003c54a_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Clou_D._Clover"
     },
@@ -1084,7 +1084,7 @@
       "id": "976f5b92",
       "answer": "Coburn",
       "images": [
-        "images/976f5b92_manga.webp"
+        "images/manga/976f5b92_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Coburn"
     },
@@ -1092,7 +1092,7 @@
       "id": "fb98c882",
       "answer": "Cocoa",
       "images": [
-        "images/fb98c882_manga.webp"
+        "images/manga/fb98c882_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Cocoa"
     },
@@ -1100,7 +1100,7 @@
       "id": "44482e42",
       "answer": "Colon",
       "images": [
-        "images/44482e42_manga.webp"
+        "images/manga/44482e42_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Colon"
     },
@@ -1108,7 +1108,7 @@
       "id": "9ccc36d1",
       "answer": "Comil",
       "images": [
-        "images/9ccc36d1_manga.webp"
+        "images/manga/9ccc36d1_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Comil"
     },
@@ -1116,7 +1116,7 @@
       "id": "9f46154f",
       "answer": "Concelot",
       "images": [
-        "images/9f46154f_manga.webp"
+        "images/manga/9f46154f_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Concelot"
     },
@@ -1124,8 +1124,8 @@
       "id": "6966aa33",
       "answer": "Conis",
       "images": [
-        "images/6966aa33_pre_timeskip.webp",
-        "images/6966aa33_post_timeskip.webp"
+        "images/manga/6966aa33_manga_pre_timeskip.webp",
+        "images/manga/6966aa33_manga_post_timeskip.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Conis"
     },
@@ -1133,7 +1133,7 @@
       "id": "db2086bd",
       "answer": "Conney",
       "images": [
-        "images/db2086bd_manga.webp"
+        "images/manga/db2086bd_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Conney"
     },
@@ -1141,7 +1141,7 @@
       "id": "87a76b3c",
       "answer": "Corgi",
       "images": [
-        "images/87a76b3c_manga.webp"
+        "images/manga/87a76b3c_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Corgi"
     },
@@ -1149,7 +1149,7 @@
       "id": "70875d97",
       "answer": "Coribou",
       "images": [
-        "images/70875d97_manga.webp"
+        "images/manga/70875d97_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Coribou"
     },
@@ -1157,7 +1157,7 @@
       "id": "81fa5078",
       "answer": "Cosette",
       "images": [
-        "images/81fa5078_manga.webp"
+        "images/manga/81fa5078_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Cosette"
     },
@@ -1165,7 +1165,7 @@
       "id": "d604db80",
       "answer": "Cotton",
       "images": [
-        "images/d604db80_manga.webp"
+        "images/manga/d604db80_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Cotton"
     },
@@ -1173,7 +1173,7 @@
       "id": "eef23cb2",
       "answer": "Crocodile",
       "images": [
-        "images/eef23cb2_manga.webp"
+        "images/manga/eef23cb2_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Crocodile"
     },
@@ -1181,7 +1181,7 @@
       "id": "4b01c043",
       "answer": "Crocus",
       "images": [
-        "images/4b01c043_manga.webp"
+        "images/manga/4b01c043_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Crocus"
     },
@@ -1189,7 +1189,7 @@
       "id": "d40dd3bc",
       "answer": "Curiel",
       "images": [
-        "images/d40dd3bc_manga.webp"
+        "images/manga/d40dd3bc_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Curiel"
     },
@@ -1197,7 +1197,7 @@
       "id": "624a1e73",
       "answer": "Curly Dadan",
       "images": [
-        "images/624a1e73_manga.webp"
+        "images/manga/624a1e73_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Curly_Dadan"
     },
@@ -1205,15 +1205,23 @@
       "id": "7c40d2ed",
       "answer": "Dagama",
       "images": [
-        "images/7c40d2ed_manga.webp"
+        "images/manga/7c40d2ed_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Dagama"
+    },
+    {
+      "id": "68c4bfd7",
+      "answer": "Byem",
+      "images": [
+        "images/manga/68c4bfd7_manga.webp"
+      ],
+      "source": "https://onepiece.fandom.com/wiki/Dago"
     },
     {
       "id": "1cf354d9",
       "answer": "Daisy",
       "images": [
-        "images/1cf354d9_manga.webp"
+        "images/manga/1cf354d9_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Daisy"
     },
@@ -1221,7 +1229,7 @@
       "id": "7e00471c",
       "answer": "Dalmatian",
       "images": [
-        "images/7e00471c_manga.webp"
+        "images/manga/7e00471c_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Dalmatian"
     },
@@ -1229,7 +1237,7 @@
       "id": "889161a1",
       "answer": "Dalton",
       "images": [
-        "images/889161a1_manga.webp"
+        "images/manga/889161a1_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Dalton"
     },
@@ -1237,7 +1245,7 @@
       "id": "f87b118c",
       "answer": "Daruma",
       "images": [
-        "images/f87b118c_manga.webp"
+        "images/manga/f87b118c_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Daruma"
     },
@@ -1245,7 +1253,7 @@
       "id": "309cb932",
       "answer": "Daz Bonez",
       "images": [
-        "images/309cb932_manga.webp"
+        "images/manga/309cb932_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Daz_Bonez"
     },
@@ -1253,7 +1261,7 @@
       "id": "8ba7040a",
       "answer": "Decalvan Brothers",
       "images": [
-        "images/8ba7040a_manga.webp"
+        "images/manga/8ba7040a_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Decalvan_Brothers"
     },
@@ -1261,7 +1269,7 @@
       "id": "37ff757b",
       "answer": "Dellinger",
       "images": [
-        "images/37ff757b_manga.webp"
+        "images/manga/37ff757b_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Dellinger"
     },
@@ -1269,7 +1277,7 @@
       "id": "d257d469",
       "answer": "Demalo Black",
       "images": [
-        "images/d257d469_manga.webp"
+        "images/manga/d257d469_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Demalo_Black"
     },
@@ -1277,7 +1285,7 @@
       "id": "853bf5a5",
       "answer": "Den",
       "images": [
-        "images/853bf5a5_manga.webp"
+        "images/manga/853bf5a5_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Den"
     },
@@ -1285,7 +1293,7 @@
       "id": "a9273484",
       "answer": "Denjiro",
       "images": [
-        "images/a9273484_manga.webp"
+        "images/manga/a9273484_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Denjiro"
     },
@@ -1293,7 +1301,7 @@
       "id": "e0bdf155",
       "answer": "Diamante",
       "images": [
-        "images/e0bdf155_manga.webp"
+        "images/manga/e0bdf155_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Diamante"
     },
@@ -1301,7 +1309,7 @@
       "id": "add39e27",
       "answer": "Diesel",
       "images": [
-        "images/add39e27_manga.webp"
+        "images/manga/add39e27_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Diesel"
     },
@@ -1309,7 +1317,7 @@
       "id": "c120c6df",
       "answer": "Diez Barrels",
       "images": [
-        "images/c120c6df_manga.webp"
+        "images/manga/c120c6df_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Diez_Barrels"
     },
@@ -1317,8 +1325,8 @@
       "id": "e339486a",
       "answer": "Disco",
       "images": [
-        "images/e339486a_pre_timeskip.webp",
-        "images/e339486a_post_timeskip.webp"
+        "images/manga/e339486a_manga_pre_timeskip.webp",
+        "images/manga/e339486a_manga_post_timeskip.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Disco"
     },
@@ -1326,7 +1334,7 @@
       "id": "2cef95c5",
       "answer": "Doberman",
       "images": [
-        "images/2cef95c5_manga.webp"
+        "images/manga/2cef95c5_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Doberman"
     },
@@ -1334,7 +1342,7 @@
       "id": "94ed8905",
       "answer": "Doc Q",
       "images": [
-        "images/94ed8905_manga.webp"
+        "images/manga/94ed8905_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Doc_Q"
     },
@@ -1342,7 +1350,7 @@
       "id": "b6cf2742",
       "answer": "Dogra",
       "images": [
-        "images/b6cf2742_manga.webp"
+        "images/manga/b6cf2742_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Dogra"
     },
@@ -1350,7 +1358,7 @@
       "id": "2f7b0a41",
       "answer": "Doll",
       "images": [
-        "images/2f7b0a41_manga.webp"
+        "images/manga/2f7b0a41_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Doll"
     },
@@ -1358,7 +1366,7 @@
       "id": "0eb67f6e",
       "answer": "Doma",
       "images": [
-        "images/0eb67f6e_manga.webp"
+        "images/manga/0eb67f6e_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Doma"
     },
@@ -1366,8 +1374,8 @@
       "id": "1003ffbe",
       "answer": "Domino",
       "images": [
-        "images/1003ffbe_pre_timeskip.webp",
-        "images/1003ffbe_post_timeskip.webp"
+        "images/manga/1003ffbe_manga_pre_timeskip.webp",
+        "images/manga/1003ffbe_manga_post_timeskip.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Domino"
     },
@@ -1375,7 +1383,7 @@
       "id": "7be4d0b5",
       "answer": "Donquixote Doflamingo",
       "images": [
-        "images/7be4d0b5_manga.webp"
+        "images/manga/7be4d0b5_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Donquixote_Doflamingo"
     },
@@ -1383,7 +1391,7 @@
       "id": "889f81cb",
       "answer": "Donquixote Homing",
       "images": [
-        "images/889f81cb_manga.webp"
+        "images/manga/889f81cb_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Donquixote_Homing"
     },
@@ -1391,7 +1399,7 @@
       "id": "6d0ef840",
       "answer": "Donquixote Mjosgard",
       "images": [
-        "images/6d0ef840_manga.webp"
+        "images/manga/6d0ef840_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Donquixote_Mjosgard"
     },
@@ -1399,7 +1407,7 @@
       "id": "005199cb",
       "answer": "Donquixote Rosinante",
       "images": [
-        "images/005199cb_manga.webp"
+        "images/manga/005199cb_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Donquixote_Rosinante"
     },
@@ -1407,7 +1415,7 @@
       "id": "b426defe",
       "answer": "Donquixote Shivercalero",
       "images": [
-        "images/b426defe_manga.webp"
+        "images/manga/b426defe_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Donquixote_Shivercalero"
     },
@@ -1415,7 +1423,7 @@
       "id": "186e93e5",
       "answer": "Doringo",
       "images": [
-        "images/186e93e5_manga.webp"
+        "images/manga/186e93e5_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Doringo"
     },
@@ -1423,7 +1431,7 @@
       "id": "399129d3",
       "answer": "Dorry",
       "images": [
-        "images/399129d3_manga.webp"
+        "images/manga/399129d3_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Dorry"
     },
@@ -1431,7 +1439,7 @@
       "id": "e0bedcbb",
       "answer": "Dosun",
       "images": [
-        "images/e0bedcbb_manga.webp"
+        "images/manga/e0bedcbb_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Dosun"
     },
@@ -1439,7 +1447,7 @@
       "id": "e134c9b0",
       "answer": "Dracule Mihawk",
       "images": [
-        "images/e134c9b0_manga.webp"
+        "images/manga/e134c9b0_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Dracule_Mihawk"
     },
@@ -1447,7 +1455,7 @@
       "id": "31ab12d2",
       "answer": "Drip",
       "images": [
-        "images/31ab12d2_manga.webp"
+        "images/manga/31ab12d2_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Drip"
     },
@@ -1455,7 +1463,7 @@
       "id": "e32005f6",
       "answer": "Drophy",
       "images": [
-        "images/e32005f6_manga.webp"
+        "images/manga/e32005f6_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Drophy"
     },
@@ -1463,7 +1471,7 @@
       "id": "8fb195c0",
       "answer": "Drug Peclo",
       "images": [
-        "images/8fb195c0_manga.webp"
+        "images/manga/8fb195c0_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Drug_Peclo"
     },
@@ -1471,7 +1479,7 @@
       "id": "130faf21",
       "answer": "Duval",
       "images": [
-        "images/130faf21_manga.webp"
+        "images/manga/130faf21_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Duval"
     },
@@ -1479,7 +1487,7 @@
       "id": "bb8addf0",
       "answer": "Vegapunk/Edison",
       "images": [
-        "images/bb8addf0_manga.webp"
+        "images/manga/bb8addf0_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Vegapunk/Edison"
     },
@@ -1487,7 +1495,7 @@
       "id": "e6e97e51",
       "answer": "Edward Newgate",
       "images": [
-        "images/e6e97e51_manga.webp"
+        "images/manga/e6e97e51_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Edward_Newgate"
     },
@@ -1495,7 +1503,7 @@
       "id": "629498df",
       "answer": "Edward Weevil",
       "images": [
-        "images/629498df_manga.webp"
+        "images/manga/629498df_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Edward_Weevil"
     },
@@ -1503,7 +1511,7 @@
       "id": "a11a560f",
       "answer": "Elizabello II",
       "images": [
-        "images/a11a560f_manga.webp"
+        "images/manga/a11a560f_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Elizabello_II"
     },
@@ -1511,7 +1519,7 @@
       "id": "e04d771d",
       "answer": "Emet",
       "images": [
-        "images/e04d771d_manga.webp"
+        "images/manga/e04d771d_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Emet"
     },
@@ -1519,7 +1527,7 @@
       "id": "aace35cd",
       "answer": "Emporio Ivankov",
       "images": [
-        "images/aace35cd_manga.webp"
+        "images/manga/aace35cd_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Emporio_Ivankov"
     },
@@ -1527,7 +1535,7 @@
       "id": "2fbd0a33",
       "answer": "Enel",
       "images": [
-        "images/2fbd0a33_manga.webp"
+        "images/manga/2fbd0a33_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Enel"
     },
@@ -1535,7 +1543,7 @@
       "id": "c12d057a",
       "answer": "Eris",
       "images": [
-        "images/c12d057a_manga.webp"
+        "images/manga/c12d057a_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Eris"
     },
@@ -1543,7 +1551,7 @@
       "id": "9f449f8f",
       "answer": "Estrid",
       "images": [
-        "images/9f449f8f_manga.webp"
+        "images/manga/9f449f8f_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Estrid"
     },
@@ -1551,7 +1559,7 @@
       "id": "ce80ddcb",
       "answer": "Ethanbaron V. Nusjuro",
       "images": [
-        "images/ce80ddcb_manga.webp"
+        "images/manga/ce80ddcb_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Ethanbaron_V._Nusjuro"
     },
@@ -1559,8 +1567,8 @@
       "id": "430b39ff",
       "answer": "Eustass Kid",
       "images": [
-        "images/430b39ff_pre_timeskip.webp",
-        "images/430b39ff_post_timeskip.webp"
+        "images/manga/430b39ff_manga_pre_timeskip.webp",
+        "images/manga/430b39ff_manga_post_timeskip.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Eustass_Kid"
     },
@@ -1568,7 +1576,7 @@
       "id": "0fd58355",
       "answer": "Farul",
       "images": [
-        "images/0fd58355_manga.webp"
+        "images/manga/0fd58355_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Farul"
     },
@@ -1576,7 +1584,7 @@
       "id": "e22e5649",
       "answer": "Faust",
       "images": [
-        "images/e22e5649_manga.webp"
+        "images/manga/e22e5649_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Faust"
     },
@@ -1584,7 +1592,7 @@
       "id": "ae5a71c4",
       "answer": "Figarland Garling",
       "images": [
-        "images/ae5a71c4_manga.webp"
+        "images/manga/ae5a71c4_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Figarland_Garling"
     },
@@ -1592,7 +1600,7 @@
       "id": "890c0b1f",
       "answer": "Figarland Shamrock",
       "images": [
-        "images/890c0b1f_manga.webp"
+        "images/manga/890c0b1f_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Figarland_Shamrock"
     },
@@ -1600,7 +1608,7 @@
       "id": "b25f0ed6",
       "answer": "Fishbonen",
       "images": [
-        "images/b25f0ed6_manga.webp"
+        "images/manga/b25f0ed6_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Fishbonen"
     },
@@ -1608,7 +1616,7 @@
       "id": "9e7d7051",
       "answer": "Fisher Tiger",
       "images": [
-        "images/9e7d7051_manga.webp"
+        "images/manga/9e7d7051_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Fisher_Tiger"
     },
@@ -1616,7 +1624,7 @@
       "id": "30466f28",
       "answer": "Fossa",
       "images": [
-        "images/30466f28_manga.webp"
+        "images/manga/30466f28_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Fossa"
     },
@@ -1624,8 +1632,8 @@
       "id": "d6baf021",
       "answer": "Foxy",
       "images": [
-        "images/d6baf021_pre_timeskip.webp",
-        "images/d6baf021_post_timeskip.webp"
+        "images/manga/d6baf021_manga_pre_timeskip.webp",
+        "images/manga/d6baf021_manga_post_timeskip.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Foxy"
     },
@@ -1633,8 +1641,8 @@
       "id": "35c7bc91",
       "answer": "Franky",
       "images": [
-        "images/35c7bc91_pre_timeskip.webp",
-        "images/35c7bc91_post_timeskip.webp"
+        "images/manga/35c7bc91_manga_pre_timeskip.webp",
+        "images/manga/35c7bc91_manga_post_timeskip.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Franky"
     },
@@ -1642,7 +1650,7 @@
       "id": "dd7ac6b0",
       "answer": "Fuga",
       "images": [
-        "images/dd7ac6b0_manga.webp"
+        "images/manga/dd7ac6b0_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Fuga"
     },
@@ -1650,7 +1658,7 @@
       "id": "9fb77e4d",
       "answer": "Fugar",
       "images": [
-        "images/9fb77e4d_manga.webp"
+        "images/manga/9fb77e4d_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Fugar"
     },
@@ -1658,7 +1666,7 @@
       "id": "211b52ba",
       "answer": "Fukaboshi",
       "images": [
-        "images/211b52ba_manga.webp"
+        "images/manga/211b52ba_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Fukaboshi"
     },
@@ -1666,7 +1674,7 @@
       "id": "f6029e10",
       "answer": "Fukurokuju",
       "images": [
-        "images/f6029e10_manga.webp"
+        "images/manga/f6029e10_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Fukurokuju"
     },
@@ -1674,8 +1682,8 @@
       "id": "d09955fe",
       "answer": "Fukurou",
       "images": [
-        "images/d09955fe_pre_timeskip.webp",
-        "images/d09955fe_post_timeskip.webp"
+        "images/manga/d09955fe_manga_pre_timeskip.webp",
+        "images/manga/d09955fe_manga_post_timeskip.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Fukurou"
     },
@@ -1683,7 +1691,7 @@
       "id": "eeff6761",
       "answer": "Fullbody",
       "images": [
-        "images/eeff6761_manga.webp"
+        "images/manga/eeff6761_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Fullbody"
     },
@@ -1691,7 +1699,7 @@
       "id": "a0d1be25",
       "answer": "Funkfreed",
       "images": [
-        "images/a0d1be25_manga.webp"
+        "images/manga/a0d1be25_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Funkfreed"
     },
@@ -1699,7 +1707,7 @@
       "id": "3743aa73",
       "answer": "Furrari",
       "images": [
-        "images/3743aa73_manga.webp"
+        "images/manga/3743aa73_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Furrari"
     },
@@ -1707,7 +1715,7 @@
       "id": "4ff60435",
       "answer": "Gab",
       "images": [
-        "images/4ff60435_manga.webp"
+        "images/manga/4ff60435_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Gab"
     },
@@ -1715,7 +1723,7 @@
       "id": "5c5e88a1",
       "answer": "Gaburu",
       "images": [
-        "images/5c5e88a1_manga.webp"
+        "images/manga/5c5e88a1_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Gaburu"
     },
@@ -1723,7 +1731,7 @@
       "id": "d6bda79c",
       "answer": "Gaimon",
       "images": [
-        "images/d6bda79c_manga.webp"
+        "images/manga/d6bda79c_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Gaimon"
     },
@@ -1731,7 +1739,7 @@
       "id": "72808d76",
       "answer": "Galdino",
       "images": [
-        "images/72808d76_manga.webp"
+        "images/manga/72808d76_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Galdino"
     },
@@ -1739,7 +1747,7 @@
       "id": "245b93ae",
       "answer": "Gambia",
       "images": [
-        "images/245b93ae_manga.webp"
+        "images/manga/245b93ae_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Gambia"
     },
@@ -1747,7 +1755,7 @@
       "id": "b72d180d",
       "answer": "Gambo",
       "images": [
-        "images/b72d180d_manga.webp"
+        "images/manga/b72d180d_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Gambo"
     },
@@ -1755,7 +1763,7 @@
       "id": "9bf9990d",
       "answer": "Gan Fall",
       "images": [
-        "images/9bf9990d_manga.webp"
+        "images/manga/9bf9990d_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Gan_Fall"
     },
@@ -1763,7 +1771,7 @@
       "id": "1b96384f",
       "answer": "Gancho",
       "images": [
-        "images/1b96384f_manga.webp"
+        "images/manga/1b96384f_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Gancho"
     },
@@ -1771,7 +1779,7 @@
       "id": "1931c818",
       "answer": "Ganzui",
       "images": [
-        "images/1931c818_manga.webp"
+        "images/manga/1931c818_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Ganzui"
     },
@@ -1779,7 +1787,7 @@
       "id": "62a9c29f",
       "answer": "Gatz",
       "images": [
-        "images/62a9c29f_manga.webp"
+        "images/manga/62a9c29f_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Gatz"
     },
@@ -1787,7 +1795,7 @@
       "id": "839c44b2",
       "answer": "Gazelleman",
       "images": [
-        "images/839c44b2_manga.webp"
+        "images/manga/839c44b2_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Gazelleman"
     },
@@ -1795,7 +1803,7 @@
       "id": "21203990",
       "answer": "Gecko Moria",
       "images": [
-        "images/21203990_manga.webp"
+        "images/manga/21203990_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Gecko_Moria"
     },
@@ -1803,7 +1811,7 @@
       "id": "8f725cdf",
       "answer": "Gedatsu",
       "images": [
-        "images/8f725cdf_manga.webp"
+        "images/manga/8f725cdf_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Gedatsu"
     },
@@ -1811,7 +1819,7 @@
       "id": "2b7d516c",
       "answer": "Gem",
       "images": [
-        "images/2b7d516c_manga.webp"
+        "images/manga/2b7d516c_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Gem"
     },
@@ -1819,7 +1827,7 @@
       "id": "ce62fa66",
       "answer": "Genbo",
       "images": [
-        "images/ce62fa66_manga.webp"
+        "images/manga/ce62fa66_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Genbo"
     },
@@ -1827,8 +1835,8 @@
       "id": "2b2bab90",
       "answer": "Genzo",
       "images": [
-        "images/2b2bab90_pre_timeskip.webp",
-        "images/2b2bab90_post_timeskip.webp"
+        "images/manga/2b2bab90_manga_pre_timeskip.webp",
+        "images/manga/2b2bab90_manga_post_timeskip.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Genzo"
     },
@@ -1836,7 +1844,7 @@
       "id": "067da435",
       "answer": "Gerd",
       "images": [
-        "images/067da435_manga.webp"
+        "images/manga/067da435_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Gerd"
     },
@@ -1844,7 +1852,7 @@
       "id": "62640c58",
       "answer": "Gerotini",
       "images": [
-        "images/62640c58_manga.webp"
+        "images/manga/62640c58_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Gerotini"
     },
@@ -1852,7 +1860,7 @@
       "id": "1c5af3e2",
       "answer": "Giberson",
       "images": [
-        "images/1c5af3e2_manga.webp"
+        "images/manga/1c5af3e2_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Giberson"
     },
@@ -1860,7 +1868,7 @@
       "id": "b6868aa8",
       "answer": "Gill Bastar",
       "images": [
-        "images/b6868aa8_manga.webp"
+        "images/manga/b6868aa8_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Gill_Bastar"
     },
@@ -1868,7 +1876,7 @@
       "id": "3cce4679",
       "answer": "Gimlet",
       "images": [
-        "images/3cce4679_manga.webp"
+        "images/manga/3cce4679_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Gimlet"
     },
@@ -1876,7 +1884,7 @@
       "id": "923b25fa",
       "answer": "Gin",
       "images": [
-        "images/923b25fa_manga.webp"
+        "images/manga/923b25fa_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Gin"
     },
@@ -1884,7 +1892,7 @@
       "id": "7727e3af",
       "answer": "Ginny",
       "images": [
-        "images/7727e3af_manga.webp"
+        "images/manga/7727e3af_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Ginny"
     },
@@ -1892,7 +1900,7 @@
       "id": "7175543e",
       "answer": "Ginrummy",
       "images": [
-        "images/7175543e_manga.webp"
+        "images/manga/7175543e_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Ginrummy"
     },
@@ -1900,7 +1908,7 @@
       "id": "6e7cd4e9",
       "answer": "Giolla",
       "images": [
-        "images/6e7cd4e9_manga.webp"
+        "images/manga/6e7cd4e9_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Giolla"
     },
@@ -1908,7 +1916,7 @@
       "id": "017940e6",
       "answer": "Giovanni",
       "images": [
-        "images/017940e6_manga.webp"
+        "images/manga/017940e6_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Giovanni"
     },
@@ -1916,7 +1924,7 @@
       "id": "d01566dc",
       "answer": "Gismonda",
       "images": [
-        "images/d01566dc_manga.webp"
+        "images/manga/d01566dc_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Gismonda"
     },
@@ -1924,7 +1932,7 @@
       "id": "583f0e2e",
       "answer": "Gladius",
       "images": [
-        "images/583f0e2e_manga.webp"
+        "images/manga/583f0e2e_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Gladius"
     },
@@ -1932,7 +1940,7 @@
       "id": "b4d91c9e",
       "answer": "Gloriosa",
       "images": [
-        "images/b4d91c9e_manga.webp"
+        "images/manga/b4d91c9e_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Gloriosa"
     },
@@ -1940,7 +1948,7 @@
       "id": "5b76056f",
       "answer": "Goki",
       "images": [
-        "images/5b76056f_manga.webp"
+        "images/manga/5b76056f_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Goki"
     },
@@ -1948,7 +1956,7 @@
       "id": "1e03e408",
       "answer": "Gol D. Roger",
       "images": [
-        "images/1e03e408_manga.webp"
+        "images/manga/1e03e408_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Gol_D._Roger"
     },
@@ -1956,7 +1964,7 @@
       "id": "0e36815e",
       "answer": "Goldberg",
       "images": [
-        "images/0e36815e_manga.webp"
+        "images/manga/0e36815e_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Goldberg"
     },
@@ -1964,7 +1972,7 @@
       "id": "42e62d9d",
       "answer": "Gomorrah",
       "images": [
-        "images/42e62d9d_manga.webp"
+        "images/manga/42e62d9d_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Gomorrah"
     },
@@ -1972,7 +1980,7 @@
       "id": "be41138f",
       "answer": "Gonbe",
       "images": [
-        "images/be41138f_manga.webp"
+        "images/manga/be41138f_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Gonbe"
     },
@@ -1980,7 +1988,7 @@
       "id": "cad7c078",
       "answer": "Gorilla",
       "images": [
-        "images/cad7c078_manga.webp"
+        "images/manga/cad7c078_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Gorilla"
     },
@@ -1988,7 +1996,7 @@
       "id": "41930430",
       "answer": "Gotti",
       "images": [
-        "images/41930430_manga.webp"
+        "images/manga/41930430_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Gotti"
     },
@@ -1996,7 +2004,7 @@
       "id": "6904ce13",
       "answer": "Guernika",
       "images": [
-        "images/6904ce13_manga.webp"
+        "images/manga/6904ce13_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Guernika"
     },
@@ -2004,7 +2012,7 @@
       "id": "04c823f8",
       "answer": "Gyogyo",
       "images": [
-        "images/04c823f8_manga.webp"
+        "images/manga/04c823f8_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Gyogyo"
     },
@@ -2012,7 +2020,7 @@
       "id": "d48767d2",
       "answer": "Gyro",
       "images": [
-        "images/d48767d2_manga.webp"
+        "images/manga/d48767d2_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Gyro"
     },
@@ -2020,7 +2028,7 @@
       "id": "c882362b",
       "answer": "Hack",
       "images": [
-        "images/c882362b_manga.webp"
+        "images/manga/c882362b_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Hack"
     },
@@ -2028,7 +2036,7 @@
       "id": "bf8b13f8",
       "answer": "Hajrudin",
       "images": [
-        "images/bf8b13f8_manga.webp"
+        "images/manga/bf8b13f8_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Hajrudin"
     },
@@ -2036,7 +2044,7 @@
       "id": "7928f938",
       "answer": "Ham Burger",
       "images": [
-        "images/7928f938_manga.webp"
+        "images/manga/7928f938_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Ham_Burger"
     },
@@ -2044,7 +2052,7 @@
       "id": "5badc15e",
       "answer": "Hamburg",
       "images": [
-        "images/5badc15e_manga.webp"
+        "images/manga/5badc15e_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Hamburg"
     },
@@ -2052,7 +2060,7 @@
       "id": "025402d6",
       "answer": "Hamlet",
       "images": [
-        "images/025402d6_manga.webp"
+        "images/manga/025402d6_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Hamlet"
     },
@@ -2060,7 +2068,7 @@
       "id": "36923435",
       "answer": "Hammond",
       "images": [
-        "images/36923435_manga.webp"
+        "images/manga/36923435_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Hammond"
     },
@@ -2068,7 +2076,7 @@
       "id": "2aff1f14",
       "answer": "Hanafuda",
       "images": [
-        "images/2aff1f14_manga.webp"
+        "images/manga/2aff1f14_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Hanafuda"
     },
@@ -2076,8 +2084,8 @@
       "id": "e8408a5c",
       "answer": "Hannyabal",
       "images": [
-        "images/e8408a5c_pre_timeskip.webp",
-        "images/e8408a5c_post_timeskip.webp"
+        "images/manga/e8408a5c_manga_pre_timeskip.webp",
+        "images/manga/e8408a5c_manga_post_timeskip.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Hannyabal"
     },
@@ -2085,7 +2093,7 @@
       "id": "9df0afbc",
       "answer": "Hanzo",
       "images": [
-        "images/9df0afbc_manga.webp"
+        "images/manga/9df0afbc_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Hanzo"
     },
@@ -2093,7 +2101,7 @@
       "id": "7e275831",
       "answer": "Harald",
       "images": [
-        "images/7e275831_manga.webp"
+        "images/manga/7e275831_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Harald"
     },
@@ -2101,7 +2109,7 @@
       "id": "0a9040fe",
       "answer": "Haredas",
       "images": [
-        "images/0a9040fe_manga.webp"
+        "images/manga/0a9040fe_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Haredas"
     },
@@ -2109,7 +2117,7 @@
       "id": "01014db3",
       "answer": "Haruta",
       "images": [
-        "images/01014db3_manga.webp"
+        "images/manga/01014db3_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Haruta"
     },
@@ -2117,7 +2125,7 @@
       "id": "0ad46087",
       "answer": "Hatcha",
       "images": [
-        "images/0ad46087_manga.webp"
+        "images/manga/0ad46087_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Hatcha"
     },
@@ -2125,7 +2133,7 @@
       "id": "707ad31e",
       "answer": "Hatchan",
       "images": [
-        "images/707ad31e_manga.webp"
+        "images/manga/707ad31e_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Hatchan"
     },
@@ -2133,7 +2141,7 @@
       "id": "cc9dd6b7",
       "answer": "Hatsume",
       "images": [
-        "images/cc9dd6b7_manga.webp"
+        "images/manga/cc9dd6b7_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Hatsume"
     },
@@ -2141,8 +2149,8 @@
       "id": "97dcf704",
       "answer": "Hattori",
       "images": [
-        "images/97dcf704_pre_timeskip.webp",
-        "images/97dcf704_post_timeskip.webp"
+        "images/manga/97dcf704_manga_pre_timeskip.webp",
+        "images/manga/97dcf704_manga_post_timeskip.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Hattori"
     },
@@ -2150,7 +2158,7 @@
       "id": "58fd2937",
       "answer": "Heat",
       "images": [
-        "images/58fd2937_manga.webp"
+        "images/manga/58fd2937_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Heat"
     },
@@ -2158,8 +2166,8 @@
       "id": "d8cb3621",
       "answer": "Helmeppo",
       "images": [
-        "images/d8cb3621_pre_timeskip.webp",
-        "images/d8cb3621_post_timeskip.webp"
+        "images/manga/d8cb3621_manga_pre_timeskip.webp",
+        "images/manga/d8cb3621_manga_post_timeskip.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Helmeppo"
     },
@@ -2167,7 +2175,7 @@
       "id": "2e594067",
       "answer": "Hera",
       "images": [
-        "images/2e594067_manga.webp"
+        "images/manga/2e594067_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Hera"
     },
@@ -2175,7 +2183,7 @@
       "id": "308b40a1",
       "answer": "Heracles",
       "images": [
-        "images/308b40a1_manga.webp"
+        "images/manga/308b40a1_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Heracles"
     },
@@ -2183,7 +2191,7 @@
       "id": "4950e7e4",
       "answer": "Hibari",
       "images": [
-        "images/4950e7e4_manga.webp"
+        "images/manga/4950e7e4_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Hibari"
     },
@@ -2191,7 +2199,7 @@
       "id": "2de3cd1b",
       "answer": "Higuma",
       "images": [
-        "images/2de3cd1b_manga.webp"
+        "images/manga/2de3cd1b_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Higuma"
     },
@@ -2199,7 +2207,7 @@
       "id": "67c16ee4",
       "answer": "Hihimaru",
       "images": [
-        "images/67c16ee4_manga.webp"
+        "images/manga/67c16ee4_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Hihimaru"
     },
@@ -2207,7 +2215,7 @@
       "id": "3ea181ac",
       "answer": "Hildon",
       "images": [
-        "images/3ea181ac_manga.webp"
+        "images/manga/3ea181ac_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Hildon"
     },
@@ -2215,7 +2223,7 @@
       "id": "73eb2a0c",
       "answer": "Hina",
       "images": [
-        "images/73eb2a0c_manga.webp"
+        "images/manga/73eb2a0c_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Hina"
     },
@@ -2223,7 +2231,7 @@
       "id": "138a4aa8",
       "answer": "Hiriluk",
       "images": [
-        "images/138a4aa8_manga.webp"
+        "images/manga/138a4aa8_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Hiriluk"
     },
@@ -2231,15 +2239,15 @@
       "id": "053654e4",
       "answer": "Hody Jones",
       "images": [
-        "images/053654e4_manga.webp"
+        "images/manga/053654e4_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Hody_Jones"
     },
     {
       "id": "fbf88d8a",
-      "answer": "Hoe",
+      "answer": "Fmc",
       "images": [
-        "images/fbf88d8a_manga.webp"
+        "images/manga/fbf88d8a_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Hoe"
     },
@@ -2247,7 +2255,7 @@
       "id": "793e4ac1",
       "answer": "Hogback",
       "images": [
-        "images/793e4ac1_manga.webp"
+        "images/manga/793e4ac1_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Hogback"
     },
@@ -2255,7 +2263,7 @@
       "id": "c385870b",
       "answer": "Holed'em",
       "images": [
-        "images/c385870b_manga.webp"
+        "images/manga/c385870b_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Holed%27em"
     },
@@ -2263,7 +2271,7 @@
       "id": "764c96cc",
       "answer": "Holy",
       "images": [
-        "images/764c96cc_manga.webp"
+        "images/manga/764c96cc_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Holy"
     },
@@ -2271,7 +2279,7 @@
       "id": "5425375d",
       "answer": "Hongo",
       "images": [
-        "images/5425375d_manga.webp"
+        "images/manga/5425375d_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Hongo"
     },
@@ -2279,7 +2287,7 @@
       "id": "c2df0fb9",
       "answer": "Hotei",
       "images": [
-        "images/c2df0fb9_manga.webp"
+        "images/manga/c2df0fb9_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Hotei"
     },
@@ -2287,7 +2295,7 @@
       "id": "c58da263",
       "answer": "Hyougoro",
       "images": [
-        "images/c58da263_manga.webp"
+        "images/manga/c58da263_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Hyougoro"
     },
@@ -2295,7 +2303,7 @@
       "id": "68e4a1e0",
       "answer": "Hyouzou",
       "images": [
-        "images/68e4a1e0_manga.webp"
+        "images/manga/68e4a1e0_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Hyouzou"
     },
@@ -2303,7 +2311,7 @@
       "id": "b526d874",
       "answer": "Iceburg",
       "images": [
-        "images/b526d874_manga.webp"
+        "images/manga/b526d874_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Iceburg"
     },
@@ -2311,7 +2319,7 @@
       "id": "d290c80f",
       "answer": "Ida",
       "images": [
-        "images/d290c80f_manga.webp"
+        "images/manga/d290c80f_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Ida"
     },
@@ -2319,7 +2327,7 @@
       "id": "2eb4d4fb",
       "answer": "Ideo",
       "images": [
-        "images/2eb4d4fb_manga.webp"
+        "images/manga/2eb4d4fb_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Ideo"
     },
@@ -2327,8 +2335,8 @@
       "id": "7fb6f065",
       "answer": "Igaram",
       "images": [
-        "images/7fb6f065_pre_timeskip.webp",
-        "images/7fb6f065_post_timeskip.webp"
+        "images/manga/7fb6f065_manga_pre_timeskip.webp",
+        "images/manga/7fb6f065_manga_post_timeskip.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Igaram"
     },
@@ -2336,7 +2344,7 @@
       "id": "9f3d1e03",
       "answer": "Ikaros Much",
       "images": [
-        "images/9f3d1e03_manga.webp"
+        "images/manga/9f3d1e03_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Ikaros_Much"
     },
@@ -2344,7 +2352,7 @@
       "id": "761322ec",
       "answer": "Inazuma",
       "images": [
-        "images/761322ec_manga.webp"
+        "images/manga/761322ec_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Inazuma"
     },
@@ -2352,7 +2360,7 @@
       "id": "2d4cbc45",
       "answer": "Inbi",
       "images": [
-        "images/2d4cbc45_manga.webp"
+        "images/manga/2d4cbc45_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Inbi"
     },
@@ -2360,7 +2368,7 @@
       "id": "c3c4a201",
       "answer": "Indigo",
       "images": [
-        "images/c3c4a201_manga.webp"
+        "images/manga/c3c4a201_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Indigo"
     },
@@ -2368,7 +2376,7 @@
       "id": "dbfbdf8c",
       "answer": "Inuarashi",
       "images": [
-        "images/dbfbdf8c_manga.webp"
+        "images/manga/dbfbdf8c_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Inuarashi"
     },
@@ -2376,7 +2384,7 @@
       "id": "a8f4ec25",
       "answer": "Inuppe",
       "images": [
-        "images/a8f4ec25_manga.webp"
+        "images/manga/a8f4ec25_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Inuppe"
     },
@@ -2384,7 +2392,7 @@
       "id": "731a9dab",
       "answer": "Island Eater",
       "images": [
-        "images/731a9dab_manga.webp"
+        "images/manga/731a9dab_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Island_Eater"
     },
@@ -2392,7 +2400,7 @@
       "id": "b089a03e",
       "answer": "Issho",
       "images": [
-        "images/b089a03e_manga.webp"
+        "images/manga/b089a03e_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Issho"
     },
@@ -2400,7 +2408,7 @@
       "id": "1a45defc",
       "answer": "Isuka",
       "images": [
-        "images/1a45defc_manga.webp"
+        "images/manga/1a45defc_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Isuka"
     },
@@ -2408,8 +2416,8 @@
       "id": "d6010643",
       "answer": "Izou",
       "images": [
-        "images/d6010643_pre_timeskip.webp",
-        "images/d6010643_post_timeskip.webp"
+        "images/manga/d6010643_manga_pre_timeskip.webp",
+        "images/manga/d6010643_manga_post_timeskip.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Izou"
     },
@@ -2417,8 +2425,8 @@
       "id": "b2d560d3",
       "answer": "Jabra",
       "images": [
-        "images/b2d560d3_pre_timeskip.webp",
-        "images/b2d560d3_post_timeskip.webp"
+        "images/manga/b2d560d3_manga_pre_timeskip.webp",
+        "images/manga/b2d560d3_manga_post_timeskip.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Jabra"
     },
@@ -2426,7 +2434,7 @@
       "id": "7bf0acfd",
       "answer": "Jack",
       "images": [
-        "images/7bf0acfd_manga.webp"
+        "images/manga/7bf0acfd_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Jack"
     },
@@ -2434,7 +2442,7 @@
       "id": "5cac1090",
       "answer": "Jaguar D. Saul",
       "images": [
-        "images/5cac1090_manga.webp"
+        "images/manga/5cac1090_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Jaguar_D._Saul"
     },
@@ -2442,7 +2450,7 @@
       "id": "adcffec2",
       "answer": "Jaki",
       "images": [
-        "images/adcffec2_manga.webp"
+        "images/manga/adcffec2_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Jaki"
     },
@@ -2450,7 +2458,7 @@
       "id": "6df43a03",
       "answer": "Jango",
       "images": [
-        "images/6df43a03_manga.webp"
+        "images/manga/6df43a03_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Jango"
     },
@@ -2458,7 +2466,7 @@
       "id": "0c4a85b9",
       "answer": "Jarul",
       "images": [
-        "images/0c4a85b9_manga.webp"
+        "images/manga/0c4a85b9_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Jarul"
     },
@@ -2466,7 +2474,7 @@
       "id": "03fae9a6",
       "answer": "Jaygarcia Saturn",
       "images": [
-        "images/03fae9a6_manga.webp"
+        "images/manga/03fae9a6_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Jaygarcia_Saturn"
     },
@@ -2474,7 +2482,7 @@
       "id": "4ab94ff1",
       "answer": "Jean Ango",
       "images": [
-        "images/4ab94ff1_manga.webp"
+        "images/manga/4ab94ff1_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Jean_Ango"
     },
@@ -2482,8 +2490,8 @@
       "id": "f6769e31",
       "answer": "Jean Bart",
       "images": [
-        "images/f6769e31_pre_timeskip.webp",
-        "images/f6769e31_post_timeskip.webp"
+        "images/manga/f6769e31_manga_pre_timeskip.webp",
+        "images/manga/f6769e31_manga_post_timeskip.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Jean_Bart"
     },
@@ -2491,7 +2499,7 @@
       "id": "dbbf6f1f",
       "answer": "Jeet",
       "images": [
-        "images/dbbf6f1f_manga.webp"
+        "images/manga/dbbf6f1f_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Jeet"
     },
@@ -2499,7 +2507,7 @@
       "id": "b87c5e97",
       "answer": "Jerry",
       "images": [
-        "images/b87c5e97_manga.webp"
+        "images/manga/b87c5e97_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Jerry"
     },
@@ -2507,8 +2515,8 @@
       "id": "bc706915",
       "answer": "Jesus Burgess",
       "images": [
-        "images/bc706915_pre_timeskip.webp",
-        "images/bc706915_post_timeskip.webp"
+        "images/manga/bc706915_manga_pre_timeskip.webp",
+        "images/manga/bc706915_manga_post_timeskip.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Jesus_Burgess"
     },
@@ -2516,8 +2524,8 @@
       "id": "cec40eda",
       "answer": "Jewelry Bonney",
       "images": [
-        "images/cec40eda_pre_timeskip.webp",
-        "images/cec40eda_post_timeskip.webp"
+        "images/manga/cec40eda_manga_pre_timeskip.webp",
+        "images/manga/cec40eda_manga_post_timeskip.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Jewelry_Bonney"
     },
@@ -2525,7 +2533,7 @@
       "id": "1c047795",
       "answer": "Jigoro",
       "images": [
-        "images/1c047795_manga.webp"
+        "images/manga/1c047795_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Jigoro"
     },
@@ -2533,7 +2541,7 @@
       "id": "b0808ea7",
       "answer": "Jinbe",
       "images": [
-        "images/b0808ea7_manga.webp"
+        "images/manga/b0808ea7_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Jinbe"
     },
@@ -2541,7 +2549,7 @@
       "id": "645142a3",
       "answer": "Jiron",
       "images": [
-        "images/645142a3_manga.webp"
+        "images/manga/645142a3_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Jiron"
     },
@@ -2549,7 +2557,7 @@
       "id": "d3c34067",
       "answer": "John",
       "images": [
-        "images/d3c34067_manga.webp"
+        "images/manga/d3c34067_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/John"
     },
@@ -2557,7 +2565,7 @@
       "id": "9db89e7f",
       "answer": "John Giant",
       "images": [
-        "images/9db89e7f_manga.webp"
+        "images/manga/9db89e7f_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/John_Giant"
     },
@@ -2565,8 +2573,8 @@
       "id": "75e6300d",
       "answer": "Johnny",
       "images": [
-        "images/75e6300d_pre_timeskip.webp",
-        "images/75e6300d_post_timeskip.webp"
+        "images/manga/75e6300d_manga_pre_timeskip.webp",
+        "images/manga/75e6300d_manga_post_timeskip.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Johnny"
     },
@@ -2574,7 +2582,7 @@
       "id": "7fa1b4ba",
       "answer": "Jorul",
       "images": [
-        "images/7fa1b4ba_manga.webp"
+        "images/manga/7fa1b4ba_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Jorul"
     },
@@ -2582,7 +2590,7 @@
       "id": "dc151a13",
       "answer": "Joseph",
       "images": [
-        "images/dc151a13_manga.webp"
+        "images/manga/dc151a13_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Joseph"
     },
@@ -2590,7 +2598,7 @@
       "id": "1042bec9",
       "answer": "Joy Boy",
       "images": [
-        "images/1042bec9_manga.webp"
+        "images/manga/1042bec9_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Joy_Boy"
     },
@@ -2598,7 +2606,7 @@
       "id": "e6077f61",
       "answer": "Jozu",
       "images": [
-        "images/e6077f61_manga.webp"
+        "images/manga/e6077f61_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Jozu"
     },
@@ -2606,7 +2614,7 @@
       "id": "2846fd02",
       "answer": "Juki",
       "images": [
-        "images/2846fd02_manga.webp"
+        "images/manga/2846fd02_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Juki"
     },
@@ -2614,7 +2622,7 @@
       "id": "558c26b3",
       "answer": "Kabu",
       "images": [
-        "images/558c26b3_manga.webp"
+        "images/manga/558c26b3_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Kabu"
     },
@@ -2622,7 +2630,7 @@
       "id": "58a5b5d5",
       "answer": "Kaidou",
       "images": [
-        "images/58a5b5d5_manga.webp"
+        "images/manga/58a5b5d5_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Kaidou"
     },
@@ -2630,8 +2638,8 @@
       "id": "e390306f",
       "answer": "Kaku",
       "images": [
-        "images/e390306f_pre_timeskip.webp",
-        "images/e390306f_post_timeskip.webp"
+        "images/manga/e390306f_manga_pre_timeskip.webp",
+        "images/manga/e390306f_manga_post_timeskip.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Kaku"
     },
@@ -2639,7 +2647,7 @@
       "id": "b6121a12",
       "answer": "Kalgara",
       "images": [
-        "images/b6121a12_manga.webp"
+        "images/manga/b6121a12_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Kalgara"
     },
@@ -2647,8 +2655,8 @@
       "id": "3186359d",
       "answer": "Kalifa",
       "images": [
-        "images/3186359d_pre_timeskip.webp",
-        "images/3186359d_post_timeskip.webp"
+        "images/manga/3186359d_manga_pre_timeskip.webp",
+        "images/manga/3186359d_manga_post_timeskip.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Kalifa"
     },
@@ -2656,7 +2664,7 @@
       "id": "ece32bab",
       "answer": "Kamakiri",
       "images": [
-        "images/ece32bab_manga.webp"
+        "images/manga/ece32bab_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Kamakiri"
     },
@@ -2664,7 +2672,7 @@
       "id": "f0b0fa12",
       "answer": "Kamijiro",
       "images": [
-        "images/f0b0fa12_manga.webp"
+        "images/manga/f0b0fa12_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Kamijiro"
     },
@@ -2672,8 +2680,8 @@
       "id": "b3f5fab9",
       "answer": "Kappa",
       "images": [
-        "images/b3f5fab9_pre_timeskip.webp",
-        "images/b3f5fab9_post_timeskip.webp"
+        "images/manga/b3f5fab9_manga_pre_timeskip.webp",
+        "images/manga/b3f5fab9_manga_post_timeskip.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Kappa"
     },
@@ -2681,7 +2689,7 @@
       "id": "fb6467ce",
       "answer": "Karasu",
       "images": [
-        "images/fb6467ce_manga.webp"
+        "images/manga/fb6467ce_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Karasu"
     },
@@ -2689,7 +2697,7 @@
       "id": "b940c90d",
       "answer": "Karma",
       "images": [
-        "images/b940c90d_manga.webp"
+        "images/manga/b940c90d_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Karma"
     },
@@ -2697,8 +2705,8 @@
       "id": "2839c9f9",
       "answer": "Karoo",
       "images": [
-        "images/2839c9f9_pre_timeskip.webp",
-        "images/2839c9f9_post_timeskip.webp"
+        "images/manga/2839c9f9_manga_pre_timeskip.webp",
+        "images/manga/2839c9f9_manga_post_timeskip.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Karoo"
     },
@@ -2706,7 +2714,7 @@
       "id": "6dba06db",
       "answer": "Kashii",
       "images": [
-        "images/6dba06db_manga.webp"
+        "images/manga/6dba06db_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Kashii"
     },
@@ -2714,7 +2722,7 @@
       "id": "91dea4a0",
       "answer": "Kawamatsu",
       "images": [
-        "images/91dea4a0_manga.webp"
+        "images/manga/91dea4a0_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Kawamatsu"
     },
@@ -2722,8 +2730,8 @@
       "id": "c1ed2520",
       "answer": "Kaya",
       "images": [
-        "images/c1ed2520_pre_timeskip.webp",
-        "images/c1ed2520_post_timeskip.webp"
+        "images/manga/c1ed2520_manga_pre_timeskip.webp",
+        "images/manga/c1ed2520_manga_post_timeskip.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Kaya"
     },
@@ -2731,7 +2739,7 @@
       "id": "b01ee94c",
       "answer": "Kazekage",
       "images": [
-        "images/b01ee94c_manga.webp"
+        "images/manga/b01ee94c_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Kazekage"
     },
@@ -2739,7 +2747,7 @@
       "id": "502aa447",
       "answer": "Kelly Funk",
       "images": [
-        "images/502aa447_manga.webp"
+        "images/manga/502aa447_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Kelly_Funk"
     },
@@ -2747,7 +2755,7 @@
       "id": "9bc3f292",
       "answer": "Kiba",
       "images": [
-        "images/9bc3f292_manga.webp"
+        "images/manga/9bc3f292_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Kiba"
     },
@@ -2755,7 +2763,7 @@
       "id": "b8afdf4c",
       "answer": "Kikunojo",
       "images": [
-        "images/b8afdf4c_manga.webp"
+        "images/manga/b8afdf4c_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Kikunojo"
     },
@@ -2763,7 +2771,7 @@
       "id": "3fc6bbee",
       "answer": "Kikyo",
       "images": [
-        "images/3fc6bbee_manga.webp"
+        "images/manga/3fc6bbee_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Kikyo"
     },
@@ -2771,8 +2779,8 @@
       "id": "c3735b2c",
       "answer": "Killer",
       "images": [
-        "images/c3735b2c_pre_timeskip.webp",
-        "images/c3735b2c_post_timeskip.webp"
+        "images/manga/c3735b2c_manga_pre_timeskip.webp",
+        "images/manga/c3735b2c_manga_post_timeskip.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Killer"
     },
@@ -2780,7 +2788,7 @@
       "id": "43bf82f8",
       "answer": "Kin'emon",
       "images": [
-        "images/43bf82f8_manga.webp"
+        "images/manga/43bf82f8_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Kin%27emon"
     },
@@ -2788,8 +2796,8 @@
       "id": "a57342a7",
       "answer": "Kinderella",
       "images": [
-        "images/a57342a7_pre_timeskip.webp",
-        "images/a57342a7_post_timeskip.webp"
+        "images/manga/a57342a7_manga_pre_timeskip.webp",
+        "images/manga/a57342a7_manga_post_timeskip.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Kinderella"
     },
@@ -2797,7 +2805,7 @@
       "id": "31f9c03f",
       "answer": "King",
       "images": [
-        "images/31f9c03f_manga.webp"
+        "images/manga/31f9c03f_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/King"
     },
@@ -2805,7 +2813,7 @@
       "id": "2c45dec2",
       "answer": "Kingbaum",
       "images": [
-        "images/2c45dec2_manga.webp"
+        "images/manga/2c45dec2_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Kingbaum"
     },
@@ -2813,7 +2821,7 @@
       "id": "363b27c0",
       "answer": "Kingdew",
       "images": [
-        "images/363b27c0_manga.webp"
+        "images/manga/363b27c0_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Kingdew"
     },
@@ -2821,7 +2829,7 @@
       "id": "c6110bd5",
       "answer": "Mozu and Kiwi",
       "images": [
-        "images/c6110bd5_manga.webp"
+        "images/manga/c6110bd5_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Mozu_and_Kiwi"
     },
@@ -2829,7 +2837,7 @@
       "id": "dbaa0bea",
       "answer": "Koala",
       "images": [
-        "images/dbaa0bea_manga.webp"
+        "images/manga/dbaa0bea_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Koala"
     },
@@ -2837,8 +2845,8 @@
       "id": "7a90062d",
       "answer": "Koby",
       "images": [
-        "images/7a90062d_pre_timeskip.webp",
-        "images/7a90062d_post_timeskip.webp"
+        "images/manga/7a90062d_manga_pre_timeskip.webp",
+        "images/manga/7a90062d_manga_post_timeskip.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Koby"
     },
@@ -2846,7 +2854,7 @@
       "id": "37878725",
       "answer": "Kokoro",
       "images": [
-        "images/37878725_manga.webp"
+        "images/manga/37878725_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Kokoro"
     },
@@ -2854,7 +2862,7 @@
       "id": "1be31b21",
       "answer": "Komachiyo",
       "images": [
-        "images/1be31b21_manga.webp"
+        "images/manga/1be31b21_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Komachiyo"
     },
@@ -2862,7 +2870,7 @@
       "id": "4d6ff776",
       "answer": "Kong",
       "images": [
-        "images/4d6ff776_manga.webp"
+        "images/manga/4d6ff776_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Kong"
     },
@@ -2870,7 +2878,7 @@
       "id": "ec733fca",
       "answer": "Kouzuki Hiyori",
       "images": [
-        "images/ec733fca_manga.webp"
+        "images/manga/ec733fca_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Kouzuki_Hiyori"
     },
@@ -2878,7 +2886,7 @@
       "id": "a4a40b93",
       "answer": "Kouzuki Momonosuke",
       "images": [
-        "images/a4a40b93_manga.webp"
+        "images/manga/a4a40b93_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Kouzuki_Momonosuke"
     },
@@ -2886,7 +2894,7 @@
       "id": "1663228f",
       "answer": "Kouzuki Oden",
       "images": [
-        "images/1663228f_manga.webp"
+        "images/manga/1663228f_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Kouzuki_Oden"
     },
@@ -2894,7 +2902,7 @@
       "id": "480013e0",
       "answer": "Kouzuki Sukiyaki",
       "images": [
-        "images/480013e0_manga.webp"
+        "images/manga/480013e0_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Kouzuki_Sukiyaki"
     },
@@ -2902,7 +2910,7 @@
       "id": "b0f3eab0",
       "answer": "Kouzuki Toki",
       "images": [
-        "images/b0f3eab0_manga.webp"
+        "images/manga/b0f3eab0_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Kouzuki_Toki"
     },
@@ -2910,8 +2918,8 @@
       "id": "6d45d1e7",
       "answer": "Koza",
       "images": [
-        "images/6d45d1e7_pre_timeskip.webp",
-        "images/6d45d1e7_post_timeskip.webp"
+        "images/manga/6d45d1e7_manga_pre_timeskip.webp",
+        "images/manga/6d45d1e7_manga_post_timeskip.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Koza"
     },
@@ -2919,7 +2927,7 @@
       "id": "e18afcec",
       "answer": "Krieg",
       "images": [
-        "images/e18afcec_manga.webp"
+        "images/manga/e18afcec_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Krieg"
     },
@@ -2927,7 +2935,7 @@
       "id": "f659aa01",
       "answer": "Kujaku",
       "images": [
-        "images/f659aa01_manga.webp"
+        "images/manga/f659aa01_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Kujaku"
     },
@@ -2935,8 +2943,8 @@
       "id": "0a328c95",
       "answer": "Kumadori",
       "images": [
-        "images/0a328c95_pre_timeskip.webp",
-        "images/0a328c95_post_timeskip.webp"
+        "images/manga/0a328c95_manga_pre_timeskip.webp",
+        "images/manga/0a328c95_manga_post_timeskip.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Kumadori"
     },
@@ -2944,7 +2952,7 @@
       "id": "2f1832f9",
       "answer": "Kumashi",
       "images": [
-        "images/2f1832f9_manga.webp"
+        "images/manga/2f1832f9_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Kumashi"
     },
@@ -2952,7 +2960,7 @@
       "id": "ca9e2889",
       "answer": "Kureha",
       "images": [
-        "images/ca9e2889_manga.webp"
+        "images/manga/ca9e2889_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Kureha"
     },
@@ -2960,7 +2968,7 @@
       "id": "e2d34fb5",
       "answer": "Kuro",
       "images": [
-        "images/e2d34fb5_manga.webp"
+        "images/manga/e2d34fb5_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Kuro"
     },
@@ -2968,7 +2976,7 @@
       "id": "5e571e5d",
       "answer": "Kuromarimo",
       "images": [
-        "images/5e571e5d_manga.webp"
+        "images/manga/5e571e5d_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Kuromarimo"
     },
@@ -2976,7 +2984,7 @@
       "id": "c0455d4a",
       "answer": "Kuroobi",
       "images": [
-        "images/c0455d4a_manga.webp"
+        "images/manga/c0455d4a_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Kuroobi"
     },
@@ -2984,7 +2992,7 @@
       "id": "6931d273",
       "answer": "Kurozumi Higurashi",
       "images": [
-        "images/6931d273_manga.webp"
+        "images/manga/6931d273_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Kurozumi_Higurashi"
     },
@@ -2992,7 +3000,7 @@
       "id": "c7274ca3",
       "answer": "Kurozumi Kanjuro",
       "images": [
-        "images/c7274ca3_manga.webp"
+        "images/manga/c7274ca3_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Kurozumi_Kanjuro"
     },
@@ -3000,7 +3008,7 @@
       "id": "31538455",
       "answer": "Kurozumi Orochi",
       "images": [
-        "images/31538455_manga.webp"
+        "images/manga/31538455_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Kurozumi_Orochi"
     },
@@ -3008,7 +3016,7 @@
       "id": "6a064f31",
       "answer": "Kurozumi Semimaru",
       "images": [
-        "images/6a064f31_manga.webp"
+        "images/manga/6a064f31_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Kurozumi_Semimaru"
     },
@@ -3016,7 +3024,7 @@
       "id": "f62058ca",
       "answer": "Kurozumi Tama",
       "images": [
-        "images/f62058ca_manga.webp"
+        "images/manga/f62058ca_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Kurozumi_Tama"
     },
@@ -3024,8 +3032,8 @@
       "id": "274c9226",
       "answer": "Kuzan",
       "images": [
-        "images/274c9226_pre_timeskip.webp",
-        "images/274c9226_post_timeskip.webp"
+        "images/manga/274c9226_manga_pre_timeskip.webp",
+        "images/manga/274c9226_manga_post_timeskip.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Kuzan"
     },
@@ -3033,7 +3041,7 @@
       "id": "78164bc1",
       "answer": "Kyo",
       "images": [
-        "images/78164bc1_manga.webp"
+        "images/manga/78164bc1_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Kyo"
     },
@@ -3041,7 +3049,7 @@
       "id": "875ab69b",
       "answer": "Kyros",
       "images": [
-        "images/875ab69b_manga.webp"
+        "images/manga/875ab69b_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Kyros"
     },
@@ -3049,7 +3057,7 @@
       "id": "e641a694",
       "answer": "Kyuin",
       "images": [
-        "images/e641a694_manga.webp"
+        "images/manga/e641a694_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Kyuin"
     },
@@ -3057,7 +3065,7 @@
       "id": "b05a41ff",
       "answer": "Laboon",
       "images": [
-        "images/b05a41ff_manga.webp"
+        "images/manga/b05a41ff_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Laboon"
     },
@@ -3065,7 +3073,7 @@
       "id": "6e1876c3",
       "answer": "Laffitte",
       "images": [
-        "images/6e1876c3_manga.webp"
+        "images/manga/6e1876c3_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Laffitte"
     },
@@ -3073,7 +3081,7 @@
       "id": "ba0c16d5",
       "answer": "Lao G",
       "images": [
-        "images/ba0c16d5_manga.webp"
+        "images/manga/ba0c16d5_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Lao_G"
     },
@@ -3081,7 +3089,7 @@
       "id": "b3a3e1a1",
       "answer": "Lassoo",
       "images": [
-        "images/b3a3e1a1_manga.webp"
+        "images/manga/b3a3e1a1_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Lassoo"
     },
@@ -3089,7 +3097,7 @@
       "id": "aa4c409c",
       "answer": "Leo",
       "images": [
-        "images/aa4c409c_manga.webp"
+        "images/manga/aa4c409c_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Leo"
     },
@@ -3097,7 +3105,7 @@
       "id": "58c44955",
       "answer": "Vegapunk/Lilith",
       "images": [
-        "images/58c44955_manga.webp"
+        "images/manga/58c44955_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Vegapunk/Lilith"
     },
@@ -3105,7 +3113,7 @@
       "id": "891e744a",
       "answer": "Limejuice",
       "images": [
-        "images/891e744a_manga.webp"
+        "images/manga/891e744a_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Limejuice"
     },
@@ -3113,7 +3121,7 @@
       "id": "f4de4120",
       "answer": "Lindbergh",
       "images": [
-        "images/f4de4120_manga.webp"
+        "images/manga/f4de4120_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Lindbergh"
     },
@@ -3121,7 +3129,7 @@
       "id": "6c7df62e",
       "answer": "Little Oars Jr.",
       "images": [
-        "images/6c7df62e_manga.webp"
+        "images/manga/6c7df62e_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Little_Oars_Jr."
     },
@@ -3129,7 +3137,7 @@
       "id": "3eb084d0",
       "answer": "Loki",
       "images": [
-        "images/3eb084d0_manga.webp"
+        "images/manga/3eb084d0_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Loki"
     },
@@ -3137,7 +3145,7 @@
       "id": "7c37942c",
       "answer": "Lola (Zombie)",
       "images": [
-        "images/7c37942c_manga.webp"
+        "images/manga/7c37942c_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Lola_(Zombie)"
     },
@@ -3145,7 +3153,7 @@
       "id": "6ecd484a",
       "answer": "Lonz",
       "images": [
-        "images/6ecd484a_manga.webp"
+        "images/manga/6ecd484a_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Lonz"
     },
@@ -3153,7 +3161,7 @@
       "id": "e551ae2a",
       "answer": "Lord of the Coast",
       "images": [
-        "images/e551ae2a_manga.webp"
+        "images/manga/e551ae2a_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Lord_of_the_Coast"
     },
@@ -3161,8 +3169,8 @@
       "id": "8f732b40",
       "answer": "Lucky Roux",
       "images": [
-        "images/8f732b40_pre_timeskip.webp",
-        "images/8f732b40_post_timeskip.webp"
+        "images/manga/8f732b40_manga_pre_timeskip.webp",
+        "images/manga/8f732b40_manga_post_timeskip.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Lucky_Roux"
     },
@@ -3170,7 +3178,7 @@
       "id": "099a45aa",
       "answer": "Lu Feld",
       "images": [
-        "images/099a45aa_manga.webp"
+        "images/manga/099a45aa_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Lu_Feld"
     },
@@ -3178,7 +3186,7 @@
       "id": "39ce1443",
       "answer": "Machvise",
       "images": [
-        "images/39ce1443_manga.webp"
+        "images/manga/39ce1443_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Machvise"
     },
@@ -3186,7 +3194,7 @@
       "id": "949f14f1",
       "answer": "Macro",
       "images": [
-        "images/949f14f1_manga.webp"
+        "images/manga/949f14f1_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Macro"
     },
@@ -3194,8 +3202,8 @@
       "id": "67e589e1",
       "answer": "Magellan",
       "images": [
-        "images/67e589e1_pre_timeskip.webp",
-        "images/67e589e1_post_timeskip.webp"
+        "images/manga/67e589e1_manga_pre_timeskip.webp",
+        "images/manga/67e589e1_manga_post_timeskip.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Magellan"
     },
@@ -3203,7 +3211,7 @@
       "id": "2278468e",
       "answer": "Magnolia",
       "images": [
-        "images/2278468e_manga.webp"
+        "images/manga/2278468e_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Magnolia"
     },
@@ -3211,7 +3219,7 @@
       "id": "1bee652d",
       "answer": "Magra",
       "images": [
-        "images/1bee652d_manga.webp"
+        "images/manga/1bee652d_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Magra"
     },
@@ -3219,7 +3227,7 @@
       "id": "35e00c93",
       "answer": "Maha",
       "images": [
-        "images/35e00c93_manga.webp"
+        "images/manga/35e00c93_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Maha"
     },
@@ -3227,8 +3235,8 @@
       "id": "8e0c8dff",
       "answer": "Makino",
       "images": [
-        "images/8e0c8dff_pre_timeskip.webp",
-        "images/8e0c8dff_post_timeskip.webp"
+        "images/manga/8e0c8dff_manga_pre_timeskip.webp",
+        "images/manga/8e0c8dff_manga_post_timeskip.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Makino"
     },
@@ -3236,7 +3244,7 @@
       "id": "56f46438",
       "answer": "Manboshi",
       "images": [
-        "images/56f46438_manga.webp"
+        "images/manga/56f46438_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Manboshi"
     },
@@ -3244,7 +3252,7 @@
       "id": "4c1f2add",
       "answer": "Manmayer Gunko",
       "images": [
-        "images/4c1f2add_manga.webp"
+        "images/manga/4c1f2add_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Manmayer_Gunko"
     },
@@ -3252,7 +3260,7 @@
       "id": "e67c809e",
       "answer": "Manmayer Gurou",
       "images": [
-        "images/e67c809e_manga.webp"
+        "images/manga/e67c809e_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Manmayer_Gurou"
     },
@@ -3260,7 +3268,7 @@
       "id": "d096a236",
       "answer": "Mansherry",
       "images": [
-        "images/d096a236_manga.webp"
+        "images/manga/d096a236_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Mansherry"
     },
@@ -3268,7 +3276,7 @@
       "id": "a9f183d8",
       "answer": "Marcus Mars",
       "images": [
-        "images/a9f183d8_manga.webp"
+        "images/manga/a9f183d8_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Marcus_Mars"
     },
@@ -3276,7 +3284,7 @@
       "id": "9a01a135",
       "answer": "Marguerite",
       "images": [
-        "images/9a01a135_manga.webp"
+        "images/manga/9a01a135_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Marguerite"
     },
@@ -3284,7 +3292,7 @@
       "id": "d797be85",
       "answer": "Marianne",
       "images": [
-        "images/d797be85_manga.webp"
+        "images/manga/d797be85_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Marianne"
     },
@@ -3292,7 +3300,7 @@
       "id": "d09a38ff",
       "answer": "Marlon",
       "images": [
-        "images/d09a38ff_manga.webp"
+        "images/manga/d09a38ff_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Marlon"
     },
@@ -3300,8 +3308,8 @@
       "id": "46c11381",
       "answer": "Marshall D. Teach",
       "images": [
-        "images/46c11381_pre_timeskip.webp",
-        "images/46c11381_post_timeskip.webp"
+        "images/manga/46c11381_manga_pre_timeskip.webp",
+        "images/manga/46c11381_manga_post_timeskip.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Marshall_D._Teach"
     },
@@ -3309,7 +3317,7 @@
       "id": "a4a20369",
       "answer": "Masira",
       "images": [
-        "images/a4a20369_manga.webp"
+        "images/manga/a4a20369_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Masira"
     },
@@ -3317,7 +3325,7 @@
       "id": "34a4cc14",
       "answer": "Masked Deuce",
       "images": [
-        "images/34a4cc14_manga.webp"
+        "images/manga/34a4cc14_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Masked_Deuce"
     },
@@ -3325,7 +3333,7 @@
       "id": "59b718c4",
       "answer": "Mato",
       "images": [
-        "images/59b718c4_manga.webp"
+        "images/manga/59b718c4_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Mato"
     },
@@ -3333,8 +3341,8 @@
       "id": "aa6e8bcf",
       "answer": "Matsuge",
       "images": [
-        "images/aa6e8bcf_pre_timeskip.webp",
-        "images/aa6e8bcf_post_timeskip.webp"
+        "images/manga/aa6e8bcf_manga_pre_timeskip.webp",
+        "images/manga/aa6e8bcf_manga_post_timeskip.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Matsuge"
     },
@@ -3342,7 +3350,7 @@
       "id": "418358ac",
       "answer": "Maynard",
       "images": [
-        "images/418358ac_manga.webp"
+        "images/manga/418358ac_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Maynard"
     },
@@ -3350,7 +3358,7 @@
       "id": "d695c458",
       "answer": "McGuy",
       "images": [
-        "images/d695c458_manga.webp"
+        "images/manga/d695c458_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/McGuy"
     },
@@ -3358,8 +3366,8 @@
       "id": "66baf248",
       "answer": "McKinley",
       "images": [
-        "images/66baf248_pre_timeskip.webp",
-        "images/66baf248_post_timeskip.webp"
+        "images/manga/66baf248_manga_pre_timeskip.webp",
+        "images/manga/66baf248_manga_post_timeskip.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/McKinley"
     },
@@ -3367,7 +3375,7 @@
       "id": "122f8160",
       "answer": "Megalo",
       "images": [
-        "images/122f8160_manga.webp"
+        "images/manga/122f8160_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Megalo"
     },
@@ -3375,8 +3383,8 @@
       "id": "d13c16c1",
       "answer": "Merry",
       "images": [
-        "images/d13c16c1_pre_timeskip.webp",
-        "images/d13c16c1_post_timeskip.webp"
+        "images/manga/d13c16c1_manga_pre_timeskip.webp",
+        "images/manga/d13c16c1_manga_post_timeskip.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Merry"
     },
@@ -3384,7 +3392,7 @@
       "id": "a0b24f14",
       "answer": "Mikazuki",
       "images": [
-        "images/a0b24f14_manga.webp"
+        "images/manga/a0b24f14_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Mikazuki"
     },
@@ -3392,7 +3400,7 @@
       "id": "2dc88a3c",
       "answer": "Mikita",
       "images": [
-        "images/2dc88a3c_manga.webp"
+        "images/manga/2dc88a3c_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Mikita"
     },
@@ -3400,7 +3408,7 @@
       "id": "26b48113",
       "answer": "Milky",
       "images": [
-        "images/26b48113_manga.webp"
+        "images/manga/26b48113_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Milky"
     },
@@ -3408,7 +3416,7 @@
       "id": "23624d5f",
       "answer": "Millet Pine",
       "images": [
-        "images/23624d5f_manga.webp"
+        "images/manga/23624d5f_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Millet_Pine"
     },
@@ -3416,7 +3424,7 @@
       "id": "b6bf85bb",
       "answer": "Minatomo (Wano)",
       "images": [
-        "images/b6bf85bb_manga.webp"
+        "images/manga/b6bf85bb_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Minatomo_(Wano)"
     },
@@ -3424,7 +3432,7 @@
       "id": "3d4e115d",
       "answer": "Minister of the Left",
       "images": [
-        "images/3d4e115d_manga.webp"
+        "images/manga/3d4e115d_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Minister_of_the_Left"
     },
@@ -3432,7 +3440,7 @@
       "id": "c01c934f",
       "answer": "Minister of the Right",
       "images": [
-        "images/c01c934f_manga.webp"
+        "images/manga/c01c934f_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Minister_of_the_Right"
     },
@@ -3440,7 +3448,7 @@
       "id": "4570144d",
       "answer": "Minochihuahua",
       "images": [
-        "images/4570144d_manga.webp"
+        "images/manga/4570144d_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Minochihuahua"
     },
@@ -3448,7 +3456,7 @@
       "id": "685cd433",
       "answer": "Minokoala",
       "images": [
-        "images/685cd433_manga.webp"
+        "images/manga/685cd433_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Minokoala"
     },
@@ -3456,7 +3464,7 @@
       "id": "139bd005",
       "answer": "Minorhinoceros",
       "images": [
-        "images/139bd005_manga.webp"
+        "images/manga/139bd005_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Minorhinoceros"
     },
@@ -3464,7 +3472,7 @@
       "id": "5b41914c",
       "answer": "Minotaurus",
       "images": [
-        "images/5b41914c_manga.webp"
+        "images/manga/5b41914c_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Minotaurus"
     },
@@ -3472,7 +3480,7 @@
       "id": "93c6ace0",
       "answer": "Minozebra",
       "images": [
-        "images/93c6ace0_manga.webp"
+        "images/manga/93c6ace0_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Minozebra"
     },
@@ -3480,7 +3488,7 @@
       "id": "c62f51ee",
       "answer": "Misery",
       "images": [
-        "images/c62f51ee_manga.webp"
+        "images/manga/c62f51ee_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Misery"
     },
@@ -3488,7 +3496,7 @@
       "id": "b1bbd00d",
       "answer": "Miss Father's Day",
       "images": [
-        "images/b1bbd00d_manga.webp"
+        "images/manga/b1bbd00d_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Miss_Father%27s_Day"
     },
@@ -3496,7 +3504,7 @@
       "id": "ee6c0cc6",
       "answer": "Miss Friday",
       "images": [
-        "images/ee6c0cc6_manga.webp"
+        "images/manga/ee6c0cc6_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Miss_Friday"
     },
@@ -3504,8 +3512,8 @@
       "id": "95839cbb",
       "answer": "Miss Monday",
       "images": [
-        "images/95839cbb_pre_timeskip.webp",
-        "images/95839cbb_post_timeskip.webp"
+        "images/manga/95839cbb_manga_pre_timeskip.webp",
+        "images/manga/95839cbb_manga_post_timeskip.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Miss_Monday"
     },
@@ -3513,7 +3521,7 @@
       "id": "a6b7e626",
       "answer": "Miyagi",
       "images": [
-        "images/a6b7e626_manga.webp"
+        "images/manga/a6b7e626_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Miyagi"
     },
@@ -3521,7 +3529,7 @@
       "id": "9582c502",
       "answer": "Mocha",
       "images": [
-        "images/9582c502_manga.webp"
+        "images/manga/9582c502_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Mocha"
     },
@@ -3529,8 +3537,8 @@
       "id": "a19492ed",
       "answer": "Moda",
       "images": [
-        "images/a19492ed_pre_timeskip.webp",
-        "images/a19492ed_post_timeskip.webp"
+        "images/manga/a19492ed_manga_pre_timeskip.webp",
+        "images/manga/a19492ed_manga_post_timeskip.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Moda"
     },
@@ -3538,8 +3546,8 @@
       "id": "2d2e3638",
       "answer": "Mohji",
       "images": [
-        "images/2d2e3638_pre_timeskip.webp",
-        "images/2d2e3638_post_timeskip.webp"
+        "images/manga/2d2e3638_manga_pre_timeskip.webp",
+        "images/manga/2d2e3638_manga_post_timeskip.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Mohji"
     },
@@ -3547,7 +3555,7 @@
       "id": "27e4862b",
       "answer": "Momonga",
       "images": [
-        "images/27e4862b_manga.webp"
+        "images/manga/27e4862b_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Momonga"
     },
@@ -3555,7 +3563,7 @@
       "id": "4d08604e",
       "answer": "Momoo",
       "images": [
-        "images/4d08604e_manga.webp"
+        "images/manga/4d08604e_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Momoo"
     },
@@ -3563,7 +3571,7 @@
       "id": "fac05e28",
       "answer": "Monet",
       "images": [
-        "images/fac05e28_manga.webp"
+        "images/manga/fac05e28_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Monet"
     },
@@ -3571,7 +3579,7 @@
       "id": "a0e9d958",
       "answer": "Monkey D. Dragon",
       "images": [
-        "images/a0e9d958_manga.webp"
+        "images/manga/a0e9d958_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Monkey_D._Dragon"
     },
@@ -3579,7 +3587,7 @@
       "id": "b35e18c8",
       "answer": "Monkey D. Garp",
       "images": [
-        "images/b35e18c8_manga.webp"
+        "images/manga/b35e18c8_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Monkey_D._Garp"
     },
@@ -3587,8 +3595,8 @@
       "id": "e6c18c4b",
       "answer": "Monkey D. Luffy",
       "images": [
-        "images/e6c18c4b_pre_timeskip.webp",
-        "images/e6c18c4b_post_timeskip.webp"
+        "images/manga/e6c18c4b_manga_pre_timeskip.webp",
+        "images/manga/e6c18c4b_manga_post_timeskip.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Monkey_D._Luffy"
     },
@@ -3596,7 +3604,7 @@
       "id": "dbf857d0",
       "answer": "Monster",
       "images": [
-        "images/dbf857d0_manga.webp"
+        "images/manga/dbf857d0_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Monster"
     },
@@ -3604,8 +3612,8 @@
       "id": "3b599434",
       "answer": "Mont Blanc Cricket",
       "images": [
-        "images/3b599434_pre_timeskip.webp",
-        "images/3b599434_post_timeskip.webp"
+        "images/manga/3b599434_manga_pre_timeskip.webp",
+        "images/manga/3b599434_manga_post_timeskip.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Mont_Blanc_Cricket"
     },
@@ -3613,7 +3621,7 @@
       "id": "621b2557",
       "answer": "Mont Blanc Noland",
       "images": [
-        "images/621b2557_manga.webp"
+        "images/manga/621b2557_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Mont_Blanc_Noland"
     },
@@ -3621,7 +3629,7 @@
       "id": "2779a25e",
       "answer": "Morgan",
       "images": [
-        "images/2779a25e_manga.webp"
+        "images/manga/2779a25e_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Morgan"
     },
@@ -3629,7 +3637,7 @@
       "id": "a5cec596",
       "answer": "Morgans",
       "images": [
-        "images/a5cec596_manga.webp"
+        "images/manga/a5cec596_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Morgans"
     },
@@ -3637,7 +3645,7 @@
       "id": "6d0f8926",
       "answer": "Morley",
       "images": [
-        "images/6d0f8926_manga.webp"
+        "images/manga/6d0f8926_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Morley"
     },
@@ -3645,7 +3653,7 @@
       "id": "d428ad6e",
       "answer": "Mororon",
       "images": [
-        "images/d428ad6e_manga.webp"
+        "images/manga/d428ad6e_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Mororon"
     },
@@ -3653,7 +3661,7 @@
       "id": "bf59667a",
       "answer": "Mousse",
       "images": [
-        "images/bf59667a_manga.webp"
+        "images/manga/bf59667a_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Mousse"
     },
@@ -3661,7 +3669,7 @@
       "id": "573fb76a",
       "answer": "Mr. 7",
       "images": [
-        "images/573fb76a_manga.webp"
+        "images/manga/573fb76a_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Mr._7"
     },
@@ -3669,24 +3677,16 @@
       "id": "a42b3efe",
       "answer": "Mr. 9",
       "images": [
-        "images/a42b3efe_pre_timeskip.webp",
-        "images/a42b3efe_post_timeskip.webp"
+        "images/manga/a42b3efe_manga_pre_timeskip.webp",
+        "images/manga/a42b3efe_manga_post_timeskip.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Mr._9"
-    },
-    {
-      "id": "a9268828",
-      "answer": "Mr. 11",
-      "images": [
-        "images/a9268828_manga.webp"
-      ],
-      "source": "https://onepiece.fandom.com/wiki/Mr._11"
     },
     {
       "id": "68ddf0f9",
       "answer": "Mr. 13",
       "images": [
-        "images/68ddf0f9_manga.webp"
+        "images/manga/68ddf0f9_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Mr._13"
     },
@@ -3694,7 +3694,7 @@
       "id": "4a3f14e5",
       "answer": "Muginn",
       "images": [
-        "images/4a3f14e5_manga.webp"
+        "images/manga/4a3f14e5_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Muginn"
     },
@@ -3702,7 +3702,7 @@
       "id": "da4ce926",
       "answer": "Mummy",
       "images": [
-        "images/da4ce926_manga.webp"
+        "images/manga/da4ce926_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Mummy"
     },
@@ -3710,7 +3710,7 @@
       "id": "d0df80cf",
       "answer": "Nako",
       "images": [
-        "images/d0df80cf_manga.webp"
+        "images/manga/d0df80cf_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Nako"
     },
@@ -3718,8 +3718,8 @@
       "id": "ae5b4976",
       "answer": "Nami",
       "images": [
-        "images/ae5b4976_pre_timeskip.webp",
-        "images/ae5b4976_post_timeskip.webp"
+        "images/manga/ae5b4976_manga_pre_timeskip.webp",
+        "images/manga/ae5b4976_manga_post_timeskip.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Nami"
     },
@@ -3727,7 +3727,7 @@
       "id": "49eea63f",
       "answer": "Namur",
       "images": [
-        "images/49eea63f_manga.webp"
+        "images/manga/49eea63f_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Namur"
     },
@@ -3735,7 +3735,7 @@
       "id": "28c57319",
       "answer": "Napoleon",
       "images": [
-        "images/28c57319_manga.webp"
+        "images/manga/28c57319_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Napoleon"
     },
@@ -3743,7 +3743,7 @@
       "id": "6c5f50ab",
       "answer": "Nash",
       "images": [
-        "images/6c5f50ab_manga.webp"
+        "images/manga/6c5f50ab_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Nash"
     },
@@ -3751,8 +3751,8 @@
       "id": "3e8f7b01",
       "answer": "Nefertari Cobra",
       "images": [
-        "images/3e8f7b01_pre_timeskip.webp",
-        "images/3e8f7b01_post_timeskip.webp"
+        "images/manga/3e8f7b01_manga_pre_timeskip.webp",
+        "images/manga/3e8f7b01_manga_post_timeskip.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Nefertari_Cobra"
     },
@@ -3760,7 +3760,7 @@
       "id": "5634e6f1",
       "answer": "Nefertari D. Lili",
       "images": [
-        "images/5634e6f1_manga.webp"
+        "images/manga/5634e6f1_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Nefertari_D._Lili"
     },
@@ -3768,7 +3768,7 @@
       "id": "15375df4",
       "answer": "Nefertari Titi",
       "images": [
-        "images/15375df4_manga.webp"
+        "images/manga/15375df4_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Nefertari_Titi"
     },
@@ -3776,8 +3776,8 @@
       "id": "260a2ef8",
       "answer": "Nefertari Vivi",
       "images": [
-        "images/260a2ef8_pre_timeskip.webp",
-        "images/260a2ef8_post_timeskip.webp"
+        "images/manga/260a2ef8_manga_pre_timeskip.webp",
+        "images/manga/260a2ef8_manga_post_timeskip.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Nefertari_Vivi"
     },
@@ -3785,7 +3785,7 @@
       "id": "c0823d6d",
       "answer": "Nekomamushi",
       "images": [
-        "images/c0823d6d_manga.webp"
+        "images/manga/c0823d6d_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Nekomamushi"
     },
@@ -3793,7 +3793,7 @@
       "id": "30b901ae",
       "answer": "Neptune",
       "images": [
-        "images/30b901ae_manga.webp"
+        "images/manga/30b901ae_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Neptune"
     },
@@ -3801,7 +3801,7 @@
       "id": "cba1df27",
       "answer": "Nero",
       "images": [
-        "images/cba1df27_manga.webp"
+        "images/manga/cba1df27_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Nero"
     },
@@ -3809,7 +3809,7 @@
       "id": "f74aa96e",
       "answer": "Nerona Imu",
       "images": [
-        "images/f74aa96e_manga.webp"
+        "images/manga/f74aa96e_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Nerona_Imu"
     },
@@ -3817,7 +3817,7 @@
       "id": "b49c6994",
       "answer": "Nezumi",
       "images": [
-        "images/b49c6994_manga.webp"
+        "images/manga/b49c6994_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Nezumi"
     },
@@ -3825,7 +3825,7 @@
       "id": "6c15875b",
       "answer": "Nico Olvia",
       "images": [
-        "images/6c15875b_manga.webp"
+        "images/manga/6c15875b_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Nico_Olvia"
     },
@@ -3833,8 +3833,8 @@
       "id": "5446e3de",
       "answer": "Nico Robin",
       "images": [
-        "images/5446e3de_pre_timeskip.webp",
-        "images/5446e3de_post_timeskip.webp"
+        "images/manga/5446e3de_manga_pre_timeskip.webp",
+        "images/manga/5446e3de_manga_post_timeskip.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Nico_Robin"
     },
@@ -3842,8 +3842,8 @@
       "id": "17ed9dd7",
       "answer": "Ninjin",
       "images": [
-        "images/17ed9dd7_pre_timeskip.webp",
-        "images/17ed9dd7_post_timeskip.webp"
+        "images/manga/17ed9dd7_manga_pre_timeskip.webp",
+        "images/manga/17ed9dd7_manga_post_timeskip.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Ninjin"
     },
@@ -3851,7 +3851,7 @@
       "id": "b367c7fd",
       "answer": "Nitro",
       "images": [
-        "images/b367c7fd_manga.webp"
+        "images/manga/b367c7fd_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Nitro"
     },
@@ -3859,8 +3859,8 @@
       "id": "3ace01c8",
       "answer": "Nojiko",
       "images": [
-        "images/3ace01c8_pre_timeskip.webp",
-        "images/3ace01c8_post_timeskip.webp"
+        "images/manga/3ace01c8_manga_pre_timeskip.webp",
+        "images/manga/3ace01c8_manga_post_timeskip.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Nojiko"
     },
@@ -3868,7 +3868,7 @@
       "id": "02bd771f",
       "answer": "Oars",
       "images": [
-        "images/02bd771f_manga.webp"
+        "images/manga/02bd771f_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Oars"
     },
@@ -3876,7 +3876,7 @@
       "id": "7a47e431",
       "answer": "Octopako",
       "images": [
-        "images/7a47e431_manga.webp"
+        "images/manga/7a47e431_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Octopako"
     },
@@ -3884,7 +3884,7 @@
       "id": "d8079554",
       "answer": "Ochoku",
       "images": [
-        "images/d8079554_manga.webp"
+        "images/manga/d8079554_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Ochoku"
     },
@@ -3892,7 +3892,7 @@
       "id": "8ae5bf50",
       "answer": "Ohm",
       "images": [
-        "images/8ae5bf50_manga.webp"
+        "images/manga/8ae5bf50_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Ohm"
     },
@@ -3900,7 +3900,7 @@
       "id": "5ef54eea",
       "answer": "Oimo",
       "images": [
-        "images/5ef54eea_manga.webp"
+        "images/manga/5ef54eea_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Oimo"
     },
@@ -3908,7 +3908,7 @@
       "id": "8d0f1d4f",
       "answer": "Oli",
       "images": [
-        "images/8d0f1d4f_manga.webp"
+        "images/manga/8d0f1d4f_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Oli"
     },
@@ -3916,7 +3916,7 @@
       "id": "13f8cf5b",
       "answer": "Omasa",
       "images": [
-        "images/13f8cf5b_manga.webp"
+        "images/manga/13f8cf5b_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Omasa"
     },
@@ -3924,7 +3924,7 @@
       "id": "f1b4a832",
       "answer": "Onigumo",
       "images": [
-        "images/f1b4a832_manga.webp"
+        "images/manga/f1b4a832_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Onigumo"
     },
@@ -3932,7 +3932,7 @@
       "id": "769f12bf",
       "answer": "Onimaru",
       "images": [
-        "images/769f12bf_manga.webp"
+        "images/manga/769f12bf_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Onimaru"
     },
@@ -3940,7 +3940,7 @@
       "id": "cb0b5def",
       "answer": "Orlumbus",
       "images": [
-        "images/cb0b5def_manga.webp"
+        "images/manga/cb0b5def_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Orlumbus"
     },
@@ -3948,7 +3948,7 @@
       "id": "2d4c44b5",
       "answer": "Otohime",
       "images": [
-        "images/2d4c44b5_manga.webp"
+        "images/manga/2d4c44b5_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Otohime"
     },
@@ -3956,7 +3956,7 @@
       "id": "9d9ef36d",
       "answer": "Outlook III",
       "images": [
-        "images/9d9ef36d_manga.webp"
+        "images/manga/9d9ef36d_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Outlook_III"
     },
@@ -3964,7 +3964,7 @@
       "id": "9fd901c8",
       "answer": "Pagaya",
       "images": [
-        "images/9fd901c8_manga.webp"
+        "images/manga/9fd901c8_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Pagaya"
     },
@@ -3972,7 +3972,7 @@
       "id": "1beaf12a",
       "answer": "Page One",
       "images": [
-        "images/1beaf12a_manga.webp"
+        "images/manga/1beaf12a_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Page_One"
     },
@@ -3980,7 +3980,7 @@
       "id": "32481c25",
       "answer": "Pandaman",
       "images": [
-        "images/32481c25_manga.webp"
+        "images/manga/32481c25_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Pandaman"
     },
@@ -3988,15 +3988,15 @@
       "id": "2d763e2f",
       "answer": "Pandora",
       "images": [
-        "images/2d763e2f_manga.webp"
+        "images/manga/2d763e2f_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Pandora"
     },
     {
       "id": "f023f145",
-      "answer": "Pansy",
+      "answer": "Nylqw",
       "images": [
-        "images/f023f145_manga.webp"
+        "images/manga/f023f145_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Pansy"
     },
@@ -4004,8 +4004,8 @@
       "id": "10272cc5",
       "answer": "Pappag",
       "images": [
-        "images/10272cc5_pre_timeskip.webp",
-        "images/10272cc5_post_timeskip.webp"
+        "images/manga/10272cc5_manga_pre_timeskip.webp",
+        "images/manga/10272cc5_manga_post_timeskip.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Pappag"
     },
@@ -4013,8 +4013,8 @@
       "id": "127f83e8",
       "answer": "Patty",
       "images": [
-        "images/127f83e8_pre_timeskip.webp",
-        "images/127f83e8_post_timeskip.webp"
+        "images/manga/127f83e8_manga_pre_timeskip.webp",
+        "images/manga/127f83e8_manga_post_timeskip.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Patty"
     },
@@ -4022,8 +4022,8 @@
       "id": "8dc26d6b",
       "answer": "Paulie",
       "images": [
-        "images/8dc26d6b_pre_timeskip.webp",
-        "images/8dc26d6b_post_timeskip.webp"
+        "images/manga/8dc26d6b_manga_pre_timeskip.webp",
+        "images/manga/8dc26d6b_manga_post_timeskip.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Paulie"
     },
@@ -4031,7 +4031,7 @@
       "id": "6cb9d964",
       "answer": "Peachbeard",
       "images": [
-        "images/6cb9d964_manga.webp"
+        "images/manga/6cb9d964_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Peachbeard"
     },
@@ -4039,7 +4039,7 @@
       "id": "88807e02",
       "answer": "Pearl",
       "images": [
-        "images/88807e02_manga.webp"
+        "images/manga/88807e02_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Pearl"
     },
@@ -4047,8 +4047,8 @@
       "id": "6e108ac6",
       "answer": "Peepley Lulu",
       "images": [
-        "images/6e108ac6_pre_timeskip.webp",
-        "images/6e108ac6_post_timeskip.webp"
+        "images/manga/6e108ac6_manga_pre_timeskip.webp",
+        "images/manga/6e108ac6_manga_post_timeskip.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Peepley_Lulu"
     },
@@ -4056,7 +4056,7 @@
       "id": "0e8810b3",
       "answer": "Pedro",
       "images": [
-        "images/0e8810b3_manga.webp"
+        "images/manga/0e8810b3_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Pedro"
     },
@@ -4064,7 +4064,7 @@
       "id": "7dcbf38b",
       "answer": "Pekoms",
       "images": [
-        "images/7dcbf38b_manga.webp"
+        "images/manga/7dcbf38b_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Pekoms"
     },
@@ -4072,7 +4072,7 @@
       "id": "bbf0dbab",
       "answer": "Pell",
       "images": [
-        "images/bbf0dbab_manga.webp"
+        "images/manga/bbf0dbab_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Pell"
     },
@@ -4080,7 +4080,7 @@
       "id": "e5f4aa54",
       "answer": "Penguin",
       "images": [
-        "images/e5f4aa54_manga.webp"
+        "images/manga/e5f4aa54_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Penguin"
     },
@@ -4088,8 +4088,8 @@
       "id": "b6365637",
       "answer": "Perona",
       "images": [
-        "images/b6365637_pre_timeskip.webp",
-        "images/b6365637_post_timeskip.webp"
+        "images/manga/b6365637_manga_pre_timeskip.webp",
+        "images/manga/b6365637_manga_post_timeskip.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Perona"
     },
@@ -4097,7 +4097,7 @@
       "id": "d9811460",
       "answer": "Peterman",
       "images": [
-        "images/d9811460_manga.webp"
+        "images/manga/d9811460_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Peterman"
     },
@@ -4105,7 +4105,7 @@
       "id": "1b0fce83",
       "answer": "Pica",
       "images": [
-        "images/1b0fce83_manga.webp"
+        "images/manga/1b0fce83_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Pica"
     },
@@ -4113,7 +4113,7 @@
       "id": "83067848",
       "answer": "Pickles",
       "images": [
-        "images/83067848_manga.webp"
+        "images/manga/83067848_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Pickles"
     },
@@ -4121,7 +4121,7 @@
       "id": "2851e594",
       "answer": "Pierre",
       "images": [
-        "images/2851e594_manga.webp"
+        "images/manga/2851e594_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Pierre"
     },
@@ -4129,8 +4129,8 @@
       "id": "5a258fd9",
       "answer": "Piiman",
       "images": [
-        "images/5a258fd9_pre_timeskip.webp",
-        "images/5a258fd9_post_timeskip.webp"
+        "images/manga/5a258fd9_manga_pre_timeskip.webp",
+        "images/manga/5a258fd9_manga_post_timeskip.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Piiman"
     },
@@ -4138,7 +4138,7 @@
       "id": "78ef3a1a",
       "answer": "Piper",
       "images": [
-        "images/78ef3a1a_manga.webp"
+        "images/manga/78ef3a1a_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Piper"
     },
@@ -4146,7 +4146,7 @@
       "id": "059fef8e",
       "answer": "Poker",
       "images": [
-        "images/059fef8e_manga.webp"
+        "images/manga/059fef8e_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Poker"
     },
@@ -4154,7 +4154,7 @@
       "id": "f8f12133",
       "answer": "Polo Gram",
       "images": [
-        "images/f8f12133_manga.webp"
+        "images/manga/f8f12133_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Polo_Gram"
     },
@@ -4162,8 +4162,8 @@
       "id": "8e4d0f62",
       "answer": "Polo Marco",
       "images": [
-        "images/8e4d0f62_pre_timeskip.webp",
-        "images/8e4d0f62_post_timeskip.webp"
+        "images/manga/8e4d0f62_manga_pre_timeskip.webp",
+        "images/manga/8e4d0f62_manga_post_timeskip.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Polo_Marco"
     },
@@ -4171,7 +4171,7 @@
       "id": "9bfade2e",
       "answer": "Pomsky",
       "images": [
-        "images/9bfade2e_manga.webp"
+        "images/manga/9bfade2e_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Pomsky"
     },
@@ -4179,7 +4179,7 @@
       "id": "3e909083",
       "answer": "Porche",
       "images": [
-        "images/3e909083_manga.webp"
+        "images/manga/3e909083_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Porche"
     },
@@ -4187,7 +4187,7 @@
       "id": "7e1e9bdf",
       "answer": "Porchemy",
       "images": [
-        "images/7e1e9bdf_manga.webp"
+        "images/manga/7e1e9bdf_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Porchemy"
     },
@@ -4195,7 +4195,7 @@
       "id": "94edcec0",
       "answer": "Portgas D. Ace",
       "images": [
-        "images/94edcec0_manga.webp"
+        "images/manga/94edcec0_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Portgas_D._Ace"
     },
@@ -4203,7 +4203,7 @@
       "id": "b13b1d69",
       "answer": "Portgas D. Rouge",
       "images": [
-        "images/b13b1d69_manga.webp"
+        "images/manga/b13b1d69_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Portgas_D._Rouge"
     },
@@ -4211,7 +4211,7 @@
       "id": "c7ef9e1b",
       "answer": "Potato",
       "images": [
-        "images/c7ef9e1b_manga.webp"
+        "images/manga/c7ef9e1b_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Potato"
     },
@@ -4219,7 +4219,7 @@
       "id": "5c497ce9",
       "answer": "Pound",
       "images": [
-        "images/5c497ce9_manga.webp"
+        "images/manga/5c497ce9_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Pound"
     },
@@ -4227,7 +4227,7 @@
       "id": "0b2698be",
       "answer": "Prince Grus",
       "images": [
-        "images/0b2698be_manga.webp"
+        "images/manga/0b2698be_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Prince_Grus"
     },
@@ -4235,7 +4235,7 @@
       "id": "9e989114",
       "answer": "Prometheus",
       "images": [
-        "images/9e989114_manga.webp"
+        "images/manga/9e989114_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Prometheus"
     },
@@ -4243,7 +4243,7 @@
       "id": "0d7b2b16",
       "answer": "Pudding Pudding",
       "images": [
-        "images/0d7b2b16_manga.webp"
+        "images/manga/0d7b2b16_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Pudding_Pudding"
     },
@@ -4251,7 +4251,7 @@
       "id": "96f3576a",
       "answer": "Pururu",
       "images": [
-        "images/96f3576a_manga.webp"
+        "images/manga/96f3576a_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Pururu"
     },
@@ -4259,7 +4259,7 @@
       "id": "a324fa97",
       "answer": "Vegapunk/Pythagoras",
       "images": [
-        "images/a324fa97_manga.webp"
+        "images/manga/a324fa97_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Vegapunk/Pythagoras"
     },
@@ -4267,7 +4267,7 @@
       "id": "462ce3c3",
       "answer": "Queen",
       "images": [
-        "images/462ce3c3_manga.webp"
+        "images/manga/462ce3c3_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Queen"
     },
@@ -4275,7 +4275,7 @@
       "id": "37bb5216",
       "answer": "Rabiyan",
       "images": [
-        "images/37bb5216_manga.webp"
+        "images/manga/37bb5216_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Rabiyan"
     },
@@ -4283,7 +4283,7 @@
       "id": "6da971ca",
       "answer": "Ragnir",
       "images": [
-        "images/6da971ca_manga.webp"
+        "images/manga/6da971ca_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Ragnir"
     },
@@ -4291,7 +4291,7 @@
       "id": "7db9be1c",
       "answer": "Raijin",
       "images": [
-        "images/7db9be1c_manga.webp"
+        "images/manga/7db9be1c_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Raijin"
     },
@@ -4299,7 +4299,7 @@
       "id": "18242127",
       "answer": "Raizo",
       "images": [
-        "images/18242127_manga.webp"
+        "images/manga/18242127_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Raizo"
     },
@@ -4307,7 +4307,7 @@
       "id": "4bee2601",
       "answer": "Raki",
       "images": [
-        "images/4bee2601_manga.webp"
+        "images/manga/4bee2601_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Raki"
     },
@@ -4315,7 +4315,7 @@
       "id": "64b12642",
       "answer": "Rakuyo",
       "images": [
-        "images/64b12642_manga.webp"
+        "images/manga/64b12642_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Rakuyo"
     },
@@ -4323,7 +4323,7 @@
       "id": "ef51fa74",
       "answer": "Ran",
       "images": [
-        "images/ef51fa74_manga.webp"
+        "images/manga/ef51fa74_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Ran"
     },
@@ -4331,7 +4331,7 @@
       "id": "d6f672d0",
       "answer": "Randolph",
       "images": [
-        "images/d6f672d0_manga.webp"
+        "images/manga/d6f672d0_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Randolph"
     },
@@ -4339,7 +4339,7 @@
       "id": "f90c4927",
       "answer": "Rangram",
       "images": [
-        "images/f90c4927_manga.webp"
+        "images/manga/f90c4927_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Rangram"
     },
@@ -4347,7 +4347,7 @@
       "id": "9a2647c8",
       "answer": "Rebecca",
       "images": [
-        "images/9a2647c8_manga.webp"
+        "images/manga/9a2647c8_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Rebecca"
     },
@@ -4355,7 +4355,7 @@
       "id": "bfb7164f",
       "answer": "Red King",
       "images": [
-        "images/bfb7164f_manga.webp"
+        "images/manga/bfb7164f_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Red_King"
     },
@@ -4363,7 +4363,7 @@
       "id": "ba370ada",
       "answer": "Reuven",
       "images": [
-        "images/ba370ada_manga.webp"
+        "images/manga/ba370ada_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Reuven"
     },
@@ -4371,8 +4371,8 @@
       "id": "f7a76da5",
       "answer": "Richie",
       "images": [
-        "images/f7a76da5_pre_timeskip.webp",
-        "images/f7a76da5_post_timeskip.webp"
+        "images/manga/f7a76da5_manga_pre_timeskip.webp",
+        "images/manga/f7a76da5_manga_post_timeskip.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Richie"
     },
@@ -4380,8 +4380,8 @@
       "id": "8350d629",
       "answer": "Rika",
       "images": [
-        "images/8350d629_pre_timeskip.webp",
-        "images/8350d629_post_timeskip.webp"
+        "images/manga/8350d629_manga_pre_timeskip.webp",
+        "images/manga/8350d629_manga_post_timeskip.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Rika"
     },
@@ -4389,7 +4389,7 @@
       "id": "b9cce84e",
       "answer": "Riku Doldo III",
       "images": [
-        "images/b9cce84e_manga.webp"
+        "images/manga/b9cce84e_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Riku_Doldo_III"
     },
@@ -4397,7 +4397,7 @@
       "id": "44fcb91e",
       "answer": "Rimoshifu Killingham",
       "images": [
-        "images/44fcb91e_manga.webp"
+        "images/manga/44fcb91e_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Rimoshifu_Killingham"
     },
@@ -4405,7 +4405,7 @@
       "id": "5b204b87",
       "answer": "Ripley",
       "images": [
-        "images/5b204b87_manga.webp"
+        "images/manga/5b204b87_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Ripley"
     },
@@ -4413,7 +4413,7 @@
       "id": "b2685826",
       "answer": "Road",
       "images": [
-        "images/b2685826_manga.webp"
+        "images/manga/b2685826_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Road"
     },
@@ -4421,8 +4421,8 @@
       "id": "ca553f22",
       "answer": "Rob Lucci",
       "images": [
-        "images/ca553f22_pre_timeskip.webp",
-        "images/ca553f22_post_timeskip.webp"
+        "images/manga/ca553f22_manga_pre_timeskip.webp",
+        "images/manga/ca553f22_manga_post_timeskip.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Rob_Lucci"
     },
@@ -4430,7 +4430,7 @@
       "id": "734b2be9",
       "answer": "Rocks D. Xebec",
       "images": [
-        "images/734b2be9_manga.webp"
+        "images/manga/734b2be9_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Rocks_D._Xebec"
     },
@@ -4438,7 +4438,7 @@
       "id": "3a5f8fa8",
       "answer": "Rockstar",
       "images": [
-        "images/3a5f8fa8_manga.webp"
+        "images/manga/3a5f8fa8_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Rockstar"
     },
@@ -4446,7 +4446,7 @@
       "id": "ea617840",
       "answer": "Roddy",
       "images": [
-        "images/ea617840_manga.webp"
+        "images/manga/ea617840_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Roddy"
     },
@@ -4454,7 +4454,7 @@
       "id": "ef41b3cc",
       "answer": "Rokki",
       "images": [
-        "images/ef41b3cc_manga.webp"
+        "images/manga/ef41b3cc_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Rokki"
     },
@@ -4462,7 +4462,7 @@
       "id": "d28f1f5e",
       "answer": "Rolling Logan",
       "images": [
-        "images/d28f1f5e_manga.webp"
+        "images/manga/d28f1f5e_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Rolling_Logan"
     },
@@ -4470,7 +4470,7 @@
       "id": "b9c52235",
       "answer": "Ronja",
       "images": [
-        "images/b9c52235_manga.webp"
+        "images/manga/b9c52235_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Ronja"
     },
@@ -4478,8 +4478,8 @@
       "id": "e46aa016",
       "answer": "Roronoa Zoro",
       "images": [
-        "images/e46aa016_pre_timeskip.webp",
-        "images/e46aa016_post_timeskip.webp"
+        "images/manga/e46aa016_manga_pre_timeskip.webp",
+        "images/manga/e46aa016_manga_post_timeskip.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Roronoa_Zoro"
     },
@@ -4487,7 +4487,7 @@
       "id": "934368d4",
       "answer": "Roshio",
       "images": [
-        "images/934368d4_manga.webp"
+        "images/manga/934368d4_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Roshio"
     },
@@ -4495,7 +4495,7 @@
       "id": "8f8cf8f5",
       "answer": "Rosward Charlos",
       "images": [
-        "images/8f8cf8f5_manga.webp"
+        "images/manga/8f8cf8f5_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Rosward_Charlos"
     },
@@ -4503,7 +4503,7 @@
       "id": "c620bb64",
       "answer": "Rosward Rosward",
       "images": [
-        "images/c620bb64_manga.webp"
+        "images/manga/c620bb64_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Rosward_Rosward"
     },
@@ -4511,7 +4511,7 @@
       "id": "daf22b5d",
       "answer": "Rosward Shalria",
       "images": [
-        "images/daf22b5d_manga.webp"
+        "images/manga/daf22b5d_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Rosward_Shalria"
     },
@@ -4519,7 +4519,7 @@
       "id": "6f0f1499",
       "answer": "Russian",
       "images": [
-        "images/6f0f1499_manga.webp"
+        "images/manga/6f0f1499_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Russian"
     },
@@ -4527,7 +4527,7 @@
       "id": "e622f8e2",
       "answer": "Ryuboshi",
       "images": [
-        "images/e622f8e2_manga.webp"
+        "images/manga/e622f8e2_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Ryuboshi"
     },
@@ -4535,7 +4535,7 @@
       "id": "da6e34c8",
       "answer": "Ryuma (Zombie)",
       "images": [
-        "images/da6e34c8_manga.webp"
+        "images/manga/da6e34c8_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Ryuma_(Zombie)"
     },
@@ -4543,7 +4543,7 @@
       "id": "53750fb3",
       "answer": "Ryunosuke",
       "images": [
-        "images/53750fb3_manga.webp"
+        "images/manga/53750fb3_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Ryunosuke"
     },
@@ -4551,7 +4551,7 @@
       "id": "74bbc803",
       "answer": "S-Bear",
       "images": [
-        "images/74bbc803_manga.webp"
+        "images/manga/74bbc803_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/S-Bear"
     },
@@ -4559,7 +4559,7 @@
       "id": "6e1695e1",
       "answer": "S-Hawk",
       "images": [
-        "images/6e1695e1_manga.webp"
+        "images/manga/6e1695e1_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/S-Hawk"
     },
@@ -4567,7 +4567,7 @@
       "id": "dbc7e89f",
       "answer": "S-Shark",
       "images": [
-        "images/dbc7e89f_manga.webp"
+        "images/manga/dbc7e89f_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/S-Shark"
     },
@@ -4575,7 +4575,7 @@
       "id": "4029e3fb",
       "answer": "S-Snake",
       "images": [
-        "images/4029e3fb_manga.webp"
+        "images/manga/4029e3fb_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/S-Snake"
     },
@@ -4583,7 +4583,7 @@
       "id": "d7291e4b",
       "answer": "Sabo",
       "images": [
-        "images/d7291e4b_manga.webp"
+        "images/manga/d7291e4b_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Sabo"
     },
@@ -4591,7 +4591,7 @@
       "id": "5f563af8",
       "answer": "Sadi",
       "images": [
-        "images/5f563af8_manga.webp"
+        "images/manga/5f563af8_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Sadi"
     },
@@ -4599,7 +4599,7 @@
       "id": "adf12fd4",
       "answer": "Sai",
       "images": [
-        "images/adf12fd4_manga.webp"
+        "images/manga/adf12fd4_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Sai"
     },
@@ -4607,8 +4607,8 @@
       "id": "00e75cba",
       "answer": "Sakazuki",
       "images": [
-        "images/00e75cba_pre_timeskip.webp",
-        "images/00e75cba_post_timeskip.webp"
+        "images/manga/00e75cba_manga_pre_timeskip.webp",
+        "images/manga/00e75cba_manga_post_timeskip.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Sakazuki"
     },
@@ -4616,8 +4616,8 @@
       "id": "ed92324f",
       "answer": "Saldeath",
       "images": [
-        "images/ed92324f_pre_timeskip.webp",
-        "images/ed92324f_post_timeskip.webp"
+        "images/manga/ed92324f_manga_pre_timeskip.webp",
+        "images/manga/ed92324f_manga_post_timeskip.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Saldeath"
     },
@@ -4625,7 +4625,7 @@
       "id": "d2bc5cd7",
       "answer": "Salome",
       "images": [
-        "images/d2bc5cd7_manga.webp"
+        "images/manga/d2bc5cd7_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Salome"
     },
@@ -4633,8 +4633,8 @@
       "id": "653f18f6",
       "answer": "Sanji",
       "images": [
-        "images/653f18f6_pre_timeskip.webp",
-        "images/653f18f6_post_timeskip.webp"
+        "images/manga/653f18f6_manga_pre_timeskip.webp",
+        "images/manga/653f18f6_manga_post_timeskip.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Sanji"
     },
@@ -4642,7 +4642,7 @@
       "id": "3e939046",
       "answer": "Sanjuan Wolf",
       "images": [
-        "images/3e939046_manga.webp"
+        "images/manga/3e939046_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Sanjuan_Wolf"
     },
@@ -4650,7 +4650,7 @@
       "id": "f0ed4257",
       "answer": "Sarahebi",
       "images": [
-        "images/f0ed4257_manga.webp"
+        "images/manga/f0ed4257_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Sarahebi"
     },
@@ -4658,7 +4658,7 @@
       "id": "4a963142",
       "answer": "Sarie Nantokanette",
       "images": [
-        "images/4a963142_manga.webp"
+        "images/manga/4a963142_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Sarie_Nantokanette"
     },
@@ -4666,7 +4666,7 @@
       "id": "6d4ecf92",
       "answer": "Sarquiss",
       "images": [
-        "images/6d4ecf92_manga.webp"
+        "images/manga/6d4ecf92_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Sarquiss"
     },
@@ -4674,7 +4674,7 @@
       "id": "cab86a1d",
       "answer": "Sasaki",
       "images": [
-        "images/cab86a1d_manga.webp"
+        "images/manga/cab86a1d_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Sasaki"
     },
@@ -4682,7 +4682,7 @@
       "id": "0f6c60d6",
       "answer": "Satchels Maffey",
       "images": [
-        "images/0f6c60d6_manga.webp"
+        "images/manga/0f6c60d6_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Satchels_Maffey"
     },
@@ -4690,7 +4690,7 @@
       "id": "b8b682e9",
       "answer": "Satori",
       "images": [
-        "images/b8b682e9_manga.webp"
+        "images/manga/b8b682e9_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Satori"
     },
@@ -4698,7 +4698,7 @@
       "id": "5ef4a465",
       "answer": "Scarlett",
       "images": [
-        "images/5ef4a465_manga.webp"
+        "images/manga/5ef4a465_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Scarlett"
     },
@@ -4706,7 +4706,7 @@
       "id": "9a70b4e6",
       "answer": "Scopper Gaban",
       "images": [
-        "images/9a70b4e6_manga.webp"
+        "images/manga/9a70b4e6_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Scopper_Gaban"
     },
@@ -4714,7 +4714,7 @@
       "id": "ccbc2311",
       "answer": "Yeti Cool Brothers",
       "images": [
-        "images/ccbc2311_manga.webp"
+        "images/manga/ccbc2311_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Yeti_Cool_Brothers"
     },
@@ -4722,7 +4722,7 @@
       "id": "c5c41113",
       "answer": "Scotch",
       "images": [
-        "images/c5c41113_manga.webp"
+        "images/manga/c5c41113_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Scotch"
     },
@@ -4730,8 +4730,8 @@
       "id": "00e8c240",
       "answer": "Scratchmen Apoo",
       "images": [
-        "images/00e8c240_pre_timeskip.webp",
-        "images/00e8c240_post_timeskip.webp"
+        "images/manga/00e8c240_manga_pre_timeskip.webp",
+        "images/manga/00e8c240_manga_post_timeskip.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Scratchmen_Apoo"
     },
@@ -4739,7 +4739,7 @@
       "id": "c0e59df1",
       "answer": "Seagull Guns Nozdon",
       "images": [
-        "images/c0e59df1_manga.webp"
+        "images/manga/c0e59df1_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Seagull_Guns_Nozdon"
     },
@@ -4747,8 +4747,8 @@
       "id": "9df58fad",
       "answer": "Sengoku",
       "images": [
-        "images/9df58fad_pre_timeskip.webp",
-        "images/9df58fad_post_timeskip.webp"
+        "images/manga/9df58fad_manga_pre_timeskip.webp",
+        "images/manga/9df58fad_manga_post_timeskip.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Sengoku"
     },
@@ -4756,7 +4756,7 @@
       "id": "78a51beb",
       "answer": "Senor Pink",
       "images": [
-        "images/78a51beb_manga.webp"
+        "images/manga/78a51beb_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Senor_Pink"
     },
@@ -4764,8 +4764,8 @@
       "id": "c96e336b",
       "answer": "Sentomaru",
       "images": [
-        "images/c96e336b_pre_timeskip.webp",
-        "images/c96e336b_post_timeskip.webp"
+        "images/manga/c96e336b_manga_pre_timeskip.webp",
+        "images/manga/c96e336b_manga_post_timeskip.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Sentomaru"
     },
@@ -4773,7 +4773,7 @@
       "id": "febffb32",
       "answer": "Seto",
       "images": [
-        "images/febffb32_manga.webp"
+        "images/manga/febffb32_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Seto"
     },
@@ -4781,7 +4781,7 @@
       "id": "0899dbbf",
       "answer": "Shachi",
       "images": [
-        "images/0899dbbf_manga.webp"
+        "images/manga/0899dbbf_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Shachi"
     },
@@ -4789,7 +4789,7 @@
       "id": "b405718d",
       "answer": "Vegapunk/Shaka",
       "images": [
-        "images/b405718d_manga.webp"
+        "images/manga/b405718d_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Vegapunk/Shaka"
     },
@@ -4797,7 +4797,7 @@
       "id": "e293cd85",
       "answer": "Shakuyaku",
       "images": [
-        "images/e293cd85_manga.webp"
+        "images/manga/e293cd85_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Shakuyaku"
     },
@@ -4805,7 +4805,7 @@
       "id": "355accc5",
       "answer": "Sham",
       "images": [
-        "images/355accc5_manga.webp"
+        "images/manga/355accc5_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Sham"
     },
@@ -4813,7 +4813,7 @@
       "id": "ede9d2a8",
       "answer": "Shandia Chief",
       "images": [
-        "images/ede9d2a8_manga.webp"
+        "images/manga/ede9d2a8_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Shandia_Chief"
     },
@@ -4821,7 +4821,7 @@
       "id": "9936ca54",
       "answer": "Shanks",
       "images": [
-        "images/9936ca54_manga.webp"
+        "images/manga/9936ca54_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Shanks"
     },
@@ -4829,7 +4829,7 @@
       "id": "f13fbb45",
       "answer": "Sheepshead",
       "images": [
-        "images/f13fbb45_manga.webp"
+        "images/manga/f13fbb45_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Sheepshead"
     },
@@ -4837,7 +4837,7 @@
       "id": "d3d017f5",
       "answer": "Shelly",
       "images": [
-        "images/d3d017f5_manga.webp"
+        "images/manga/d3d017f5_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Shelly"
     },
@@ -4845,7 +4845,7 @@
       "id": "f3daaf3a",
       "answer": "Shepherd Ju Peter",
       "images": [
-        "images/f3daaf3a_manga.webp"
+        "images/manga/f3daaf3a_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Shepherd_Ju_Peter"
     },
@@ -4853,7 +4853,7 @@
       "id": "805f613b",
       "answer": "Shepherd Sommers",
       "images": [
-        "images/805f613b_manga.webp"
+        "images/manga/805f613b_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Shepherd_Sommers"
     },
@@ -4861,7 +4861,7 @@
       "id": "dd2c24c6",
       "answer": "Shiki",
       "images": [
-        "images/dd2c24c6_manga.webp"
+        "images/manga/dd2c24c6_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Shiki"
     },
@@ -4869,8 +4869,8 @@
       "id": "8fa34f21",
       "answer": "Shimotsuki Koushirou",
       "images": [
-        "images/8fa34f21_pre_timeskip.webp",
-        "images/8fa34f21_post_timeskip.webp"
+        "images/manga/8fa34f21_manga_pre_timeskip.webp",
+        "images/manga/8fa34f21_manga_post_timeskip.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Shimotsuki_Koushirou"
     },
@@ -4878,7 +4878,7 @@
       "id": "29195dd1",
       "answer": "Shimotsuki Kouzaburou",
       "images": [
-        "images/29195dd1_manga.webp"
+        "images/manga/29195dd1_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Shimotsuki_Kouzaburou"
     },
@@ -4886,7 +4886,7 @@
       "id": "806c237c",
       "answer": "Shimotsuki Kuina",
       "images": [
-        "images/806c237c_manga.webp"
+        "images/manga/806c237c_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Shimotsuki_Kuina"
     },
@@ -4894,7 +4894,7 @@
       "id": "b2663eaf",
       "answer": "Shimotsuki Ryuma",
       "images": [
-        "images/b2663eaf_manga.webp"
+        "images/manga/b2663eaf_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Shimotsuki_Ryuma"
     },
@@ -4902,7 +4902,7 @@
       "id": "f793961d",
       "answer": "Shimotsuki Ushimaru",
       "images": [
-        "images/f793961d_manga.webp"
+        "images/manga/f793961d_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Shimotsuki_Ushimaru"
     },
@@ -4910,7 +4910,7 @@
       "id": "da441b4e",
       "answer": "Shimotsuki Yasuie",
       "images": [
-        "images/da441b4e_manga.webp"
+        "images/manga/da441b4e_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Shimotsuki_Yasuie"
     },
@@ -4918,7 +4918,7 @@
       "id": "49625526",
       "answer": "Shinobu",
       "images": [
-        "images/49625526_manga.webp"
+        "images/manga/49625526_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Shinobu"
     },
@@ -4926,7 +4926,7 @@
       "id": "a5d2263e",
       "answer": "Shirahoshi",
       "images": [
-        "images/a5d2263e_manga.webp"
+        "images/manga/a5d2263e_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Shirahoshi"
     },
@@ -4934,7 +4934,7 @@
       "id": "8cac6d82",
       "answer": "Shiryu",
       "images": [
-        "images/8cac6d82_manga.webp"
+        "images/manga/8cac6d82_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Shiryu"
     },
@@ -4942,7 +4942,7 @@
       "id": "3afe2196",
       "answer": "Shishilian",
       "images": [
-        "images/3afe2196_manga.webp"
+        "images/manga/3afe2196_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Shishilian"
     },
@@ -4950,7 +4950,7 @@
       "id": "46f2c930",
       "answer": "Shoujou",
       "images": [
-        "images/46f2c930_manga.webp"
+        "images/manga/46f2c930_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Shoujou"
     },
@@ -4958,7 +4958,7 @@
       "id": "06556290",
       "answer": "Shu",
       "images": [
-        "images/06556290_manga.webp"
+        "images/manga/06556290_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Shu"
     },
@@ -4966,7 +4966,7 @@
       "id": "ab0be6ef",
       "answer": "Shura",
       "images": [
-        "images/ab0be6ef_manga.webp"
+        "images/manga/ab0be6ef_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Shura"
     },
@@ -4974,7 +4974,7 @@
       "id": "20bdc185",
       "answer": "Shyarly",
       "images": [
-        "images/20bdc185_manga.webp"
+        "images/manga/20bdc185_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Shyarly"
     },
@@ -4982,7 +4982,7 @@
       "id": "809d59bf",
       "answer": "Silvers Rayleigh",
       "images": [
-        "images/809d59bf_manga.webp"
+        "images/manga/809d59bf_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Silvers_Rayleigh"
     },
@@ -4990,7 +4990,7 @@
       "id": "c59a0b70",
       "answer": "Sind",
       "images": [
-        "images/c59a0b70_manga.webp"
+        "images/manga/c59a0b70_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Sind"
     },
@@ -4998,7 +4998,7 @@
       "id": "a53a6977",
       "answer": "Skaldi",
       "images": [
-        "images/a53a6977_manga.webp"
+        "images/manga/a53a6977_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Skaldi"
     },
@@ -5006,7 +5006,7 @@
       "id": "67bd9adf",
       "answer": "Smiley",
       "images": [
-        "images/67bd9adf_manga.webp"
+        "images/manga/67bd9adf_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Smiley"
     },
@@ -5014,8 +5014,8 @@
       "id": "3ce8e474",
       "answer": "Smoker",
       "images": [
-        "images/3ce8e474_pre_timeskip.webp",
-        "images/3ce8e474_post_timeskip.webp"
+        "images/manga/3ce8e474_manga_pre_timeskip.webp",
+        "images/manga/3ce8e474_manga_post_timeskip.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Smoker"
     },
@@ -5023,7 +5023,7 @@
       "id": "a3f54ab4",
       "answer": "Sodom",
       "images": [
-        "images/a3f54ab4_manga.webp"
+        "images/manga/a3f54ab4_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Sodom"
     },
@@ -5031,7 +5031,7 @@
       "id": "d0fcadfd",
       "answer": "Solitaire",
       "images": [
-        "images/d0fcadfd_manga.webp"
+        "images/manga/d0fcadfd_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Solitaire"
     },
@@ -5039,8 +5039,8 @@
       "id": "084b090c",
       "answer": "Spandam",
       "images": [
-        "images/084b090c_pre_timeskip.webp",
-        "images/084b090c_post_timeskip.webp"
+        "images/manga/084b090c_manga_pre_timeskip.webp",
+        "images/manga/084b090c_manga_post_timeskip.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Spandam"
     },
@@ -5048,7 +5048,7 @@
       "id": "ac6df789",
       "answer": "Spandine",
       "images": [
-        "images/ac6df789_manga.webp"
+        "images/manga/ac6df789_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Spandine"
     },
@@ -5056,7 +5056,7 @@
       "id": "5100e338",
       "answer": "Speed",
       "images": [
-        "images/5100e338_manga.webp"
+        "images/manga/5100e338_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Speed"
     },
@@ -5064,7 +5064,7 @@
       "id": "92fc8d1e",
       "answer": "Spencer",
       "images": [
-        "images/92fc8d1e_manga.webp"
+        "images/manga/92fc8d1e_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Spencer"
     },
@@ -5072,7 +5072,7 @@
       "id": "26032a65",
       "answer": "Sphinx",
       "images": [
-        "images/26032a65_manga.webp"
+        "images/manga/26032a65_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Sphinx"
     },
@@ -5080,7 +5080,7 @@
       "id": "649d1d75",
       "answer": "Squard",
       "images": [
-        "images/649d1d75_manga.webp"
+        "images/manga/649d1d75_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Squard"
     },
@@ -5088,7 +5088,7 @@
       "id": "f036c3c2",
       "answer": "Stainless",
       "images": [
-        "images/f036c3c2_manga.webp"
+        "images/manga/f036c3c2_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Stainless"
     },
@@ -5096,8 +5096,8 @@
       "id": "207ccd6a",
       "answer": "Stansen",
       "images": [
-        "images/207ccd6a_pre_timeskip.webp",
-        "images/207ccd6a_post_timeskip.webp"
+        "images/manga/207ccd6a_manga_pre_timeskip.webp",
+        "images/manga/207ccd6a_manga_post_timeskip.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Stansen"
     },
@@ -5105,7 +5105,7 @@
       "id": "b92705f7",
       "answer": "Sterry",
       "images": [
-        "images/b92705f7_manga.webp"
+        "images/manga/b92705f7_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Sterry"
     },
@@ -5113,7 +5113,7 @@
       "id": "95cb5362",
       "answer": "Strawberry",
       "images": [
-        "images/95cb5362_manga.webp"
+        "images/manga/95cb5362_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Strawberry"
     },
@@ -5121,7 +5121,7 @@
       "id": "6da52a3c",
       "answer": "Streusen",
       "images": [
-        "images/6da52a3c_manga.webp"
+        "images/manga/6da52a3c_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Streusen"
     },
@@ -5129,7 +5129,7 @@
       "id": "b8df3b94",
       "answer": "Stronger",
       "images": [
-        "images/b8df3b94_manga.webp"
+        "images/manga/b8df3b94_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Stronger"
     },
@@ -5137,7 +5137,7 @@
       "id": "c8aa2fd1",
       "answer": "Stussy",
       "images": [
-        "images/c8aa2fd1_manga.webp"
+        "images/manga/c8aa2fd1_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Stussy"
     },
@@ -5145,7 +5145,7 @@
       "id": "f1928a56",
       "answer": "Su",
       "images": [
-        "images/f1928a56_manga.webp"
+        "images/manga/f1928a56_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Su"
     },
@@ -5153,7 +5153,7 @@
       "id": "1e6b1fd9",
       "answer": "Sugar",
       "images": [
-        "images/1e6b1fd9_manga.webp"
+        "images/manga/1e6b1fd9_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Sugar"
     },
@@ -5161,7 +5161,7 @@
       "id": "599fe367",
       "answer": "Suleiman",
       "images": [
-        "images/599fe367_manga.webp"
+        "images/manga/599fe367_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Suleiman"
     },
@@ -5169,7 +5169,7 @@
       "id": "f39ed2f6",
       "answer": "Sunbell",
       "images": [
-        "images/f39ed2f6_manga.webp"
+        "images/manga/f39ed2f6_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Sunbell"
     },
@@ -5177,7 +5177,7 @@
       "id": "000a33ab",
       "answer": "Surume",
       "images": [
-        "images/000a33ab_manga.webp"
+        "images/manga/000a33ab_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Surume"
     },
@@ -5185,7 +5185,7 @@
       "id": "23fd86f6",
       "answer": "Sweet Pea",
       "images": [
-        "images/23fd86f6_manga.webp"
+        "images/manga/23fd86f6_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Sweet_Pea"
     },
@@ -5193,7 +5193,7 @@
       "id": "0521574d",
       "answer": "T Bone",
       "images": [
-        "images/0521574d_manga.webp"
+        "images/manga/0521574d_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/T_Bone"
     },
@@ -5201,7 +5201,7 @@
       "id": "bfaff91c",
       "answer": "Tacos",
       "images": [
-        "images/bfaff91c_manga.webp"
+        "images/manga/bfaff91c_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Tacos"
     },
@@ -5209,7 +5209,7 @@
       "id": "5e97a0e6",
       "answer": "Tamago",
       "images": [
-        "images/5e97a0e6_manga.webp"
+        "images/manga/5e97a0e6_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Tamago"
     },
@@ -5217,8 +5217,8 @@
       "id": "7a4000ca",
       "answer": "Tamagon",
       "images": [
-        "images/7a4000ca_pre_timeskip.webp",
-        "images/7a4000ca_post_timeskip.webp"
+        "images/manga/7a4000ca_manga_pre_timeskip.webp",
+        "images/manga/7a4000ca_manga_post_timeskip.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Tamagon"
     },
@@ -5226,8 +5226,8 @@
       "id": "76fc1f62",
       "answer": "Tamanegi",
       "images": [
-        "images/76fc1f62_pre_timeskip.webp",
-        "images/76fc1f62_post_timeskip.webp"
+        "images/manga/76fc1f62_manga_pre_timeskip.webp",
+        "images/manga/76fc1f62_manga_post_timeskip.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Tamanegi"
     },
@@ -5235,7 +5235,7 @@
       "id": "0084e61e",
       "answer": "Tararan",
       "images": [
-        "images/0084e61e_manga.webp"
+        "images/manga/0084e61e_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Tararan"
     },
@@ -5243,7 +5243,7 @@
       "id": "732fc65b",
       "answer": "Taro",
       "images": [
-        "images/732fc65b_manga.webp"
+        "images/manga/732fc65b_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Taro"
     },
@@ -5251,8 +5251,8 @@
       "id": "22bde335",
       "answer": "Tashigi",
       "images": [
-        "images/22bde335_pre_timeskip.webp",
-        "images/22bde335_post_timeskip.webp"
+        "images/manga/22bde335_manga_pre_timeskip.webp",
+        "images/manga/22bde335_manga_post_timeskip.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Tashigi"
     },
@@ -5260,7 +5260,7 @@
       "id": "d38f8665",
       "answer": "Tea IV",
       "images": [
-        "images/d38f8665_manga.webp"
+        "images/manga/d38f8665_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Tea_IV"
     },
@@ -5268,7 +5268,7 @@
       "id": "ea867223",
       "answer": "Tensei",
       "images": [
-        "images/ea867223_manga.webp"
+        "images/manga/ea867223_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Tensei"
     },
@@ -5276,7 +5276,7 @@
       "id": "c685175b",
       "answer": "Terracotta",
       "images": [
-        "images/c685175b_manga.webp"
+        "images/manga/c685175b_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Terracotta"
     },
@@ -5284,7 +5284,7 @@
       "id": "ef15f6f8",
       "answer": "Thatch",
       "images": [
-        "images/ef15f6f8_manga.webp"
+        "images/manga/ef15f6f8_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Thatch"
     },
@@ -5292,7 +5292,7 @@
       "id": "cbcc0ed4",
       "answer": "Tibany",
       "images": [
-        "images/cbcc0ed4_manga.webp"
+        "images/manga/cbcc0ed4_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Tibany"
     },
@@ -5300,7 +5300,7 @@
       "id": "e6031b45",
       "answer": "Tilestone",
       "images": [
-        "images/e6031b45_manga.webp"
+        "images/manga/e6031b45_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Tilestone"
     },
@@ -5308,7 +5308,7 @@
       "id": "4a6c8688",
       "answer": "Toko",
       "images": [
-        "images/4a6c8688_manga.webp"
+        "images/manga/4a6c8688_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Toko"
     },
@@ -5316,7 +5316,7 @@
       "id": "70529a7d",
       "answer": "Tom",
       "images": [
-        "images/70529a7d_manga.webp"
+        "images/manga/70529a7d_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Tom"
     },
@@ -5324,7 +5324,7 @@
       "id": "e793f215",
       "answer": "Tonjit",
       "images": [
-        "images/e793f215_manga.webp"
+        "images/manga/e793f215_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Tonjit"
     },
@@ -5332,8 +5332,8 @@
       "id": "0be1273f",
       "answer": "Tony Tony Chopper",
       "images": [
-        "images/0be1273f_pre_timeskip.webp",
-        "images/0be1273f_post_timeskip.webp"
+        "images/manga/0be1273f_manga_pre_timeskip.webp",
+        "images/manga/0be1273f_manga_post_timeskip.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Tony_Tony_Chopper"
     },
@@ -5341,7 +5341,7 @@
       "id": "355f3503",
       "answer": "Topman Warcury",
       "images": [
-        "images/355f3503_manga.webp"
+        "images/manga/355f3503_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Topman_Warcury"
     },
@@ -5349,7 +5349,7 @@
       "id": "9217851c",
       "answer": "Tosa",
       "images": [
-        "images/9217851c_manga.webp"
+        "images/manga/9217851c_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Tosa"
     },
@@ -5357,8 +5357,8 @@
       "id": "b0855c42",
       "answer": "Toto",
       "images": [
-        "images/b0855c42_pre_timeskip.webp",
-        "images/b0855c42_post_timeskip.webp"
+        "images/manga/b0855c42_manga_pre_timeskip.webp",
+        "images/manga/b0855c42_manga_post_timeskip.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Toto"
     },
@@ -5366,8 +5366,8 @@
       "id": "3576a0d4",
       "answer": "Trafalgar D. Water Law",
       "images": [
-        "images/3576a0d4_pre_timeskip.webp",
-        "images/3576a0d4_post_timeskip.webp"
+        "images/manga/3576a0d4_manga_pre_timeskip.webp",
+        "images/manga/3576a0d4_manga_post_timeskip.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Trafalgar_D._Water_Law"
     },
@@ -5375,7 +5375,7 @@
       "id": "ec0b16e7",
       "answer": "Trebol",
       "images": [
-        "images/ec0b16e7_manga.webp"
+        "images/manga/ec0b16e7_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Trebol"
     },
@@ -5383,7 +5383,7 @@
       "id": "d4d59024",
       "answer": "Tristan",
       "images": [
-        "images/d4d59024_manga.webp"
+        "images/manga/d4d59024_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Tristan"
     },
@@ -5391,7 +5391,7 @@
       "id": "44ef8c6b",
       "answer": "Tritoma",
       "images": [
-        "images/44ef8c6b_manga.webp"
+        "images/manga/44ef8c6b_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Tritoma"
     },
@@ -5399,7 +5399,7 @@
       "id": "26bb767b",
       "answer": "Tsugaru Umi",
       "images": [
-        "images/26bb767b_manga.webp"
+        "images/manga/26bb767b_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Tsugaru_Umi"
     },
@@ -5407,7 +5407,7 @@
       "id": "22a86c3f",
       "answer": "Tsukimi",
       "images": [
-        "images/22a86c3f_manga.webp"
+        "images/manga/22a86c3f_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Tsukimi"
     },
@@ -5415,7 +5415,7 @@
       "id": "5d81f2e6",
       "answer": "Tsunagoro",
       "images": [
-        "images/5d81f2e6_manga.webp"
+        "images/manga/5d81f2e6_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Tsunagoro"
     },
@@ -5423,7 +5423,7 @@
       "id": "1340af08",
       "answer": "Tsuru",
       "images": [
-        "images/1340af08_manga.webp"
+        "images/manga/1340af08_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Tsuru"
     },
@@ -5431,7 +5431,7 @@
       "id": "a9733e80",
       "answer": "Tsurujo",
       "images": [
-        "images/a9733e80_manga.webp"
+        "images/manga/a9733e80_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Tsurujo"
     },
@@ -5439,8 +5439,8 @@
       "id": "beea39aa",
       "answer": "Tyrannosaurus",
       "images": [
-        "images/beea39aa_pre_timeskip.webp",
-        "images/beea39aa_post_timeskip.webp"
+        "images/manga/beea39aa_manga_pre_timeskip.webp",
+        "images/manga/beea39aa_manga_post_timeskip.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Tyrannosaurus"
     },
@@ -5448,7 +5448,7 @@
       "id": "9b2cb53c",
       "answer": "Ucy",
       "images": [
-        "images/9b2cb53c_manga.webp"
+        "images/manga/9b2cb53c_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Ucy"
     },
@@ -5456,7 +5456,7 @@
       "id": "cdc7f8cd",
       "answer": "Uholisia",
       "images": [
-        "images/cdc7f8cd_manga.webp"
+        "images/manga/cdc7f8cd_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Uholisia"
     },
@@ -5464,7 +5464,7 @@
       "id": "76eb8bbe",
       "answer": "Ulti",
       "images": [
-        "images/76eb8bbe_manga.webp"
+        "images/manga/76eb8bbe_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Ulti"
     },
@@ -5472,7 +5472,7 @@
       "id": "78bdb5e7",
       "answer": "Umit",
       "images": [
-        "images/78bdb5e7_manga.webp"
+        "images/manga/78bdb5e7_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Umit"
     },
@@ -5480,7 +5480,7 @@
       "id": "8310f790",
       "answer": "Urashima",
       "images": [
-        "images/8310f790_manga.webp"
+        "images/manga/8310f790_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Urashima"
     },
@@ -5488,7 +5488,7 @@
       "id": "f28321a3",
       "answer": "Urouge",
       "images": [
-        "images/f28321a3_manga.webp"
+        "images/manga/f28321a3_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Urouge"
     },
@@ -5496,7 +5496,7 @@
       "id": "3c24737c",
       "answer": "Ushiano",
       "images": [
-        "images/3c24737c_manga.webp"
+        "images/manga/3c24737c_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Ushiano"
     },
@@ -5504,8 +5504,8 @@
       "id": "aa18f847",
       "answer": "Usopp",
       "images": [
-        "images/aa18f847_pre_timeskip.webp",
-        "images/aa18f847_post_timeskip.webp"
+        "images/manga/aa18f847_manga_pre_timeskip.webp",
+        "images/manga/aa18f847_manga_post_timeskip.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Usopp"
     },
@@ -5513,7 +5513,7 @@
       "id": "0429a424",
       "answer": "Uta",
       "images": [
-        "images/0429a424_manga.webp"
+        "images/manga/0429a424_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Uta"
     },
@@ -5521,8 +5521,8 @@
       "id": "721a5b80",
       "answer": "Van Augur",
       "images": [
-        "images/721a5b80_pre_timeskip.webp",
-        "images/721a5b80_post_timeskip.webp"
+        "images/manga/721a5b80_manga_pre_timeskip.webp",
+        "images/manga/721a5b80_manga_post_timeskip.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Van_Augur"
     },
@@ -5530,7 +5530,7 @@
       "id": "462abb8e",
       "answer": "Vander Decken IX",
       "images": [
-        "images/462abb8e_manga.webp"
+        "images/manga/462abb8e_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Vander_Decken_IX"
     },
@@ -5538,8 +5538,8 @@
       "id": "c1162707",
       "answer": "Vasco Shot",
       "images": [
-        "images/c1162707_pre_timeskip.webp",
-        "images/c1162707_post_timeskip.webp"
+        "images/manga/c1162707_manga_pre_timeskip.webp",
+        "images/manga/c1162707_manga_post_timeskip.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Vasco_Shot"
     },
@@ -5547,7 +5547,7 @@
       "id": "a50c9540",
       "answer": "Vegapants",
       "images": [
-        "images/a50c9540_manga.webp"
+        "images/manga/a50c9540_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Vegapants"
     },
@@ -5555,7 +5555,7 @@
       "id": "123f9196",
       "answer": "Vegapunk",
       "images": [
-        "images/123f9196_manga.webp"
+        "images/manga/123f9196_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Vegapunk"
     },
@@ -5563,7 +5563,7 @@
       "id": "8686bda8",
       "answer": "Vergo",
       "images": [
-        "images/8686bda8_manga.webp"
+        "images/manga/8686bda8_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Vergo"
     },
@@ -5571,7 +5571,7 @@
       "id": "4ecb6c02",
       "answer": "Very Good",
       "images": [
-        "images/4ecb6c02_manga.webp"
+        "images/manga/4ecb6c02_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Very_Good"
     },
@@ -5579,7 +5579,7 @@
       "id": "61112e8c",
       "answer": "Victoria Cindry",
       "images": [
-        "images/61112e8c_manga.webp"
+        "images/manga/61112e8c_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Victoria_Cindry"
     },
@@ -5587,7 +5587,7 @@
       "id": "92331734",
       "answer": "Vinsmoke Ichiji",
       "images": [
-        "images/92331734_manga.webp"
+        "images/manga/92331734_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Vinsmoke_Ichiji"
     },
@@ -5595,7 +5595,7 @@
       "id": "75c41549",
       "answer": "Vinsmoke Judge",
       "images": [
-        "images/75c41549_manga.webp"
+        "images/manga/75c41549_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Vinsmoke_Judge"
     },
@@ -5603,7 +5603,7 @@
       "id": "b5514ff7",
       "answer": "Vinsmoke Niji",
       "images": [
-        "images/b5514ff7_manga.webp"
+        "images/manga/b5514ff7_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Vinsmoke_Niji"
     },
@@ -5611,7 +5611,7 @@
       "id": "d6818b92",
       "answer": "Vinsmoke Reiju",
       "images": [
-        "images/d6818b92_manga.webp"
+        "images/manga/d6818b92_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Vinsmoke_Reiju"
     },
@@ -5619,7 +5619,7 @@
       "id": "f6ac6bc0",
       "answer": "Vinsmoke Sora",
       "images": [
-        "images/f6ac6bc0_manga.webp"
+        "images/manga/f6ac6bc0_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Vinsmoke_Sora"
     },
@@ -5627,7 +5627,7 @@
       "id": "da6bd606",
       "answer": "Vinsmoke Yonji",
       "images": [
-        "images/da6bd606_manga.webp"
+        "images/manga/da6bd606_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Vinsmoke_Yonji"
     },
@@ -5635,7 +5635,7 @@
       "id": "8097a7e1",
       "answer": "Viola",
       "images": [
-        "images/8097a7e1_manga.webp"
+        "images/manga/8097a7e1_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Viola"
     },
@@ -5643,7 +5643,7 @@
       "id": "b23f7a61",
       "answer": "Vista",
       "images": [
-        "images/b23f7a61_manga.webp"
+        "images/manga/b23f7a61_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Vista"
     },
@@ -5651,7 +5651,7 @@
       "id": "3274ca1a",
       "answer": "Vito",
       "images": [
-        "images/3274ca1a_manga.webp"
+        "images/manga/3274ca1a_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Vito"
     },
@@ -5659,7 +5659,7 @@
       "id": "9a45f6bf",
       "answer": "Wadatsumi",
       "images": [
-        "images/9a45f6bf_manga.webp"
+        "images/manga/9a45f6bf_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Wadatsumi"
     },
@@ -5667,7 +5667,7 @@
       "id": "e0652f54",
       "answer": "Wanda",
       "images": [
-        "images/e0652f54_manga.webp"
+        "images/manga/e0652f54_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Wanda"
     },
@@ -5675,7 +5675,7 @@
       "id": "33484782",
       "answer": "Wanze",
       "images": [
-        "images/33484782_manga.webp"
+        "images/manga/33484782_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Wanze"
     },
@@ -5683,8 +5683,8 @@
       "id": "37e3f39c",
       "answer": "Wapol",
       "images": [
-        "images/37e3f39c_pre_timeskip.webp",
-        "images/37e3f39c_post_timeskip.webp"
+        "images/manga/37e3f39c_manga_pre_timeskip.webp",
+        "images/manga/37e3f39c_manga_post_timeskip.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Wapol"
     },
@@ -5692,7 +5692,7 @@
       "id": "b86c0ff8",
       "answer": "Whitey Bay",
       "images": [
-        "images/b86c0ff8_manga.webp"
+        "images/manga/b86c0ff8_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Whitey_Bay"
     },
@@ -5700,7 +5700,7 @@
       "id": "af879e33",
       "answer": "Who's-Who",
       "images": [
-        "images/af879e33_manga.webp"
+        "images/manga/af879e33_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Who%27s-Who"
     },
@@ -5708,7 +5708,7 @@
       "id": "c3046588",
       "answer": "Wicca",
       "images": [
-        "images/c3046588_manga.webp"
+        "images/manga/c3046588_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Wicca"
     },
@@ -5716,7 +5716,7 @@
       "id": "e2e1edd0",
       "answer": "Wire",
       "images": [
-        "images/e2e1edd0_manga.webp"
+        "images/manga/e2e1edd0_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Wire"
     },
@@ -5724,8 +5724,8 @@
       "id": "7d81c4a8",
       "answer": "Woop Slap",
       "images": [
-        "images/7d81c4a8_pre_timeskip.webp",
-        "images/7d81c4a8_post_timeskip.webp"
+        "images/manga/7d81c4a8_manga_pre_timeskip.webp",
+        "images/manga/7d81c4a8_manga_post_timeskip.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Woop_Slap"
     },
@@ -5733,8 +5733,8 @@
       "id": "e72bc0bc",
       "answer": "Wyper",
       "images": [
-        "images/e72bc0bc_pre_timeskip.webp",
-        "images/e72bc0bc_post_timeskip.webp"
+        "images/manga/e72bc0bc_manga_pre_timeskip.webp",
+        "images/manga/e72bc0bc_manga_post_timeskip.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Wyper"
     },
@@ -5742,8 +5742,8 @@
       "id": "d316dcac",
       "answer": "X Drake",
       "images": [
-        "images/d316dcac_pre_timeskip.webp",
-        "images/d316dcac_post_timeskip.webp"
+        "images/manga/d316dcac_manga_pre_timeskip.webp",
+        "images/manga/d316dcac_manga_post_timeskip.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/X_Drake"
     },
@@ -5751,7 +5751,7 @@
       "id": "9d2529ce",
       "answer": "Yama",
       "images": [
-        "images/9d2529ce_manga.webp"
+        "images/manga/9d2529ce_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Yama"
     },
@@ -5759,7 +5759,7 @@
       "id": "656b09da",
       "answer": "Yamakaji",
       "images": [
-        "images/656b09da_manga.webp"
+        "images/manga/656b09da_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Yamakaji"
     },
@@ -5767,7 +5767,7 @@
       "id": "8ecf819f",
       "answer": "Yamato",
       "images": [
-        "images/8ecf819f_manga.webp"
+        "images/manga/8ecf819f_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Yamato"
     },
@@ -5775,7 +5775,7 @@
       "id": "46a3edcb",
       "answer": "Yarisugi",
       "images": [
-        "images/46a3edcb_manga.webp"
+        "images/manga/46a3edcb_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Yarisugi"
     },
@@ -5783,7 +5783,7 @@
       "id": "a642dd1d",
       "answer": "Yasopp",
       "images": [
-        "images/a642dd1d_manga.webp"
+        "images/manga/a642dd1d_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Yasopp"
     },
@@ -5791,7 +5791,7 @@
       "id": "2e5b56dc",
       "answer": "Ylva",
       "images": [
-        "images/2e5b56dc_manga.webp"
+        "images/manga/2e5b56dc_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Ylva"
     },
@@ -5799,7 +5799,7 @@
       "id": "64d5b2c0",
       "answer": "Yokozuna",
       "images": [
-        "images/64d5b2c0_manga.webp"
+        "images/manga/64d5b2c0_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Yokozuna"
     },
@@ -5807,7 +5807,7 @@
       "id": "8877228a",
       "answer": "Yomo",
       "images": [
-        "images/8877228a_manga.webp"
+        "images/manga/8877228a_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Yomo"
     },
@@ -5815,7 +5815,7 @@
       "id": "532b7130",
       "answer": "Vegapunk/York",
       "images": [
-        "images/532b7130_manga.webp"
+        "images/manga/532b7130_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Vegapunk/York"
     },
@@ -5823,7 +5823,7 @@
       "id": "8c66f440",
       "answer": "Yorki",
       "images": [
-        "images/8c66f440_manga.webp"
+        "images/manga/8c66f440_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Yorki"
     },
@@ -5831,8 +5831,8 @@
       "id": "a69bd7f8",
       "answer": "Yosaku",
       "images": [
-        "images/a69bd7f8_pre_timeskip.webp",
-        "images/a69bd7f8_post_timeskip.webp"
+        "images/manga/a69bd7f8_manga_pre_timeskip.webp",
+        "images/manga/a69bd7f8_manga_post_timeskip.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Yosaku"
     },
@@ -5840,7 +5840,7 @@
       "id": "78e287fc",
       "answer": "Yu",
       "images": [
-        "images/78e287fc_manga.webp"
+        "images/manga/78e287fc_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Yu"
     },
@@ -5848,7 +5848,7 @@
       "id": "59bd139d",
       "answer": "Zala",
       "images": [
-        "images/59bd139d_manga.webp"
+        "images/manga/59bd139d_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Zala"
     },
@@ -5856,8 +5856,8 @@
       "id": "b2c927e6",
       "answer": "Zambai",
       "images": [
-        "images/b2c927e6_pre_timeskip.webp",
-        "images/b2c927e6_post_timeskip.webp"
+        "images/manga/b2c927e6_manga_pre_timeskip.webp",
+        "images/manga/b2c927e6_manga_post_timeskip.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Zambai"
     },
@@ -5865,7 +5865,7 @@
       "id": "e38acdd9",
       "answer": "Zanki",
       "images": [
-        "images/e38acdd9_manga.webp"
+        "images/manga/e38acdd9_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Zanki"
     },
@@ -5873,7 +5873,7 @@
       "id": "e0c2f875",
       "answer": "Zaza",
       "images": [
-        "images/e0c2f875_manga.webp"
+        "images/manga/e0c2f875_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Zaza"
     },
@@ -5881,7 +5881,7 @@
       "id": "56668e25",
       "answer": "Zeff",
       "images": [
-        "images/56668e25_manga.webp"
+        "images/manga/56668e25_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Zeff"
     },
@@ -5889,7 +5889,7 @@
       "id": "fa5f5570",
       "answer": "Zeo",
       "images": [
-        "images/fa5f5570_manga.webp"
+        "images/manga/fa5f5570_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Zeo"
     },
@@ -5897,7 +5897,7 @@
       "id": "778d6c24",
       "answer": "Zepo",
       "images": [
-        "images/778d6c24_manga.webp"
+        "images/manga/778d6c24_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Zepo"
     },
@@ -5905,7 +5905,7 @@
       "id": "719f7a1e",
       "answer": "Zeus",
       "images": [
-        "images/719f7a1e_manga.webp"
+        "images/manga/719f7a1e_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Zeus"
     },
@@ -5913,7 +5913,7 @@
       "id": "58a944af",
       "answer": "Zunesha",
       "images": [
-        "images/58a944af_manga.webp"
+        "images/manga/58a944af_manga.webp"
       ],
       "source": "https://onepiece.fandom.com/wiki/Zunesha"
     }

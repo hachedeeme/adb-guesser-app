@@ -1,0 +1,13 @@
+{
+  "franchises": [
+    {
+      "id": "one-piece",
+      "title": "One Piece",
+      "dir": "packs/one-piece",
+      "modes": [
+        { "id": "manga", "title": "Manga", "pack": "pack-manga.json" },
+        { "id": "anime", "title": "Anime", "pack": "pack-anime.json" }
+      ]
+    }
+  ]
+}
