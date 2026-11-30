@@ -96,6 +96,8 @@ import kotlinx.coroutines.withContext
 
 private enum class Status { PLAYING, CORRECT, REVEALED }
 
+private enum class FieldError { NONE, EMPTY, WRONG }
+
 private val SeaBrush = Brush.verticalGradient(listOf(SeaTop, SeaMid, SeaBottom))
 private val PillShape = RoundedCornerShape(28.dp)
 private val FrameShape = RoundedCornerShape(18.dp)
@@ -157,7 +159,7 @@ private fun Game(pack: Pack, modifier: Modifier = Modifier) {
     var index by rememberSaveable { mutableIntStateOf(0) }
     var guess by rememberSaveable { mutableStateOf("") }
     var status by rememberSaveable { mutableStateOf(Status.PLAYING) }
-    var wrong by rememberSaveable { mutableStateOf(false) }
+    var fieldError by rememberSaveable { mutableStateOf(FieldError.NONE) }
     var score by rememberSaveable { mutableIntStateOf(0) }
     var misses by rememberSaveable { mutableIntStateOf(0) }
     var streak by rememberSaveable { mutableIntStateOf(0) }
@@ -168,19 +170,23 @@ private fun Game(pack: Pack, modifier: Modifier = Modifier) {
     fun resetRound() {
         guess = ""
         status = Status.PLAYING
-        wrong = false
+        fieldError = FieldError.NONE
         zoomedPath = null
     }
 
     fun check() {
-        if (status != Status.PLAYING || guess.isBlank()) return
+        if (status != Status.PLAYING) return
+        if (guess.isBlank()) {
+            fieldError = FieldError.EMPTY
+            return
+        }
         if (matcher.isCorrect(guess, current)) {
             status = Status.CORRECT
             score++
             streak++
-            wrong = false
+            fieldError = FieldError.NONE
         } else {
-            wrong = true
+            fieldError = FieldError.WRONG
         }
     }
 
@@ -188,7 +194,7 @@ private fun Game(pack: Pack, modifier: Modifier = Modifier) {
         status = Status.REVEALED
         misses++
         streak = 0
-        wrong = false
+        fieldError = FieldError.NONE
     }
 
     fun next() {
@@ -223,10 +229,10 @@ private fun Game(pack: Pack, modifier: Modifier = Modifier) {
             GuessField(
                 value = guess,
                 prompt = pack.prompt,
-                wrong = wrong,
+                error = fieldError,
                 onValueChange = {
                     guess = it
-                    wrong = false
+                    fieldError = FieldError.NONE
                 },
                 onDone = { check() },
             )
@@ -398,7 +404,7 @@ private fun FramedImage(path: String, modifier: Modifier = Modifier, onClick: ()
 private fun GuessField(
     value: String,
     prompt: String,
-    wrong: Boolean,
+    error: FieldError,
     onValueChange: (String) -> Unit,
     onDone: () -> Unit,
 ) {
@@ -408,8 +414,14 @@ private fun GuessField(
         placeholder = { Text(prompt) },
         leadingIcon = { Text("✏", fontSize = 18.sp) },
         singleLine = true,
-        isError = wrong,
-        supportingText = { if (wrong) Text("Incorrecto, probá de nuevo") },
+        isError = error != FieldError.NONE,
+        supportingText = {
+            when (error) {
+                FieldError.EMPTY -> Text("Escribí un nombre")
+                FieldError.WRONG -> Text("Incorrecto, probá de nuevo")
+                FieldError.NONE -> Unit
+            }
+        },
         keyboardOptions = KeyboardOptions(
             capitalization = KeyboardCapitalization.Words,
             imeAction = ImeAction.Done,
